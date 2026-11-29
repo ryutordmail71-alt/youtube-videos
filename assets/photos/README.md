@@ -11,3 +11,4 @@
 - black-eyed-kids ＝ 都市伝説：ブラックアイド・キッズ（2026-11-28 制作時に Wikimedia Commons の API から取得。Openverse は4時間待ちと言われて使えなかった。Commons の API 検索〔commons.wikimedia.org/w/api.php、generator=search＋imageinfo の iiurlwidth=1280〕と thumburl の取得はシェルから通った。429 が出たら数十秒あけて再試行。作業用のスクリプトは pipeline/examples/bek/commons.py・cget.py）
 - skyfish の写真は Openverse が混雑で使えなかったため NASA（パブリックドメイン）から取った（2026-11-28）
 - tokyo-chika ＝ 都市伝説：東京の地下に眠る秘密の通路（2026-11-29 制作時に Wikimedia Commons の API から取得。制作コードは pipeline/examples/tkc。コードは /home/claude/tkc にコピーして ph/ に写真を置く前提）
+- shinkai-kyodai ＝ 深海の超巨大生物ランキング（2026-11-29 20時枠。Wikimedia Commons の API から取得。Commons の検索は通ったが、en.wikipedia.org の API は 429 が続き、`/api/rest_v1/page/html/<記事>` は間をあければ通った。制作コードは pipeline/examples/dsg。ダイオウクラゲは自由ライセンスの写真が見つからず、絵で代用）
