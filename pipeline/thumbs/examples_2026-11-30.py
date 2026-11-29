@@ -1,4 +1,4 @@
-# 2026-11-30 プロ型サムネの作例（pro.py）。① シャチvsホホジロザメ（切り抜き2体の対決）② 震度7（揺れる部屋＋地震計の線）
+# 2026-11-30 プロ型サムネの作例（pro.py）。① シャチvsホホジロザメ ② 震度7。黄色・金は使わない
 
 ## ① ---
 import sys; sys.path.insert(0,'/home/claude/youtube-videos/pipeline/thumbs'); import pro
@@ -16,7 +16,7 @@ pro.place(cv, shark, 1490, 480, w=1000, flip=True)
 import numpy as np
 from PIL import Image
 g=np.zeros((1080,1920,4),np.uint8); a=np.clip((np.arange(1080)-620)/330,0,1)**1.3*235; g[...,3]=a[:,None].astype(np.uint8); cv.alpha_composite(Image.fromarray(g,'RGBA'))
-pro.title(cv,(960,470),'VS',230,anchor='mm',grad=((255,255,255),(255,200,60)),stroke=6,stroke_fill=(40,20,0))
+pro.title(cv,(960,470),'VS',230,anchor='mm',grad=((255,255,255),(185,200,215)),stroke=6,stroke_fill=(10,15,25))
 f=pro.BLACK(150); import PIL.ImageDraw as D
 parts=[('本当に',(255,255,255)),('強い',(255,60,50)),('のは？',(255,255,255))]
 tw=sum(D.Draw(cv).textlength(t,font=f) for t,_ in parts); x=960-tw/2
@@ -53,6 +53,6 @@ lay=Image.new('RGBA',cv.size,(0,0,0,0)); dl=ImageDraw.Draw(lay); dl.line(pts,fil
 cv.alpha_composite(lay.filter(ImageFilter.GaussianBlur(10))); cv.alpha_composite(lay)
 pro.title(cv,(90,330),'震度7',330,anchor='ls',grad=((255,90,70),(200,0,0)),stroke=10,stroke_fill=(255,255,255))
 pro.title(cv,(100,520),'あなたの部屋で',120,anchor='ls',fill=(255,255,255),stroke=4)
-pro.title(cv,(100,680),'何が飛ぶ？',150,anchor='ls',fill=(255,210,80),stroke=5)
+pro.title(cv,(100,680),'何が飛ぶ？',150,anchor='ls',fill=(255,255,255),stroke=5)
 cv=pro.vignette(cv,0.5); cv=pro.grain(cv,3)
 pro.save(cv,'shindo_v2.jpg')
