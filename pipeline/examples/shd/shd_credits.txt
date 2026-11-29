@@ -1,0 +1,24 @@
+【震度1から震度7まで、あなたの部屋で起きること クレジット】
+※実データをもとにした、単純化した空想のシミュレーションです。部屋の揺れ方・物の動きは、気象庁の解説表の文をもとにしたイメージで、実際の揺れ幅ではありません。揺れの強さの倍率（約3倍・約1000倍など）は、気象庁の計測震度の式から計算した目安です。
+
+■ 資料
+・気象庁「気象庁震度階級関連解説表」（人の体感・行動、屋内の状況、屋外の状況／ライフライン・インフラ等への影響／使用にあたっての留意事項）https://www.jma.go.jp/jma/kishou/know/shindo/kaisetsu.html
+・気象庁「震度について」（震度は10階級）https://www.jma.go.jp/jma/kishou/know/shindo/index.html
+・気象庁「計測震度の算出方法」（I = 2 log a + 0.94。震度階級と計測震度の表）https://www.jma.go.jp/jma/kishou/know/jishin/kyoshin/kaisetsu/calc_sindo.html
+  → 震度の数字が1つ上がる（計測震度が1上がる）と a は 10^(1/2)＝約3.2倍。震度1（計測震度0.5）と震度7（6.5）では 10^3＝約1000倍（目安）。
+・神奈川県「かながわシェイクアウト」（まず低く・頭を守り・動かない）https://www.pref.kanagawa.jp/docs/j8g/cnt/f480078/index.html
+
+■ 写真（Wikimedia Commons。色・明るさを調整し、一部を切り抜いて使用）
+・Cozy living room setting with a yellow sofa and a coffee table adorned with cups and a flower pot.jpg / Shixart1985（CC BY 2.0）https://commons.wikimedia.org/wiki/File:Cozy_living_room_setting_with_a_yellow_sofa_and_a_coffee_table_adorned_with_cups_and_a_flower_pot.jpg
+・Stylish living room features a comfortable gray sofa and wooden paneling under a high ceiling.jpg / Shixart1985（CC BY 2.0）https://commons.wikimedia.org/wiki/File:Stylish_living_room_features_a_comfortable_gray_sofa_and_wooden_paneling_under_a_high_ceiling.jpg
+・Tokyo Tower, Minato City.jpg / David Kernan（CC BY 4.0）https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg
+・Seismogram at Weston Observatory.JPG / Z22（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG
+・Historischer Seismograph.jpg / Ilyacadiz（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Historischer_Seismograph.jpg
+・Buildings in Tokyo (48854).jpg / Syced（CC0）https://commons.wikimedia.org/wiki/File:Buildings_in_Tokyo_(48854).jpg
+・Apartment buildings at the end of a bridge across Sumida River in Tokyo, 2019 - 273.jpg / Another Believer（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Apartment_buildings_at_the_end_of_a_bridge_across_Sumida_River_in_Tokyo,_2019_-_273.jpg
+・Skyscrapers in Nishi-Shinjuku at night (2016-05-18 by panayota @Pixabay 2190035).jpg / panayota（CC0）https://commons.wikimedia.org/wiki/File:Skyscrapers_in_Nishi-Shinjuku_at_night_-_Shinjuku_Mitsui_Building,_Shinjuku_Sumitomo_Building_-_view_from_Hyatt_Regency_Tokyo_Building_(2016-05-18_by_panayota_@Pixabay_2190035).jpg
+■ サムネイルの写真：Shixart1985（CC BY 2.0、上記の1枚目）
+■ 部屋・家具・図の絵：自作
+■ ナレーション：VOICEVOX：青山龍星
+■ BGM："Investigations" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 効果音：プログラムで合成
