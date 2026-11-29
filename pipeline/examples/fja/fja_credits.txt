@@ -1,0 +1,32 @@
+【富士山の灰が東京に積もる日 クレジット】
+※実データをもとにした、単純化した空想のシミュレーションです。数字は国（内閣府）の想定・資料によるもので、将来の噴火の予測ではありません。灰が降る・積もる画面の動きはイメージです。灰が東京に届くまでの時間（約2時間半）は「95km÷秒速10m」の単純な計算による目安です。
+
+■ 資料
+・内閣府 中央防災会議 防災対策実行会議「大規模噴火時の広域降灰対策検討ワーキンググループ」報告（令和2年4月）の概要 https://www.bousai.go.jp/kazan/kouikikouhaiworking/pdf/kouhaigaiyou.pdf
+  （鉄道：微量の降灰で地上路線の運行停止／電力：降雨時0.3cm以上で碍子の絶縁低下による停電／上水道：原水の水質悪化・停電で断水／物資：少量の降灰でも買い占め等で売り切れ／処理が必要な火山灰量：西南西風卓越ケースで約4.9億m³）
+・同 別添資料1（降灰シミュレーション：宝永噴火規模・15日間、上空の風）https://www.bousai.go.jp/kazan/kouikikouhaiworking/pdf/syutoshiryo_01.pdf
+・同 別添資料2（影響の目安：鉄道 0.05cm以上で運行停止・初回の噴火は微量でも停止、ポイントの不具合 など）https://www.bousai.go.jp/kazan/kouikikouhaiworking/pdf/syutoshiryo_02.pdf
+・内閣府「首都圏における広域降灰対策ガイドライン（概要）」（令和7年3月）（道路：乾燥時10cm以上・降雨時3cm以上で二輪駆動車が通行不能／建物：降雨時30cm以上で木造家屋が倒壊するおそれ）https://www.bousai.go.jp/kazan/shiryo/pdf/gaiyou.pdf
+・首都圏における広域降灰対策具体化協議会 第1回 資料3（宝永噴火：16日間降灰が継続、総噴出量 約17億m³〔見かけの体積〕）https://www.bousai.go.jp/kazan/kouhaikyougikai/kyougikai1kai/pdf/shiryo3.pdf
+・1円玉の厚さ 1.5mm（造幣局）、東京ドームの容積 約124万m³（目安）。富士山〜新宿の距離 約95km は地図からの目安。
+
+■ 写真（Wikimedia Commons。色・明るさを調整し、一部を切り抜いて使用）
+・Skyscrapers of Shinjuku 2009 January (revised).jpg / Morio（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January_(revised).jpg
+・Yamanote-Line-E235.jpg / MaedaAkihiko（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Yamanote-Line-E235.jpg
+・Insulators for 66kV Power Line (Ibaraki,Japan) 01.jpg / Σ64（CC BY 3.0）https://commons.wikimedia.org/wiki/File:Insulators_for_66kV_Power_Line_(Ibaraki,Japan)_01.jpg
+・Kanamachi-water purification plant.JPG / Mayuno（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Kanamachi-water_purification_plant.JPG
+・Tokyo Dome 2.jpg / Syced（CC0）https://commons.wikimedia.org/wiki/File:Tokyo_Dome_2.jpg
+・December 31 in Japan at a supermarket, no bread.jpg / Syced（CC0）※年末に売り切れた棚で、噴火とは関係ありません https://commons.wikimedia.org/wiki/File:December_31_in_Japan_at_a_supermarket,_no_bread.jpg
+・Light Rain in Tokyo (53387212243).jpg / Romain Guy（CC0）https://commons.wikimedia.org/wiki/File:Light_Rain_in_Tokyo_(53387212243).jpg
+・Rush Hour In Metropolis (227953971).jpeg / Stéphane Bureau Du Colombier（CC BY 3.0）https://commons.wikimedia.org/wiki/File:Rush_Hour_In_Metropolis_(227953971).jpeg
+・1st Hoei Crater.jpg / Alpsdake（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:1st_Hoei_Crater.jpg
+・Sakurajima - Sakurajima I 4.jpg / lumoplank（CC0）https://commons.wikimedia.org/wiki/File:Sakurajima_-_Sakurajima_I_4.jpg
+・Sakurajima Ash.jpg / Immanuelle（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Sakurajima_Ash.jpg
+・Sakurajima streets.jpg / Immanuelle（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Sakurajima_streets.jpg
+・Tokyo station platform 9 and 10 / heiwa4126（CC BY 2.0）https://www.flickr.com/photos/57552634@N00/3661972763
+■ 宇宙から見た写真：NASA（パブリックドメイン）iss074e0459411、iss074e0044445、iss073e0918643、iss064e023814
+■ サムネイルの写真：Morio（CC BY-SA 3.0）、MaedaAkihiko（CC BY-SA 4.0）（上記）
+■ 図・アイコン・地図の絵：自作
+■ ナレーション：VOICEVOX：青山龍星
+■ BGM："Inspired" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 効果音：プログラムで合成
