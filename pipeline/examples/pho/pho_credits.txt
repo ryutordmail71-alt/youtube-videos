@@ -1,0 +1,42 @@
+【クレジット】光合成できる皮膚なら、何も食べなくていい？
+
+※実データをもとにした、単純化した空想のシミュレーションです。
+※「日が当たるのは体の半分（0.9m²）」「1日の日射を晴れの日の形（朝6時〜夕方6時）にふり分ける」は、この動画の仮定です。必要なエネルギー（2,000kcal）・体の表面積・効率・テニスコートや教室の広さは目安です。
+※人の形・空・太陽の弧・メーター・面積の図は、この動画のためにプログラムで描いたイメージです。
+
+■ 数字の出典と計算
+・東京の日射量：気象庁「過去の気象データ検索」東京 平年値（1991〜2020年）全天日射量 年 12.7MJ/m²、12月 8.1MJ/m²（1日あたり）https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47662
+・1日に必要なエネルギー：厚生労働省「日本人の食事摂取基準」の推定エネルギー必要量をもとにした大人の目安（約2,000kcal＝約8.37MJ、平均すると約97W）
+・植物の効率：Wikipedia「Photosynthetic efficiency」（ふつうの作物 1〜2%、植物 0.2〜2%、作物が実にたくわえるのは約0.25〜0.5%、光合成に使える光は約45%）https://en.wikipedia.org/wiki/Photosynthetic_efficiency
+・理論の限界 4.6%（C3植物）／6%（C4植物）：Zhu, Long, Ort (2008) "What is the maximum efficiency with which photosynthesis can convert solar energy into biomass?" Current Opinion in Biotechnology 19(2):153-159
+・ソーラーパネルの効率 約20%：市販品の目安
+・ごはん茶わん1杯（150g）約234kcal：日本食品標準成分表（八訂）精白米ごはん 156kcal/100g
+・テニスコート（ダブルス）23.77m×10.97m＝約261m²／教室 7m×9m＝63m²／たたみ1枚 約1.62m²（いずれも目安）
+・ウミウシ：Christa ほか (2014) "Plastid-bearing sea slugs fix CO2 in the light but do not require photosynthesis to survive" Proc. R. Soc. B 281: 20132493／Science News "Green sea slugs aren't solar powered after all"
+・計算：1日にとれる量＝0.9m²×12.7MJ×1%＝約0.114MJ＝約27kcal。必要な広さ＝8.37MJ÷（12.7MJ×効率）：1%→約66m²、4.6%→約14.3m²、20%→約3.3m²。冬＝8.37MJ÷（8.1MJ×0.5%）＝約207m²
+
+■ 写真
+・太陽：NASA/SDO（GSFC_20171208_Archive_e000790）https://images.nasa.gov/details/GSFC_20171208_Archive_e000790
+・国際宇宙ステーションの太陽電池パネル：NASA（iss049e004248）https://images.nasa.gov/details/iss049e004248
+・宇宙ステーションで育つ野菜：NASA（KSC-20190613-PH_KLS01_0007）https://images.nasa.gov/details/KSC-20190613-PH_KLS01_0007
+・サクラの葉："Cherry leaf (27410599201)" by Fermion（CC0）https://commons.wikimedia.org/wiki/File:Cherry_leaf_(27410599201).jpg
+・葉："Veins of Life" by Md.Farhan Nabil（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Veins_of_Life.jpg
+・ゴムの木の葉："Backlit ficus elastica leaf texture 2014 01" by Julian Herzog（CC BY 4.0）https://commons.wikimedia.org/wiki/File:Backlit_ficus_elastica_leaf_texture_2014_01.jpg
+・テニスコート："Aerial view of tennis courts in Cologne, Germany (50390585946)" by dronepicr（CC BY 2.0）https://commons.wikimedia.org/wiki/File:Aerial_view_of_tennis_courts_in_Cologne,_Germany_(50390585946).jpg
+・森の木々："Sunlit Forest Canopy in the Himalayan Foothills, Rishikesh, Uttarakhand" by Thevellichord（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Sunlit_Forest_Canopy_in_the_Himalayan_Foothills,_Rishikesh,_Uttarakhand.jpg
+・森："Dark tree trunk against sunlit green leaves, Potawatomi State Park, Wisconsin" by Z3lvs（CC0）https://commons.wikimedia.org/wiki/File:Dark_tree_trunk_against_sunlit_green_leaves,_Potawatomi_State_Park,_Wisconsin.jpg
+・ウミウシ（エリシア・クロロティカ）："Elysia-chlorotica-body" by Karen N. Pelletreau et al.（CC BY 4.0）https://commons.wikimedia.org/wiki/File:Elysia-chlorotica-body.jpg
+・サムネイルの写真：上の「サクラの葉」（Fermion, CC0）と、太陽：NASA（GSFC_20171208_Archive_e000759）
+写真は明るさ・色・切り抜きを調整しています。NASA の写真の使用は、NASA がこの動画を推薦・保証するものではありません。
+ライセンス：CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ ／ CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／ CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+■ ナレーション
+VOICEVOX:青山龍星
+
+■ BGM
+"Investigations" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+■ 効果音
+すべてプログラムで合成したものです
