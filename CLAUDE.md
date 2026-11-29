@@ -55,7 +55,7 @@
 
 ## 制作のスタイル（今までと同じ品質を守る）
 - ナレーション：VOICEVOX「青山龍星」（speaker 13）、speedScale 1.12。数字や漢字の読みは YOMI 表で直し、`python3 xaudio.py kana` で読みを必ず確認してから合成。
-- BGM：Kevin MacLeod（Investigations / Volatile Reaction、CC BY 4.0）。効果音はすべてプログラムで合成。
+- BGM：Kevin MacLeod（CC BY 4.0、incompetech.com からシェルで取れる）。**題材の雰囲気に合わせて選ぶ**（ユーザー指示 2026-11-30：地震の回で Investigations は明るすぎて不謹慎に見える）。対決・雑学・もしも系＝Investigations／緊張・危険＝Volatile Reaction／**地震・災害・防災・人の命にかかわる題材＝Inspired**（まじめで少し前向き）。BGMを自分で合成しない（「素人っぽい・AIっぽい」とユーザー評価）。曲名はクレジットに書く。効果音はすべてプログラムで合成。
 - 画像：Wikimedia Commons の自由ライセンス画像（クレジット必須）。Commons は 429 が出やすいので、ダメなら自作の絵で代用。
 - **検証系は @ko-ji（Experiment with PhysicsEngine）の型をまねる**（ユーザー指示 2026-11-27）：「本当に〜なのか試した結果」、条件を1つ変えて並べて同時に動かす、予想させてから実行。動き（落下・投げる・転がる・衝突）は `pipeline/physics.py` で物理の式から計算して描く。詳しくは insights.md の手法34〜39。
 - 構成：タイトル → データ比較 → ルール → 1回戦 → 結果 → 種明かし → 人数・条件を変えた表 → 決勝 → 結果 → まとめ（法則の話）→ コメント誘導。

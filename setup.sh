@@ -15,6 +15,7 @@ cp "$REPO/assets/fonts/BebasNeue-Regular.ttf" /home/claude/fonts/
 
 # BGM（Kevin MacLeod, CC BY 4.0）
 cd /home/claude/bgm
+[ -s Inspired.mp3 ] || curl -sSL -o Inspired.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inspired.mp3"
 [ -s Investigations.mp3 ] || curl -sSL -o Investigations.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3"
 [ -s Volatile_Reaction.mp3 ] || curl -sSL -o Volatile_Reaction.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3"
 
