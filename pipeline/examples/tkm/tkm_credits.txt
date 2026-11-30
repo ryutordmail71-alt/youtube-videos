@@ -1,0 +1,35 @@
+【クレジット】
+■ 写真（iNaturalist より。ライセンスは各写真に記載。色・明るさ・切り抜きを加工しています）
+・クマムシ：Jane V Thomas（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/339790375
+・クマムシ：Jane V Thomas（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/336865248
+・クマムシ：Jane V Thomas（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/354722309
+・クマムシ：Bryan Dickinson（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/392992748
+・コケの中のクマムシ：Robert Martin（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/238300616
+・クマムシの卵：Robert Martin（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/270104308
+・東京・上野公園のコケ：iNaturalist の投稿者（CC0）https://www.inaturalist.org/observations/195783568
+・東京・千代田区のコケ：iNaturalist の投稿者（CC0）https://www.inaturalist.org/observations/195847447
+・熊本・阿蘇のコケ：florawhite（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/202396908
+■ 写真（NASA。パブリックドメイン）
+・南極・サーストン島：NASA/Jim Yungel（GSFC_20171208_Archive_e000911）
+・南極半島：NASA/Goddard/Maria-Jose Vinas（GSFC_20171208_Archive_e001610）
+・国際宇宙ステーションから見た地球：NASA（iss024e006136）
+・国際宇宙ステーションから見たオーロラ：NASA（iss040e117941）
+・サムネイル・縦カバーは、上の写真（クマムシ Jane V Thomas https://www.inaturalist.org/observations/339790375 ／NASA iss024e006136）を切り抜き・加工して作りました。サムネイルの写真：NASA（iss024e006136）
+■ 音楽：「Investigations」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・南極で約30年凍っていたクマムシの蘇生と産卵（1983年11月に採集、−20℃で保存、2014年にとかす。卵19個のうち14個がふ化）：国立極地研究所 プレスリリース（2016年2月）／Tsujimoto M. ほか (2016) Cryobiology 72: 78–81
+・7.5GPa（約7万4千気圧）でも乾眠したクマムシが生存：Ono F. ほか (2016) Cogent Physics 3: 1167575（それまでの研究の紹介として）
+・ガンマ線 約5,000グレイでも半数が生存：Horikawa D.D. ほか (2006) International Journal of Radiation Biology 82(12): 843–848
+・宇宙の真空に10日間（2007年、ESA の衛星 FOTON-M3）：Jönsson K.I. ほか (2008) Current Biology 18(17): R729–R731
+・暑さ（乾眠：約82.7℃・1時間、活動中：約37.1℃・24時間で半数が死亡）：Neves R.C. ほか (2020) Scientific Reports 10: 94
+・Dsup（ヨコヅナクマムシのタンパク質。人の培養細胞で X線による DNA の傷が約40%減少）：Hashimoto T. ほか (2016) Nature Communications 7: 12808
+・地球の最低気温 −89.2℃（南極ボストーク基地、1983年）：世界気象機関（WMO）
+・絶対零度の近くまで冷やしてもクマムシが生きていた実験：Becquerel P. (1950)（乾眠状態）
+・マリアナ海溝の底 約1,070気圧（深さ約1万920m）、指先（1cm²）に約1.1トン：水深からの計算による目安
+・クマムシの体長 約0.1〜1mm、乾眠で体の水分が約85%→約3%：一般的な解説による目安
+・人間：放射線 約4グレイ（一度に全身に受けた場合、命が危なくなる目安）、宇宙服なしで意識を保てるのは約15秒：NASA などの解説による目安
+※数値は研究・資料による目安。研究によって使ったクマムシの種類がちがいます。
+※実データをもとにした、単純化した空想のシミュレーションです。

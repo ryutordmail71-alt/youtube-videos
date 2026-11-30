@@ -14,3 +14,4 @@
 - shinkai-kyodai ＝ 深海の超巨大生物ランキング（2026-11-29 20時枠。Wikimedia Commons の API から取得。Commons の検索は通ったが、en.wikipedia.org の API は 429 が続き、`/api/rest_v1/page/html/<記事>` は間をあければ通った。制作コードは pipeline/examples/dsg。ダイオウクラゲは自由ライセンスの写真が見つからず、絵で代用）
 
 - 2026-11-30：Commons（429）と Openverse（6時間待ち）が使えなかったときは、iNaturalist の API（api.inaturalist.org、CC BY / CC0 / CC BY-SA の写真）がシェルから使えた。`pipeline/examples/tvb/inat.py`（生き物の写真。森などの風景は、その土地の木の観察写真で代用）。クレジットは観察ページのURLと撮影者名。
+- kumamushi-genkai ＝ クマムシ vs 人間 5つの限界テスト（2026-12-01 04時枠）。クマムシ・コケは iNaturalist（meta.json）、南極・宇宙は NASA（ファイル名が nasa_id）。制作コードは pipeline/examples/tkm（/home/claude/tkm にコピーして ph/ に写真を置く前提。mixlib は /home/claude/gva）

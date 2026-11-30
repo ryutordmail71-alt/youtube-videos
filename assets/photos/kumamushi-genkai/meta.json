@@ -1,0 +1,128 @@
+{
+ "t1": {
+  "photo_id": 485718880,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485718880/original.jpeg",
+  "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/485718880/large.jpeg",
+  "lic": "cc-by",
+  "attr": "(c) Robert Martin, some rights reserved (CC BY)",
+  "obs": "https://www.inaturalist.org/observations/270104308",
+  "place": "Holbrook, Ipswich IP9 2QR, UK",
+  "captive": false,
+  "dims": {
+   "width": 1205,
+   "height": 1205
+  }
+ },
+ "t3": {
+  "photo_id": 612244268,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612244268/original.jpg",
+  "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/612244268/large.jpg",
+  "lic": "cc-by",
+  "attr": "(c) Jane V Thomas, some rights reserved (CC BY)",
+  "obs": "https://www.inaturalist.org/observations/336865248",
+  "place": "York, UK",
+  "captive": false,
+  "dims": {
+   "width": 2048,
+   "height": 892
+  }
+ },
+ "t5": {
+  "photo_id": 720272268,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720272268/original.jpg",
+  "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/720272268/large.jpg",
+  "lic": "cc-by",
+  "attr": "(c) Bryan Dickinson, some rights reserved (CC BY)",
+  "obs": "https://www.inaturalist.org/observations/392992748",
+  "place": "Conwy Principal Area, UK",
+  "captive": false,
+  "dims": {
+   "width": 2048,
+   "height": 1365
+  }
+ },
+ "t6": {
+  "photo_id": 618196576,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618196576/original.jpg",
+  "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/618196576/large.jpg",
+  "lic": "cc-by",
+  "attr": "(c) Jane V Thomas, some rights reserved (CC BY)",
+  "obs": "https://www.inaturalist.org/observations/339790375",
+  "place": "St Nicks Nature Reserve, York, UK",
+  "captive": false,
+  "dims": {
+   "width": 2048,
+   "height": 1365
+  }
+ },
+ "t8": {
+  "photo_id": 647052260,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647052260/original.jpg",
+  "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/647052260/large.jpg",
+  "lic": "cc-by",
+  "attr": "(c) Jane V Thomas, some rights reserved (CC BY)",
+  "obs": "https://www.inaturalist.org/observations/354722309",
+  "place": "Bishopthorpe, York, UK",
+  "captive": false,
+  "dims": {
+   "width": 2048,
+   "height": 1365
+  }
+ },
+ "t10": {
+  "photo_id": 424231986,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424231986/original.jpeg",
+  "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/424231986/large.jpeg",
+  "lic": "cc-by",
+  "attr": "(c) Robert Martin, some rights reserved (CC BY)",
+  "obs": "https://www.inaturalist.org/observations/238300616",
+  "place": "Silvermere/Ipswich Rd, Holbrook, Ipswich IP9 2QR, UK",
+  "captive": false,
+  "dims": {
+   "width": 1368,
+   "height": 1368
+  }
+ },
+ "m0": {
+  "photo_id": 357450905,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357450905/original.jpeg",
+  "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/357450905/large.jpeg",
+  "lic": "cc-by",
+  "attr": "(c) florawhite, some rights reserved (CC BY)",
+  "obs": "https://www.inaturalist.org/observations/202396908",
+  "place": "Aso, JP-KM, JP",
+  "captive": false,
+  "dims": {
+   "width": 2048,
+   "height": 1536
+  }
+ },
+ "m6": {
+  "photo_id": 344518049,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344518049/original.jpeg",
+  "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/344518049/large.jpeg",
+  "lic": "cc0",
+  "attr": "no rights reserved",
+  "obs": "https://www.inaturalist.org/observations/195783568",
+  "place": "Uenokoen, Taito City, Tokyo 110-0007, Japan",
+  "captive": false,
+  "dims": {
+   "width": 2048,
+   "height": 1536
+  }
+ },
+ "m7": {
+  "photo_id": 344650854,
+  "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344650854/original.jpeg",
+  "large": "https://inaturalist-open-data.s3.amazonaws.com/photos/344650854/large.jpeg",
+  "lic": "cc0",
+  "attr": "no rights reserved",
+  "obs": "https://www.inaturalist.org/observations/195847447",
+  "place": "Fujimi, Chiyoda City, Tokyo 102-0071, Japan",
+  "captive": false,
+  "dims": {
+   "width": 2048,
+   "height": 1536
+  }
+ }
+}
