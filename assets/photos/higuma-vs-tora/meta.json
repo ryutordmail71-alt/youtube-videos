@@ -1,0 +1,156 @@
+{
+"t1.jpg": {
+"photo_id": 174320045,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174320045/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/174320045/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Mila C., some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/104064223",
+"place": "Indiana, US",
+"captive": true,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"t2.jpg": {
+"photo_id": 170453308,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170453308/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/170453308/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Zo Clark, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/102015675",
+"place": "England, GB",
+"captive": true,
+"dims": {
+"width": 1599,
+"height": 1200
+}
+},
+"t3.jpg": {
+"photo_id": 676902476,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676902476/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/676902476/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/370542707",
+"place": "United States",
+"captive": true,
+"dims": {
+"width": 2048,
+"height": 1360
+}
+},
+"t4.jpg": {
+"photo_id": 540342712,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540342712/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/540342712/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Julien Lepage, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/299931844",
+"place": "Rhône-Alpes, FR",
+"captive": true,
+"dims": {
+"width": 2048,
+"height": 1152
+}
+},
+"tr.jpg": {
+"photo_id": 667163243,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667163243/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/667163243/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Tatyana Petrenko, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/365416161",
+"place": "Mikhaylovskiy rayon, RU-PR, RU",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"b1.jpg": {
+"photo_id": 334287109,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334287109/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/334287109/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Nathan Ruser, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/190661236",
+"place": "Kyoeicho, Rausu, Menashi District, Hokkaido 086-1816, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"b2.jpg": {
+"photo_id": 229905078,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229905078/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/229905078/large.jpg",
+"lic": "cc-by",
+"attr": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/134840341",
+"place": "日本、〒099-4356 北海道斜里郡斜里町遠音別村",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1367
+}
+},
+"b3.jpg": {
+"photo_id": 510120565,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510120565/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/510120565/large.jpg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/283874890",
+"place": "Rausu, Hokkaido, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1366
+}
+},
+"b4.jpg": {
+"photo_id": 229905119,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229905119/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/229905119/large.jpg",
+"lic": "cc-by",
+"attr": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/134840344",
+"place": "日本、〒099-4356 北海道斜里郡斜里町遠音別村",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"f1.jpg": {
+"photo_id": 509428384,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/509428384/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/509428384/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Tatyana Petrenko, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/283513223",
+"place": "Тернейский р-н, Приморский край, Россия",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"f2.jpg": {
+"photo_id": 98389141,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98389141/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/98389141/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Oleg Kosterin, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/61481217",
+"place": "Russia, Primorskiy Kray, Partizansk District, a hill in Tigrovoy Station environs",
+"captive": false,
+"dims": {
+"width": 1436,
+"height": 2048
+}
+}
+}

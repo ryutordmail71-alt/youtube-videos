@@ -1,0 +1,27 @@
+【クレジット】
+■ 写真（iNaturalist より。ライセンスは各写真に記載。色・明るさ・切り抜きを加工しています）
+・アムールトラ（動物園）：Mila C.（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/104064223
+・アムールトラ（動物園）：Matthew Inabinett（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/370542707
+・アムールトラ（動物園）：Julien Lepage（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/299931844
+・沿海地方のトラの足あと：Tatyana Petrenko（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/365416161
+・知床・羅臼のヒグマ：Nathan Ruser（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/190661236
+・知床のヒグマ：WATANABE Hitoshi 渡辺仁（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/134840341
+・羅臼の森のヒグマ：iNaturalist の投稿者（CC0）iNaturalist https://www.inaturalist.org/observations/283874890
+・シホテ・アリニ（テルネイ地区）の森：Tatyana Petrenko（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/283513223
+・沿海地方の森：Oleg Kosterin（CC BY 4.0）iNaturalist https://www.inaturalist.org/observations/61481217
+・サムネイル・縦カバーは、上の写真（知床・羅臼のヒグマ／アムールトラ（動物園） Julien Lepage／沿海地方の森）を切り抜き・加工して作りました。
+■ 地図：Natural Earth（パブリックドメイン）／world-atlas
+■ 音楽：「Investigations」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・トラとクマの関係（1992〜2013年、シホテ・アリニ。見つかった獲物763のうちクマ2.2%、フン430個のうち8.4%にクマ、クマがトラの獲物を横取り・交代で食べる）：Seryodkin I.V., Miquelle D.G., Goodrich J.M., Kostyria A.V., Petrunenko Y.K. (2018) Interspecific Relationships between the Amur Tiger and Brown and Asiatic Black Bears. Biology Bulletin 45(8): 853–864. doi:10.1134/S1062359018080149
+・GPS首輪の研究（2009〜2012年、獲物111のうちヒグマ1）：Miller C.S. ほか (2013) Journal of Mammalogy 94(4). doi:10.1644/12-MAMM-A-209.1
+・アムールトラの体長（頭胴長 170〜230cm、しっぽ100〜120cm）：秋田市大森山動物園
+・アムールトラのオスの体重 180〜306kg：ギネス世界記録「Largest feline carnivore」、トロント動物園
+・トラが獲物に飛びかかるときのジャンプ 5〜7m：トロント動物園「Amur Tiger」
+・ヒグマ（エゾヒグマ）オスの体長 約2m・体重 約150〜400kg：札幌市「ヒグマの生態」
+・ヒグマは日本最大の陸の動物：北海道庁
+※大きさ・重さは資料による目安（オス）。「大人 約1.5人ぶん」は大人を約65kgとした目安。弧の高さ・乗用車の長さ（約4.5m）はイメージです。
+※実データをもとにした、単純化した空想のシミュレーションです。
