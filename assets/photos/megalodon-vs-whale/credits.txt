@@ -1,0 +1,32 @@
+【クレジット】
+■ 写真（iNaturalist より。ライセンスは各写真に記載。色・明るさ・切り抜きを加工しています）
+・シロナガスクジラの潮ふき：iNaturalist の投稿者（CC0）https://www.inaturalist.org/observations/150778745
+・シロナガスクジラの尾びれ（メキシコ）：iNaturalist の投稿者（CC0）https://www.inaturalist.org/observations/155430378
+・シロナガスクジラの尾びれ（グリーンランド）：iNaturalist の投稿者（CC0）https://www.inaturalist.org/observations/172738494
+・シロナガスクジラ（ポルトガル）：Vsevolod Rudyi（CC BY 4.0）https://www.inaturalist.org/observations/346404914
+・シロナガスクジラ：Adam J. Searcy（CC BY 4.0）https://www.inaturalist.org/observations/32409309
+・シロナガスクジラ：Paul Coddington（CC BY 4.0）https://www.inaturalist.org/observations/277690290
+・シロナガスクジラの背中：iNaturalist の投稿者（CC0）https://www.inaturalist.org/observations/132059416
+・シロナガスクジラ（エクアドル）：Charlotte Kirchner（CC BY 4.0）https://www.inaturalist.org/observations/308326102
+■ 写真（Wikimedia Commons・Flickr。Openverse 経由。色・明るさ・切り抜きを加工しています）
+・メガロドンのかみあとが残るクジラ（パリエトバラエナ）の下あごの化石：★Kumiko★（CC BY-SA 2.0）https://commons.wikimedia.org/w/index.php?curid=57190358
+・メガロドンのあごの復元（ボルチモア国立水族館）：Serge Illaryonov（CC BY 3.0）https://commons.wikimedia.org/w/index.php?curid=9872213
+・メガロドンのあごの復元（テラス科学博物館）：JJonahJackalope（CC BY-SA 4.0）https://commons.wikimedia.org/w/index.php?curid=112283247
+・メガロドンのあごの復元：James St. John（CC BY 2.0）https://www.flickr.com/photos/47445767@N05/15333023711
+・メガロドンの歯の化石：Tomleetaiwan（CC0）https://commons.wikimedia.org/w/index.php?curid=27656601
+・サムネイル・縦カバーは、上の写真（メガロドンのあごの復元 JJonahJackalope（CC BY-SA 4.0）／シロナガスクジラの尾びれ（メキシコ, CC0）／シロナガスクジラ Adam J. Searcy（CC BY 4.0））を切り抜き・加工して作りました。
+■ 図（長さ・重さ・速さの棒、年代の帯、電車・おにぎり・スマホの絵）：自作
+■ 音楽：「Investigations」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・メガロドンの体長 約16m・体重 61トン以上・ふだんの泳ぐ速さ 秒速約1.4m・1日に約10万kcal・胃の大きさ 約1万リットル・長さ8mまでの獲物を丸ごと食べられた・食べたあと約2か月食べずに海をわたれた可能性：Cooper J.A. ほか (2022) Science Advances 8: eabm9424（スウォンジー大学ほかの発表）
+・メガロドンの最大体長 約24.3m・体重 最大約94トン（2025年の研究）、歯の大きさ 最大約18cm、かむ力の推定 108,514〜182,201N（ホホジロザメ 18,216N）、クジラの骨に残るメガロドンの歯のあと：ロンドン自然史博物館「Megalodon: the truth about the largest shark that ever lived」／かむ力：Wroe S. ほか (2008) Journal of Zoology 276: 336–342
+・メガロドンが生きていた時代（約2300万年前〜約360万年前）：ロンドン自然史博物館／Boessenecker R.W. ほか (2019) PeerJ 7: e6088
+・シロナガスクジラ 最大 約110フィート（約33.5m）・33万ポンド（約150トン）以上（南極の大きな個体）、ふだんの速さ 時速約5マイル（約8km）・短い間なら時速20マイル（約32km）以上：NOAA Fisheries「Blue Whale」
+・クジラの体の大きさの変化が始まったのは約450万年前、とても大きなクジラがいくつもの仲間で現れたのは約200〜300万年前：Slater G.J., Goldbogen J.A., Pyenson N.D. (2017) Proceedings of the Royal Society B 284: 20170546（シカゴ大学の発表）
+※「約18トンの重さで押しつける力」は 182,201N を重さに直した目安。「ホホジロザメの約10倍」「クジラは重さ約2.5倍・長さ約4倍（8mに対して）」は上の数字からの計算（目安）。
+※おにぎりは1個約180kcal、お風呂は1杯約200L、山手線の電車1両は約20m、スマホは約15cmとした目安です。
+※メガロドンの大きさ・力・速さは化石からの推定で、研究によって差があります。「勝つのは」は大きさでくらべた単純化した結論です。
+※実データをもとにした、単純化した空想のシミュレーションです。
