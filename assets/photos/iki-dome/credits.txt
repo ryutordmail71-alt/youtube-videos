@@ -1,0 +1,33 @@
+【クレジット】
+■ 写真（iNaturalist より。ライセンスは各写真に記載。色・明るさ・切り抜きを加工しています）
+・アカボウクジラ：Charlotte Kirchner（CC BY 4.0）https://www.inaturalist.org/observations/29073026
+・アカボウクジラ：Lucas Benaiche（CC BY-SA 4.0）https://www.inaturalist.org/observations/337795155
+・アカボウクジラ：bogsuckers（CC BY 4.0）https://www.inaturalist.org/observations/305373011
+・アカボウクジラ：bogsuckers（CC BY 4.0）https://www.inaturalist.org/observations/305357369
+・アカボウクジラ：Daniel Benák（CC BY 4.0）https://www.inaturalist.org/observations/132029772
+・マッコウクジラ：Daniel Benák（CC BY 4.0）https://www.inaturalist.org/observations/300883241
+・マッコウクジラの尾びれ：harum.koh（CC BY-SA 4.0）https://www.inaturalist.org/observations/6138044
+・マッコウクジラの潮ふき：Vsevolod Rudyi（CC BY 4.0）https://www.inaturalist.org/observations/129273061
+・キタゾウアザラシ：Nicole（CC BY 4.0）https://www.inaturalist.org/observations/143328091
+・キタゾウアザラシ：Garth Harwood（CC BY 4.0）https://www.inaturalist.org/observations/105012699
+■ 写真（Flickr。Openverse 経由。色・明るさ・切り抜きを加工しています）
+・素潜りをする人「Freediving the Ocean - Into the Light」：jayhem（CC BY 2.0）https://www.flickr.com/photos/54452028@N00/440785178
+・素潜りをする人「Freediving the Blue Hole, Dahab」：Lars Plougmann（CC BY-SA 2.0）https://www.flickr.com/photos/75062596@N00/130071888
+・プールで潜る人「Freediving: dynamic without fins」：jayhem（CC BY 2.0）https://www.flickr.com/photos/54452028@N00/3600586774
+・サムネイル・縦カバーは、上の写真（マッコウクジラ Daniel Benák（CC BY 4.0）／素潜りをする人 Lars Plougmann（CC BY-SA 2.0））を切り抜き・加工して作りました。
+■ 図（ストップウォッチ・時計・棒グラフ・山手線の輪・心臓の絵）：自作
+■ 音楽：「Investigations」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・ふつうの人の息止め 約30〜90秒、純粋な酸素を10分間吸ってから29分3秒、二酸化炭素がたまることで息をしたくなる：The Conversation／ウーロンゴン大学「The science behind a freediver's 29-minute breath-hold world record」（2025年9月）
+・息を止めた最長記録（男性）29分3秒（2025年6月）：ギネス世界記録「Freediver holds breath underwater for almost half an hour to smash iconic record」（2025年9月）
+・静止した息止め（スタティック・アプネア）11分54秒（2014年）：ギネス世界記録の認定（DeeperBlue「New Guinness World Record」2014年10月）
+・アカボウクジラの潜水 222分（3時間42分）、ふだんの潜水は多くが約1時間：Quick N.J. ほか (2020) Journal of Experimental Biology 223: jeb222109／Science News（2020年9月23日）
+・ゾウアザラシ 約2時間、マッコウクジラ 1時間以上、潜る動物の筋肉のミオグロビンは人間の約10倍、潜るときに心臓をゆっくりにし血の流れを変える：ナショナル ジオグラフィック（2013年6月）、Mirceta S. ほか (2013) Science 340: 1234192
+・ふつうの人の安全の目安（1分〜90秒）、純粋な酸素を吸うと長くなる：オハイオ州立大学 Wexner Medical Center「What happens when you hold your breath?」（2024年）
+※「ふつうの人の約10倍・約30倍」は約1分としたときの目安。「人間の世界記録の約7.6倍」は 222分÷29分3秒 の計算。山手線1周は約1時間とした目安（3時間42分 ≒ 約3.7周）。
+※潜る時間は動物の個体・条件によって大きく変わります。ここでの時間は、報告された記録や目安です。
+※世界記録は、安全の係がそばにいる場所で挑戦したものです。プールやお風呂で一人で息止めの練習をしないでください。
+※実データをもとにした、単純化した空想のシミュレーションです。
