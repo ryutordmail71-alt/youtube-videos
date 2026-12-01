@@ -1,0 +1,25 @@
+【クレジット】
+■ 写真（NASA。パブリックドメイン。色・明るさ・切り抜きを加工しています）
+・地球：NASA（PIA18033）
+・地球（Blue Marble 2007 West）：NASA/Goddard Space Flight Center（GSFC_20171208_Archive_e002131）
+・ユカタン半島の地形（スペースシャトルのレーダー観測）：NASA/JPL（PIA03379）
+・小惑星エロス（隕石のイメージとして使用。恐竜をほろぼした隕石そのものの写真ではありません）：NASA/JHUAPL（PIA02467）
+■ 写真（Flickr。Openverse 経由。色・明るさ・切り抜きを加工しています）
+・ティラノサウルスの頭の骨の化石：Steve Jurvetson（CC BY 2.0）https://www.flickr.com/photos/44124348109@N01/11847683823
+・サムネイル・縦カバーは、上の写真（地球 PIA18033・小惑星エロス PIA02467／ティラノサウルスの頭の骨 Steve Jurvetson（CC BY 2.0））を切り抜き・加工して作りました。
+■ 図（時計、大きさ・高さの棒、富士山・東京タワーの絵、津波の波、クレーターの断面、食べ物のつながり）：自作
+■ 音楽：「Inspired」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・隕石の大きさ（直径 約10km）・生き物の種類の約4分の3が絶滅：ロンドン自然史博物館「How an asteroid ended the age of the dinosaurs」ほか
+・衝突の速さ（秒速 約20km）・クレーターの大きさ（直径 約180km）・エネルギー（広島型原爆の10億倍以上）：NASA・各研究による推定値（目安。研究によって差があります）
+・衝突は北半球の春（化石の魚の骨の成長のあと）：During M.A.D. ほか (2022) Nature 603: 91–94
+・クレーターから約220kmの地点で、津波の高さ 約1.5km（衝突の約10分後）、48時間で世界のほとんどの海岸に届いた：Range M.M. ほか (2022) AGU Advances 3: e2021AV000627（NOAA・ミシガン大学の発表）
+・最初の1日でクレーターに約130mの岩や砂がたまり、その中に炭（山火事のあと）があった：Gulick S.P.S. ほか (2019) PNAS 116: 19342–19351「The first day of the Cenozoic」
+・飛び散った岩のつぶが落ちてくるときの熱と山火事：Robertson D.S. ほか (2013) JGR Biogeosciences ほか（推定）
+・細かいちりで、光合成ができないほどの暗さが約620日（2年近く）続いた：Senel C.B. ほか (2023) Nature Geoscience 16: 1033–1040（シミュレーション）
+※富士山は3776m、東京タワーは333m、東京〜大阪は直線で約400km、東京都の面積は約2194km²、山手線の輪の大きさは目安です。「東京都が約11個入る」はクレーターを直径180kmの円として計算した目安です。
+※画面の地球の色・暗さ、隕石の絵、波の輪などは説明のための演出です。
+※実データをもとにした、単純化した空想のシミュレーションです。
