@@ -1,0 +1,32 @@
+【クレジット】
+■ 写真（ライセンスは各写真に記載。色・明るさ・切り抜きを加工しています）
+・素もぐりをする人「Freediving the Ocean - Into the Light」：jayhem（CC BY 2.0）https://www.flickr.com/photos/54452028@N00/440785178
+・素もぐりをする人「Freediving the Blue Hole, Dahab」：Lars Plougmann（CC BY-SA 2.0）https://www.flickr.com/photos/75062596@N00/130071888
+・マッコウクジラ：Daniel Benák（CC BY 4.0）https://www.inaturalist.org/observations/300883241
+・アカボウクジラ：Lucas Benaiche（CC BY-SA 4.0）https://www.inaturalist.org/observations/337795155
+・東京スカイツリー：Akonnchiroll（CC0）https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_2023.jpg
+・富士山：Romain Guy（CC0）https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg
+・エベレスト：Carsten.nebel（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Mount_Everest_North_Face.jpg
+・深海のエビ：NOAA Office of Ocean Exploration and Research（パブリックドメイン）https://commons.wikimedia.org/wiki/File:Red_shrimp_Puerto_Rico_April_2015.png
+・しんかい6500「Visita ao navio Yokosuka e submarino Shinkai 6500」：Matheus Misumoto（CC BY 2.0、Flickr／Openverse 経由）
+・サムネイル・縦カバーは、上の写真（素もぐりをする人 Lars Plougmann（CC BY-SA 2.0）／マッコウクジラ Daniel Benák（CC BY 4.0））を切り抜き・加工して作りました。
+■ 図（海の断面・深さメーター・逆さのスカイツリー／山の形・風船・温度計・1円玉・車・魚の絵（イメージ））：自作
+■ 音楽：「Investigations」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・素もぐり（ノーリミット）の最深記録 214m（2007年）：ギネス世界記録「Freediving – no limit (men) (AIDA certified)」
+・スキューバの最深記録 332.35m（2014年）：ギネス世界記録「Deepest scuba dive in sea water」
+・レジャーダイビングの最大深度の目安 40m：PADI
+・深海＝水深200mより深い海：JAMSTEC（海洋研究開発機構）
+・日の光は水深1,000mより下には届かない、海の平均の深さ 約3,682m、チャレンジャー海淵 約10,900m（測り方で数十mちがう）、深海平原は深さ約3,000〜6,000mで海底の約半分、深海の水温は約1〜4℃：NOAA（アメリカ海洋大気庁）Ocean Facts／Ocean Exploration
+・マッコウクジラは1,000〜2,000mほどまで潜るとされる：NOAA Fisheries ほか（目安）
+・アカボウクジラの最深潜水 2,992m：Schorr G.S. ほか (2014) PLOS ONE 9(3): e92633
+・しんかい6500 最大潜航深度 6,500m：JAMSTEC
+・魚が見られた最深記録 8,336m（2022年9月、伊豆・小笠原海溝で撮影）：西オーストラリア大学・東京海洋大学（2023年4月発表）
+・東京スカイツリー 634m、富士山 3,776m、エベレスト 8,849m（2020年の測量）
+※気圧は「海面の1気圧＋水深10mごとに約1気圧」の目安（10,900mで約1,100気圧）。1円玉（直径2cm、面積約3.1平方cm）にかかる力は 1,100気圧×面積 で約3.5トン（乗用車1台を約1.5トンとして約2台ぶん）の目安。「約14倍」は 2,992÷214、「たった2%」は 214÷10,900 の計算。
+※山の形は横を縮めて表示しています。深海の魚の絵はイメージです。
+※息を止めて深く潜る挑戦はとても危険です。まねしないでください。
+※実データをもとにした、単純化した空想のシミュレーションです。
