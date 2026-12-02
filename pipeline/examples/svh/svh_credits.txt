@@ -1,0 +1,35 @@
+【クレジット】
+■ 写真（iNaturalist より。ライセンスは各写真に記載。色・明るさ・切り抜きを加工しています）
+・オオスズメバチ（東京都多摩市）：WATANABE Hitoshi 渡辺仁（CC BY 4.0）https://www.inaturalist.org/observations/138809159
+・オオスズメバチ（京都）：Niko Ioannidis（CC BY 4.0）https://www.inaturalist.org/observations/359530038
+・オオスズメバチ（宮城）：Timur Kalininsky（CC BY 4.0）https://www.inaturalist.org/observations/396830748
+・オオスズメバチと定規：Yoshihiro Tokue（CC BY 4.0）https://www.inaturalist.org/observations/20243473
+・オオスズメバチ（長野）：Lek Khauv（CC BY 4.0）https://www.inaturalist.org/observations/32142613
+・キイロスズメバチの巣（愛媛）：Samuele Papeschi（CC BY 4.0）https://www.inaturalist.org/observations/145046115
+・公園のキイロスズメバチ（宮城）：raibums（CC BY 4.0）https://www.inaturalist.org/observations/60695404
+・木の根元の巣の入り口：unipon（CC BY 4.0）https://www.inaturalist.org/observations/362397602
+・ホホジロザメ（オーストラリア）：brendanboyd（CC BY 4.0）https://www.inaturalist.org/observations/252279056
+■ 写真（Wikimedia Commons。色・明るさ・切り抜きを加工しています）
+・ホホジロザメ（グアダルーペ島）2枚：Sharkcrew（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Guadalupe_Island_Great_White_Shark_Face_On.jpg ／ https://commons.wikimedia.org/wiki/File:Guadalupe_Island_Great_White_Shark_Underwater.jpg
+・ホホジロザメ：Pterantula (Terry Goss)（CC BY 2.5）https://commons.wikimedia.org/wiki/File:White_shark.jpg
+・ホホジロザメ（南アフリカ）：Olga Ernst（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Carcharodon_carcharias,_Gansbaai_(South_Africa).jpg
+・海辺（イメージ、南アフリカ）：s9-4pr（CC BY 2.0）https://commons.wikimedia.org/wiki/File:De_Kelders,_Gansbaai.jpg
+・サムネイル・縦カバーは、上の写真（ホホジロザメ Sharkcrew（CC BY-SA 4.0）／オオスズメバチ WATANABE Hitoshi（CC BY 4.0）／ホホジロザメ Terry Goss（CC BY 2.5））を切り抜き・加工して作りました。
+■ 図（棒グラフ・人の形・屋根裏の図・目盛り・月の帯）：自作
+■ 音楽：「Inspired」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・ハチに刺されて亡くなった人（日本）2020年13人・2021年15人・2022年20人・2023年21人・2024年18人、2024年は18人中16人が60代以上：厚生労働省「人口動態統計」（死因：スズメバチ、ジガバチ及びミツバチとの接触）。年ごとの数は ハチお助け本舗「蜂の刺傷被害による年間死亡者数」のまとめで確認 https://hachi.otasuke-honpo.com/13103
+・2008〜2018年の11年間で、クマに襲われて亡くなった人22人（環境省のまとめ）・ハチに刺されて亡くなった人191人（人口動態統計）、サメや毒ヘビによる死亡はクマよりさらに少ない、ハチの毒の量は少なくアナフィラキシーが危ない、身の守り方：nippon.com「日本最強の殺人生物は、クマでも毒ヘビでもなく、ハチ！」（2020年7月）https://www.nippon.com/ja/japan-data/h00766/
+・刺されて約5分で気分が悪くなることがある、2回目以降が危ない、気分が悪くなったら救急車を：PRESIDENT Online（AERA dot.）「『ハチに2回さされたら死ぬ』は本当か?」（2024年6月）https://president.jp/articles/-/82452
+・夏から秋が危ない：東洋経済オンライン（2025年10月）https://toyokeizai.net/articles/-/908756
+・世界のサメ（人が手を出していないのにかまれた件）で亡くなった人：2024年4人、2025年9人、10年平均約6人：International Shark Attack File（フロリダ自然史博物館）2024年・2025年の報告 https://www.floridamuseum.ufl.edu/science/unprovoked-shark-bites-plummeted-in-2024 ／ https://www.floridamuseum.ufl.edu/science/global-shark-bites-return-to-average-in-2025-with-smaller-proportion-in-the-united-states/
+・ホホジロザメの長さ 約20フィート（約6m）・重さ4,000ポンド（約1.8トン）以上：NOAA Fisheries「White Shark」
+・ホホジロザメのかむ力（推定 約18,216N）：Wroe S. ほか (2008) Journal of Zoology 276: 336–342
+・オオスズメバチの大きさ（女王40〜50mm、2005年にギネス記録の5.5cm）、毒針 約5〜6mm、毒に警報フェロモン（仲間を呼ぶ成分）、巣を作る場所：ウィキペディア「オオスズメバチ」とその出典
+※「長さの差 約110倍」（6m÷5.5cm）、「約1.8トンの重さで押しつける力」（18,216Nを重さに直した値）、「日本のハチは世界中のサメの約3倍」（日本のハチ 2020〜24年の平均約17人 ÷ 世界のサメ 10年平均約6人）、「クマの約9倍」（191÷22）は上の数字からの計算（目安）です。
+※ハチの統計はスズメバチ・アシナガバチ・ミツバチなどをふくむ「ハチ全体」の数です。
+※月の色分け（夏から秋）は目安です。
+※実データをもとにした、単純化した空想のシミュレーションです。「勝ち」は単純化した比べ方の結果です。

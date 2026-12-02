@@ -1,0 +1,506 @@
+{
+"ws0": {
+"photo_id": 325558501,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325558501/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/325558501/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Cassidy Best, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/186305437",
+"place": "North Bay Ingonish, Victoria, NS, CA",
+"captive": false,
+"dims": {
+"width": 1066,
+"height": 1255
+}
+},
+"ws1": {
+"photo_id": 620718941,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620718941/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/620718941/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Maranda Hawkins, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/341026530",
+"place": "Navarre Beach, FL, USA",
+"captive": false,
+"dims": {
+"width": 1079,
+"height": 1300
+}
+},
+"ws2": {
+"photo_id": 347878476,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347878476/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/347878476/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Jess Mullins, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/197505170",
+"place": "North Pacific Ocean, CA, US",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"ws3": {
+"photo_id": 340007565,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340007565/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/340007565/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) harrier, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/193547598",
+"place": "Dare County, NC, USA",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"ws4": {
+"photo_id": 300047790,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300047790/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/300047790/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Pierre Tellier, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/578812",
+"place": "Kamay Botany Bay National Park, Australia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1364
+}
+},
+"ws5": {
+"photo_id": 6729986,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6729986/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/6729986/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) stevemerkley, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/5465367",
+"place": "1400 North Ocean Boulevard Delray Beach, FL 33483",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"ws6": {
+"photo_id": 599032381,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599032381/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/599032381/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Cricket Raspet, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/330357892",
+"place": "Pillar Point Harbor, CA, US",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"ws7": {
+"photo_id": 290568772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290568772/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/290568772/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Dirk Froebel, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/167713627",
+"place": "Gansbaai, 7220, Südafrika",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1363
+}
+},
+"ws8": {
+"photo_id": 209880224,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209880224/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/209880224/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Cricket Raspet, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/123863171",
+"place": "North Pacific Ocean, Pacifica, CA, US",
+"captive": false,
+"dims": {
+"width": 2008,
+"height": 2048
+}
+},
+"ws9": {
+"photo_id": 152417784,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152417784/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/152417784/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Doug Suitor, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/92087034",
+"place": "North Atlantic Ocean, Eastham, MA, US",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"ws10": {
+"photo_id": 591556939,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591556939/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/591556939/large.jpg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/326607684",
+"place": "South Africa",
+"captive": false,
+"dims": {
+"width": 1600,
+"height": 1200
+}
+},
+"ws11": {
+"photo_id": 757774100,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757774100/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/757774100/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Bryce Watts-Parker, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/411876841",
+"place": "Mallacoota, AU",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1152
+}
+},
+"ws12": {
+"photo_id": 451580189,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451580189/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/451580189/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) brendanboyd, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/252279056",
+"place": "Port Lincoln SA 5606, Australia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"ws13": {
+"photo_id": 328252923,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328252923/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/328252923/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Cricket Raspet, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/187669540",
+"place": "Palm Beach, CA, US",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"vm0": {
+"photo_id": 727760044,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727760044/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/727760044/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Timur Kalininsky, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/396830748",
+"place": "Район Аоба, Сендай, Мияги, Япония",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"vm1": {
+"photo_id": 104822583,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822583/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822583/large.jpg",
+"lic": "cc-by",
+"attr": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/65153222",
+"place": "日本、〒190-0200 東京都西多摩郡檜原村",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"vm2": {
+"photo_id": 754954227,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754954227/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/754954227/large.jpg",
+"lic": "cc-by",
+"attr": "(c) unipon, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/410483699",
+"place": "Japan",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"vm3": {
+"photo_id": 237303959,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237303959/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/237303959/large.jpg",
+"lic": "cc-by",
+"attr": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/138809159",
+"place": "日本、東京都多摩市一ノ宮",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1364
+}
+},
+"vm4": {
+"photo_id": 50384571,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50384571/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/50384571/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Lek Khauv, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/32142613",
+"place": "Oiwake, Karuizawa, Kitasaku District, Nagano, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"vm5": {
+"photo_id": 452434592,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452434592/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/452434592/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) yajapin, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/252718925",
+"place": "Nishikyo Ward, Kyoto, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1150
+}
+},
+"vm6": {
+"photo_id": 276553676,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/276553676/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/276553676/large.jpg",
+"lic": "cc-by",
+"attr": "(c) りなべる, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/160048930",
+"place": "青葉山ろく公園, 舞鶴市, 京都府, JP",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"vm7": {
+"photo_id": 578930218,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/578930218/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/578930218/large.jpg",
+"lic": "cc-by",
+"attr": "(c) リバー, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/319910466",
+"place": "猿江恩賜公園, 江東区, 東京都, JP",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"vm8": {
+"photo_id": 31244728,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31244728/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/31244728/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Yoshihiro Tokue, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/20243473",
+"place": "日本、神奈川県横浜市青葉区",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"vm9": {
+"photo_id": 164730387,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164730387/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/164730387/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) mami_t_t, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/98881207",
+"place": "日本、〒195-0064 東京都町田市小野路町４２３０",
+"captive": false,
+"dims": {
+"width": 1440,
+"height": 1079
+}
+},
+"vm10": {
+"photo_id": 579767633,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579767633/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/579767633/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Se Lena, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/320646424",
+"place": "Токай, Ота, Токио 143-0001, Япония",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"vm11": {
+"photo_id": 675225703,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675225703/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/675225703/large.jpg",
+"lic": "cc-by",
+"attr": "(c) リバー, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/369643191",
+"place": "第三公園, 多摩市, 東京都, JP",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"vm12": {
+"photo_id": 655975633,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655975633/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/655975633/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Niko Ioannidis, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/359530038",
+"place": "682-5 Higashikawarachō, Higashiyama Ward, Kyoto, 605-0951, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1537
+}
+},
+"vm13": {
+"photo_id": 748281263,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748281263/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/748281263/large.jpg",
+"lic": "cc-by",
+"attr": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/407212897",
+"place": "日本、〒206-0011 東京都多摩市関戸",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"vm14": {
+"photo_id": 661435031,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661435031/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/661435031/large.jpg",
+"lic": "cc-by",
+"attr": "(c) unipon, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/362397602",
+"place": "Japan",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"vm15": {
+"photo_id": 265004774,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265004774/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/265004774/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Samuele Papeschi, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/153433761",
+"place": "Noichicho Kamioka, Konan, Kochi 781-5234, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"vs0": {
+"photo_id": 1032283,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1032283/original.JPG",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/1032283/large.JPG",
+"lic": "cc-by-sa",
+"attr": "(c) harum.koh, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/818406",
+"place": "Sapporo-shi, Hokkaido Prefecture, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"vs1": {
+"photo_id": 531628774,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531628774/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/531628774/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Valentin Kosterin, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/295315796",
+"place": "Шушенский р-н, Красноярский край, Россия",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1570
+}
+},
+"vs2": {
+"photo_id": 745361459,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745361459/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/745361459/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Jiro Iguchi, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/405761773",
+"place": "日本、〒206-0021 東京都多摩市連光寺",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"vs3": {
+"photo_id": 249081336,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249081336/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/249081336/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Samuele Papeschi, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/145046115",
+"place": "Tomisatocho Tsuneyama, Shikokuchuo, Ehime 799-0645, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"vs4": {
+"photo_id": 97072750,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97072750/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/97072750/large.jpg",
+"lic": "cc-by",
+"attr": "(c) raibums, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/60695404",
+"place": "Aoba, Miyagi, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"vs5": {
+"photo_id": 757155973,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757155973/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/757155973/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Liem Malarney, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/411567808",
+"place": "Tsunashima Higashi 6-Chōme, Yokohama, Kanagawa, JP",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1367
+}
+}
+}
