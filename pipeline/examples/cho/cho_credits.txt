@@ -1,0 +1,27 @@
+【クレジット】
+■ 写真（ライセンスは各写真に記載。色・明るさ・切り抜きを加工しています）
+・東京タワー：Reinhold Möller Ermell（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Tokyo_Tower-20091017-RM-102813.jpg
+・東京スカイツリー：Akonnchiroll（CC0）https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_2023.jpg
+・富士山：Romain Guy（CC0）https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg
+・エベレスト：Carsten.nebel（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Mount_Everest_North_Face.jpg
+・旅客機「taken from my backyard 081」：planes, space, nature（パブリックドメイン）https://www.flickr.com/photos/158350039@N03/48330989612
+・宇宙から見た日本：Jeff Schmaltz, MODIS Land Rapid Response（NASA、パブリックドメイン）https://commons.wikimedia.org/wiki/File:Japan_(MODIS_2018-04-27).jpg
+・国会議事堂：Daderot（CC0）https://commons.wikimedia.org/wiki/File:National_Diet_Building_-_Tokyo,_Japan_-_DSC06736.JPG
+・国際宇宙ステーション：NASA（iss056e201248、パブリックドメイン）
+・サムネイル・縦カバーは、上のエベレストの写真（Carsten.nebel、CC BY-SA 3.0）を加工し、自作の札束の絵を重ねて作りました。
+■ 図（札束・メーター・10倍ごとのものさし・東京タワー／スカイツリー／山の形・建物・人・お米の袋・トラック・飛行機・宇宙ステーションの絵）：自作。お札の絵は、本物のデザインをまねしない無地のものです。
+■ 音楽：「Investigations」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・お札の厚さ 約0.1mm：国立印刷局（ファイナンシャルフィールド「100万円の厚さって何センチ? 重量はどれくらい?」より）。重さ 約1g（100万円で約100g）：同記事の目安
+・令和8年度（2026年度）一般会計予算 122兆3,092億円（2026年4月7日成立）：財務省／自由民主党「令和8年度予算が成立」
+・日本の総人口 1億2,243万人（2026年11月1日現在・概算値）：総務省統計局「人口推計」
+・東京タワー 333m、東京スカイツリー 634m、富士山 3,776m、エベレスト 8,849m（2020年の測量）
+・宇宙の入り口 高さ100km（カーマン・ライン。国際航空連盟が使う目安）、国際宇宙ステーションの高さ 約400km：NASA・JAXA
+・ジェット旅客機が飛ぶ高さ 約1万m（目安）
+※計算はすべて「1万円札1枚＝厚さ0.1mm・重さ1g」の目安：1億円（1万枚）＝1m・10kg、1兆円（1億枚）＝1万m・約100トン（10トントラック10台ぶん）、122.3兆円＝約1,220km。
+※「2時間47分」は1万枚を1秒に1枚、「約3年2か月」は1億枚を1秒に1枚、休まずに数えた計算。「約8,200円」は1兆円÷1億2,243万人、「約100万円」は122.3兆円÷1億2,243万人。「歩いて約13分」は分速80m（不動産の表示のきまり）の目安。3階建ては1階を約3mとした目安。
+※札束の横はば、塔や山の横はばは、見やすくするため縮めたり大きくしたりしています（高さは同じ縮尺）。
+※実データをもとにした、単純化した空想のシミュレーションです。
