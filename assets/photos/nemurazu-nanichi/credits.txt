@@ -1,0 +1,34 @@
+【クレジット】
+■ 写真（Wikimedia Commons。ライセンスは各写真に記載。色・明るさ・切り抜きを加工しています）
+・あくびをするニホンザルの子ども：Daisuke Tashiro（CC BY-SA 2.0）https://commons.wikimedia.org/wiki/File:Macaca_fuscata_juvenile_yawning.jpg
+・目覚まし時計：Santeri Viinamäki（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Classic_alarm_clock_20180513.jpg
+・目覚まし時計：Lankyrider（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Mechanical_Alarm_Clock.jpg
+・本棚の目覚まし時計：Nenad Stojkovic（CC BY 2.0）https://commons.wikimedia.org/wiki/File:Old_alarm_clock_on_the_bookshelf_-_50233824038.jpg
+・デジタル時計：Tbatb（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:A_digital_alarm_clock_in_Glasgow_(cropped).jpg
+・汐留から見た朝日：Alexandar Vujadinovic（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:A_sunrise_and_skyscrapers_as_seen_from_Shiodome,_Tokyo.jpg
+・ベッドのある部屋（イメージ）：Afifa Afrin（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Door_open;_empty_bed_with_pillow_and_side_pillow_01.jpg
+・ねむるネコ（イメージ）：Umberto Salvagnin（CC BY 2.0）https://commons.wikimedia.org/wiki/File:Sleeping_cat_on_her_back.jpg
+・ねむるネコ：Basile Morin（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Supine_cat_sleeping_on_the_back_on_a_bamboo_and_wicker_armchair_in_Don_Det_Laos.jpg
+・実験用のネズミ：Janet Stephens（パブリックドメイン）https://commons.wikimedia.org/wiki/File:Wistar_rat.jpg
+・実験用のネズミのケージ：Leiem（CC0）https://commons.wikimedia.org/wiki/File:Lab_rat_180202(1).jpg
+■ 写真（Flickr。Openverse 経由。色・明るさを加工しています）
+・夜の東京「Tokyo at Night」：fakelvis（CC BY-SA 2.0）https://www.flickr.com/photos/40933543@N00/4099238266
+・夜の渋谷「Shibuya Crossing at night.」：Simon le nippon（CC BY-SA 2.0）https://www.flickr.com/photos/32740887@N04/3905147183
+■ 写真（NASA。パブリックドメイン）
+・宇宙から見た夜の日本：NASA（iss073e0842595）
+・サムネイル・縦カバーは、上の写真（ニホンザル Daisuke Tashiro（CC BY-SA 2.0）／目覚まし時計 Lankyrider（CC BY-SA 4.0）／夜の東京 fakelvis（CC BY-SA 2.0））を切り抜き・加工して作りました。
+■ 図（時計・メーター・グラフ・日数のマス・脳の図）：自作
+■ 音楽：「Inspired」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・起きてから17時間は血中アルコール濃度0.05%、24時間は0.10%と同じくらい：米国 CDC/NIOSH（長時間労働のトレーニング資料）https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/impaired.html
+・17〜19時間起きていると反応時間が約50%遅くなる、6時間睡眠を約10日続けると24時間起き続けたのと同じくらいの低下、前頭前野が寝不足にとくに弱い、寝不足では自分の疲れに気づきにくい：ハーバード大学医学部 睡眠医学部門 https://sleep.hms.harvard.edu/node/75111
+・1963年12月28日〜1964年1月8日、アメリカで264時間（11日）起き続けた記録、3日目の吐き気と物忘れ、日がたつほど怒りっぽくなった、その後約14時間眠った、医学的には健康だった、ギネス世界記録が1996年に寝ない記録をやめた（体に害があるため）：NPR（2024年1月28日）https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record／Gulevich G., Dement W.C., Johnson L. (1966) Archives of General Psychiatry 15: 29–35
+・眠らせないネズミ10匹すべてが11〜32日のあいだに死ぬか死ぬ寸前になった、たくさん食べても体重が減った：Rechtschaffen A. ほか (1989) Sleep 12: 68–87
+・日本人の平均睡眠時間 7時間22分（OECD 33か国で最も短い）：OECD（2021年公表）、現代ビジネス（2025年2月）・Web担当者Forum（2025年3月）の記事による
+※「朝7時に起きた人」はわかりやすくするための仮定です。時刻・日数の表示は目安です。
+※「お酒と同じくらい」は、注意力・反応などの検査の成績をくらべたものです。
+※寝ないでいる挑戦は体に害があり危険です。まねしないでください。
+※実データをもとにした、単純化した空想のシミュレーションです。
