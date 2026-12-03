@@ -1,0 +1,31 @@
+【クレジット】
+■ 写真（Wikimedia Commons。色・明るさ・切り抜きを加工しています）
+・ファルコンズ・フライト（サウジアラビア）：Martin Lewison（CC BY 4.0）https://commons.wikimedia.org/wiki/File:Falcon%27s_Flight_(Six_Flags_Qiddiya_City)_2_(cropped).jpg
+・スチールドラゴン2000と揖斐川の橋（三重県）：Alpsdake（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Ibigawa_bridge_and_Steel_Dragon_2000.JPG
+・フォーミュラ・ロッサ（アラブ首長国連邦）：Jazon88（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Formula_Rossa_coaster.jpg
+・フォーミュラ・ロッサ：Stdragon04（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Formula_Rossa_Roller_Coaster_(7).JPG
+・フォーミュラ・ロッサ：Steven Lek（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Formula_Rossa_Ferrari_World.JPG
+・F-15（航空ショー）：Flickr user divemasterking2000（CC BY 2.0）https://commons.wikimedia.org/wiki/File:Pensacola_Airshow_2008,_Eagle%27s_afterburners.jpg
+・F-15：US Air Force from USA（Public domain）https://commons.wikimedia.org/wiki/File:F-15_-_Nellis_-_290114.jpg
+・F-15（雲の上で上昇）：Master Sgt. Michael Haggerty（Public domain）https://commons.wikimedia.org/wiki/File:An_F-15_Eagle_from_the_18th_Wing,_in_a_vertical_ascent_above_the_clouds_at_sunset,_fires_a_flare_and_blasts_afterburner_flames_F-3006-SPT-94-000005-XX-0026.jpg
+・航空自衛隊の F-15J（那覇）：Balon Greyjoy（CC0）https://commons.wikimedia.org/wiki/File:20181208_Mitsubishi_F-15J_landing_Naha_Air_Show_2018-67.jpg
+・操縦席（A-7D、アメリカ空軍博物館。イメージ）：United States Air Force（Public domain）https://commons.wikimedia.org/wiki/File:356th_Tactical_Fighter_Squadron_A-7D_70-970_at_USAF_Museum_Cockpit_Front.JPG
+・コースター「Orion」（アメリカ。イメージ）：Airtime Thrills Raw Footage（CC BY 4.0）https://commons.wikimedia.org/wiki/File:The_drop_of_the_roller_coaster_Orion,_at_Kings_Island.png
+・ループコースター MOMOnGA（よみうりランド。イメージ）：Jeremy Thompson（CC BY 2.0）https://commons.wikimedia.org/wiki/File:Loop_Coaster_MOMOnGA_-_Yomiuriland.jpg
+・コースター（ドイツ。イメージ）：Philippe-Minh Nguyen（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Hyper_Coaster_Land_of_Legends_1.jpg
+・サムネイル・縦カバーは、上の写真（コースター「Orion」Airtime Thrills Raw Footage（CC BY 4.0）／F-15 divemasterking2000（CC BY 2.0））を切り抜き・加工して作りました。
+■ 図（ゲージ・棒グラフ・人の形・コースの図）：自作
+■ 音楽：「Investigations」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・ファルコンズ・フライト：2025年12月31日開業、最高時速250km（世界一）、落差158m：Wikipedia「Falcons Flight」https://en.wikipedia.org/wiki/Falcons_Flight
+・スチールドラゴン2000：最高時速153km（ナガシマスパーランド、三重県）：Wikipedia「Steel Dragon 2000」https://en.wikipedia.org/wiki/Steel_Dragon_2000
+・フォーミュラ・ロッサ：4.9秒で時速240km、最大4.8G：ギネス世界記録（2026年4月）https://www.guinnessworldrecords.com/news/2026/4/formula-rossa-achieves-highest-ever-rollercoaster-launch-speed-to-extend-record-legacy ／発進中の最大1.7G・約2秒で時速100km：Wikipedia「Formula Rossa」
+・戦闘機の力は最大で9Gほど、Gがかかると視野がせまくなり、灰色・真っ暗になり、気を失うことがある、筋肉に力を入れる方法で強くなる：アメリカ連邦航空局（FAA）「Acceleration in Aviation: G-Force」https://www.faa.gov/pilots/safety/pilotsafetybrochures/media/acceleration.pdf
+・ふつうの人は約5Gで気を失う、特別なスーツと訓練でパイロットは9Gにたえる、1Gは1秒あたり時速約35kmの変化、くしゃみ約2.9G・スポーツカー（2.4秒で時速100km）約1.55G・いま動いているコースターで最大 約5.9G：Wikipedia「G-force」https://en.wikipedia.org/wiki/G-force とその出典
+・コースターの力は約6Gまでが目安（1959年のNASAの報告から）：Science News「Roller coaster safety is a matter of science」（2026年10月）https://www.sciencenews.org/article/extreme-roller-coaster-brain-safety
+※「戦闘機は高い空でマッハ2以上（時速2,000km以上）」は多くの戦闘機の最高速度の目安です。「速さの差 8倍以上」（2,000÷250）、「体重60kgなら288kg／540kg」（60kg×4.8／×9）は上の数字からの計算（目安）です。
+※コースの図のGの値（3.5Gなど）は説明のための目安です。
+※実データをもとにした、単純化した空想のシミュレーションです。「勝ち」は単純化した比べ方の結果です。
