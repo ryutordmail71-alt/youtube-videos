@@ -1,0 +1,34 @@
+【クレジット】
+■ 写真・絵（Wikimedia Commons。色・明るさ・切り抜きを加工しています）
+・パラケラテリウムの復元画：Dmitry Bogdanov（CC BY 3.0）https://commons.wikimedia.org/wiki/File:Indricotherium11.jpg
+・パラケラテリウムの復元模型（人の大きさとの比較つき）：Tim Bertelink（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Indricotherium.png
+・パラケラテリウムの頭骨（アメリカ自然史博物館）：Jonathan Chen（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Paraceratherium_AMNH.jpg
+・パラケラテリウムの全身骨格（複製）：Momotarou2012（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Indricotherium.jpg
+・パラケラテリウムの全身骨格（複製）：CooZone（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Indricotherium_skeleton.jpg
+・パラケラテリウムの化石が見つかった場所の地図：DagdaMor（CC BY 3.0）https://commons.wikimedia.org/wiki/File:Paraceratherium_distrbution.png
+・アフリカゾウ（オス、ナミビア）：Giles Laurent（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg
+・アフリカゾウ（オス、南アフリカ）：Charles J. Sharp（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:African_bush_elephant_(Loxodonta_africana)_male_Kruger_2.jpg
+・アフリカゾウの群れ：Cosal（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Elephant_family_near_Savanna_Lodge.jpg
+・アフリカゾウの群れ：Bernard DUPONT from FRANCE（CC BY-SA 2.0）https://commons.wikimedia.org/wiki/File:African_Elephants(Loxodonta_africana)_surrounding_an_African_Buffalo_(Syncerus_caffer)_old_bull_at_waterhole_..._(46331644605).jpg
+・パレオロクソドン・ナマディクスの復元画：Baperookamo（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Palaeoloxodon_namadicus-bpk.jpg
+・パレオロクソドン・ナマディクスのあごと牙の化石：Royroydeb（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Palaeoloxodon_namadicus.JPG
+・ナウマンゾウの復元画：Kohei Futaka（絵）, Takahiro Segawa ほか（CC BY 4.0）https://commons.wikimedia.org/wiki/File:Palaeoloxodon_naumanni_life_restoration.jpg
+・ナウマンゾウの骨格（北海道博物館）：タクナワン（CC0）https://commons.wikimedia.org/wiki/File:Palaeoloxodon_naumanni_Hokkaido_Museum_collection.jpg
+・都営新宿線 浜町駅のホーム：LERK（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Toei-subway-S10-Hamacho-station-platform-20190831-143612.jpg
+・ゴビ砂漠（イメージ）：Marcin Konsek（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Gobi,_krajobraz_pustyni_(23).jpg
+・サムネイル・縦カバーは、上の「パラケラテリウムの復元画」Dmitry Bogdanov（CC BY 3.0）と「アフリカゾウ（オス、ナミビア）」Giles Laurent（CC BY-SA 4.0）、「ゴビ砂漠」Marcin Konsek（CC BY-SA 4.0）を切り抜き・加工して作りました。
+■ 図（ものさし・棒グラフ・人の形・地下の断面図・立方体）：自作
+■ 音楽：「Investigations」Kevin MacLeod（incompetech.com）Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+■ 音声：VOICEVOX：青山龍星
+■ 効果音：プログラムで合成
+
+【出典（数値）】
+・パラケラテリウム：約3400万〜2300万年前、中国・モンゴル・パキスタンなどユーラシア、肩の高さ約4.8m、体重15〜20トン（最大の個体 17.1トン）、頭骨 約1.3m、葉を食べた、陸の哺乳類は約20トンが限界という説：Wikipedia「Paraceratherium」https://en.wikipedia.org/wiki/Paraceratherium とその出典
+・アフリカゾウ：大人のオスの平均 肩の高さ約3.2m・約6.0トン、記録に残る最大の個体 肩の高さ3.96m・推定10.4トン：Wikipedia「African bush elephant」https://en.wikipedia.org/wiki/African_bush_elephant
+・パレオロクソドン・ナマディクス：太ももの骨のかけら（1834年の記録、いまは見つかっていない）から肩の高さ5.2m・22トンと推定、研究者自身が「話半分に」としている、しっかりした骨からは4.35m・13トン、同じ研究でパラケラテリウムの最大は17.1トン：Wikipedia「Palaeoloxodon namadicus」https://en.wikipedia.org/wiki/Palaeoloxodon_namadicus
+・元の研究：Asier Larramendi（2016）「Shoulder height, body mass, and shape of proboscideans」Acta Palaeontologica Polonica 61(3) https://doi.org/10.4202/app.00136.2014
+・National Geographic「The largest beasts to walk the earth」（2015）https://www.nationalgeographic.com/science/article/the-largest-beasts-to-walk-the-earth
+・ナウマンゾウの化石（1976年2月、都営新宿線の工事中、日本橋浜町の地下約22m、12万〜15万年前の地層、3頭分）：tabi-mag「東京にもナウマンゾウがいた！日本で唯一の完全標本が浜町で出土」https://tabi-mag.jp/naumanni-hamacho/
+※「人の約1.9倍・約2.8倍」（3.2÷1.7、4.8÷1.7）、「アフリカゾウ約3頭分」（17÷6）、「ゾウより1.6m高い」（4.8−3.2）は上の数字からの計算（目安）です。化石の動物の大きさ・重さはすべて推定で、研究によって変わります。
+※「大きさが2倍で重さ8倍・骨の切り口の広さ4倍」は、形が同じまま大きくなると考えた単純化した説明です。
+※絵（復元画・模型）は、化石をもとに描かれた想像図です。
