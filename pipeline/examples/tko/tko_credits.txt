@@ -1,0 +1,34 @@
+※実データをもとにした、単純化した空想のシミュレーションです。歩く速さ（時速4km）・1日8時間・歩はば70cm・体重60kgは仮定の目安です。道のりは線路ぞいとし、JR東海道本線の営業キロ（東京〜大阪 556.4km）を目安にしました。実際に歩ける道とは距離が少しちがいます。
+※本当に大きな地震などで電車が止まったときは、むやみに歩いて帰らず、会社や学校など安全な場所にとどまることがすすめられています（内閣府「帰宅困難者対策のガイドライン」）。
+
+【データ・出典】
+・道のり：JR東海道本線の営業キロ（東京 0km、横浜 28.8km、小田原 83.9km、熱海 104.6km、静岡 180.2km、浜松 257.1km、豊橋 293.6km、名古屋 366.0km、米原 445.9km、京都 513.6km、大阪 556.4km）
+・新幹線のぞみ 東京〜新大阪 最速 2時間21分（JR東海の時刻表）
+・江戸時代の旅：国土交通省 関東地方整備局 横浜国道事務所「東海道Q&A」（日本橋〜京都三条大橋 約492km、徒歩で13〜15日前後、1日 約32〜40km・8〜10時間） https://www.ktr.mlit.go.jp/yokohama/tokaido/02_tokaido/04_qa/index4/answer2.htm
+・使うエネルギー：メッツ×体重(kg)×時間×1.05（厚生労働省「健康づくりのための身体活動基準」の計算式）、歩く（時速4km）＝3.0メッツの目安。おにぎり1個 約170kcalの目安
+・自転車：時速15km×1日8時間とした目安
+・帰宅困難者対策：内閣府（防災担当）「大規模地震の発生に伴う帰宅困難者等対策のガイドライン」
+・地図：Natural Earth（パブリックドメイン）の都道府県・湖のデータをもとに作成（naturalearthdata.com）
+
+【写真・絵】（Wikimedia Commons）
+・Tokyo Station (Marunouchi Building).jpg / Alexandr3126（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Tokyo_Station_(Marunouchi_Building).jpg
+・Osaka Station City 2024-06.jpg / Mr.ちゅらさん（CC0）https://commons.wikimedia.org/wiki/File:Osaka_Station_City_2024-06.jpg
+・Shinkansen N700S series photographed at Higashi-Tagonoura with Mount Fuji in the background, 10 April 2023.jpg / Takeshi Aida（CC BY-SA 2.0）https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_series_photographed_at_Higashi-Tagonoura_with_Mount_Fuji_in_the_background,_10_April_2023.jpg
+・Minato Mirai 21 202403.jpg / Sunwater~jawiki（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Minato_Mirai_21_202403.jpg
+・Odawara-jo.jpg / Akonnchiroll（CC BY 4.0）https://commons.wikimedia.org/wiki/File:Odawara-jo.jpg
+・Mount Fuji from Nihondaira.JPG / Alpsdake（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Nihondaira.JPG
+・Shizuoka City and Mount Fuji before sunrise.jpg / Alpsdake（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Shizuoka_City_and_Mount_Fuji_before_sunrise.jpg
+・Hamanako bridge.JPG / ぺ有家音（CC0）https://commons.wikimedia.org/wiki/File:Hamanako_bridge.JPG
+・Nagoya castle (53895).jpg / Syced（CC0）https://commons.wikimedia.org/wiki/File:Nagoya_castle_(53895).jpg
+・LakeBiwa 20190503 170513.jpg / Ka23 13（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:LakeBiwa_20190503_170513.jpg
+・Sanjo Ohashi over the Kamo River, Kyoto, August 2019.jpg / NevinThompson（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Sanjo_Ohashi_over_the_Kamo_River,_Kyoto,_August_2019.jpg
+・Nihonbashi Bridge Ichiryusai Hiroshige 1830s.png / Ichiryusai Hiroshige (1797–1858)（パブリックドメイン）https://commons.wikimedia.org/wiki/File:Nihonbashi_Bridge_Ichiryusai_Hiroshige_1830s.png
+・サムネイルの新幹線：上の Takeshi Aida（CC BY-SA 2.0）の写真の一部
+
+【音楽】
+"Investigations" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+ナレーション：VOICEVOX:青山龍星
+効果音：プログラムで合成
