@@ -1,0 +1,56 @@
+600年前に作られた本「ヴォイニッチ手稿」。文字はおよそ3万8000語。なのに、1語も読めません。第一次・第二次世界大戦で暗号を解いた専門家たちも挑みましたが、解けませんでした。いつ作られた本なのか、なぜ読めないのかを、わかっているデータで見ていきます。
+
+【この動画でわかること】
+・本の大きさ（23.5×16.2cm＝B5のノートよりひとまわり小さい）と、ページ数（約240ページ、もとは少なくとも272ページ）
+・2009年、アリゾナ大学が羊皮紙を炭素の量で調べた結果：紙が作られたのは1404〜1438年（約600年前）
+・記録に初めて出てくるのは1639年の手紙。そこから約400年、だれも読めていない
+・文字は20〜25種類、17万字以上、約3万8000語（ちがう単語は8000〜9000）
+・ふしぎな3つのクセ（単語の長さ・同じ単語が続く・ジップの法則）
+・植物の絵126ページ、星や円の絵、6ページ分の折り込みの図
+・2020年から、全ページをネットでだれでも見られる
+
+📌 3万8000語あるのに、1語も読めない。600年前の本の謎。
+
+💬 あなたは何だと思う？ 1.暗号 2.知らない言葉 3.意味のないでたらめ ― 番号でコメントしてね！
+
+0:00 600年前の、読めない本
+0:18 ヴォイニッチ手稿とは
+0:51 予想：何年前に作られた？
+1:03 答え：紙は1404〜1438年
+1:44 文字の数と、解けなかった専門家たち
+2:10 文字のふしぎなクセ
+2:52 謎だらけの絵
+3:20 いま、この本は
+3:40 まとめ
+
+※実データをもとにした、単純化した紹介です。文字・単語の数は研究者の数え方で少しちがう目安です。年代測定でわかったのは紙（羊皮紙）の年代で、文字を書いた年ではありません。「単語の長さ」「同じ単語が続く」のグラフや並びは説明のためのイメージ、ページの写真は本の中のさまざまなページです（測ったページそのものではありません）。だれが作ったか・何が書いてあるかは、わかっていません。
+
+#ヴォイニッチ手稿 #未解決 #謎 #雑学 #暗号 #都市伝説
+
+――――――――
+■出典
+・Wikipedia "Voynich manuscript"（大きさ・ページ数・文字と単語の数・各部分のページ数・ジップの法則・解読の歴史・2020年の公開）
+・アリゾナ大学による放射性炭素年代測定（2009年、羊皮紙 1404〜1438年）：University of Arizona 発表（ScienceDaily 2011年2月10日 "Experts determine age of book 'nobody can read'"）／voynich.nu "Radiocarbon dating"
+・イェール大学 バイネキ稀覯本・手稿図書館（Beinecke MS 408）
+■写真（Wikimedia Commons）
+・ヴォイニッチ手稿の各ページ（表紙・植物の絵・文字のページ・円の絵・折り込みの図・薬のびんの絵）：Beinecke Rare Book & Manuscript Library, Yale University / パブリックドメイン
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(1).jpg
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(119).jpg
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(120).jpg
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(125).jpg
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(155).jpg
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(158).jpg
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(160).jpg
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(167).jpg
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(172).jpg
+ https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(176).jpg
+・バイネキ図書館の外観：Jdbrandt at English Wikipedia / CC BY 3.0 / https://commons.wikimedia.org/wiki/File:Beinecke_Exterior.jpg
+・サムネイル：上のヴォイニッチ手稿のページ（パブリックドメイン）
+■BGM
+"Investigations" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+■ナレーション
+VOICEVOX：青山龍星
+■効果音
+プログラムで合成
