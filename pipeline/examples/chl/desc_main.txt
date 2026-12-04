@@ -1,0 +1,56 @@
+世界一辛い唐辛子「ペッパーX」は、ハバネロの何倍辛いのか？辛さの数字「スコヴィル値」で、ピーマンから世界一まで順番に並べて比べます。いちばん驚くのは、たった1グラムの辛さを水の量に直したときの数字です。
+
+【この動画でわかること】
+・辛さのものさし「スコヴィル値」のしくみ（1912年、アメリカの薬剤師が考えた方法）
+・ピーマン 0 → ハラペーニョ 2,500〜8,000 → ハバネロ 10万〜35万 → ブート・ジョロキア 約100万 → キャロライナ・リーパー 約164万 → ペッパーX 269万3000
+・答え：ペッパーXはハバネロの約8〜27倍（ハラペーニョの300倍以上、前の世界記録の約1.6倍）
+・乾かした唐辛子1グラムの辛さを消す水の量（目安）：ペッパーXは約2,700L＝お風呂13杯分
+・辛さの正体カプサイシンと、舌の「熱さセンサー」（2021年ノーベル賞）
+・鳥は辛さをほとんど感じない／辛くて困ったら水より牛乳
+
+📌 世界一辛い唐辛子は、たった1グラムでお風呂13杯分の水が辛くなる。
+
+💬 あなたが食べた、いちばん辛いものは？ コメントで教えてね！
+
+0:00 ハバネロより辛い唐辛子
+0:12 辛さのものさし「スコヴィル値」
+0:38 予想：世界一はハバネロの何倍？
+0:49 ピーマンから世界一まで、辛さくらべ
+1:13 答え：約8〜27倍
+1:38 水の量に直すと…
+2:14 辛さの正体カプサイシン
+2:51 鳥は辛さを感じない
+3:09 純粋なカプサイシンと、辛いときは牛乳
+3:34 まとめ
+
+※実データをもとにした、単純化した空想のシミュレーションです。スコヴィル値は品種・実によって幅のある目安です（ペッパーXとキャロライナ・リーパーはギネス世界記録の平均値）。「1グラムの辛さを消す水の量」は、スコヴィル値（うすめる倍率）を乾かした唐辛子1グラム＝水1mLとして水の量にたとえた仮定の計算です（お風呂1杯＝約200Lとして計算）。激辛の唐辛子は少量でも体調をくずすことがあります。まねして食べないでください。
+
+#唐辛子 #世界一辛い #ペッパーX #ハバネロ #雑学 #スコヴィル
+
+――――――――
+■出典
+・ギネス世界記録「Pepper X dethrones Carolina Reaper as world's hottest chilli pepper」（2023年10月16日。ペッパーX 平均269万3000 SHU、ウィンスロップ大学の測定／キャロライナ・リーパー 平均約164万 SHU）
+・各唐辛子のスコヴィル値の目安：Wikipedia "Scoville scale"、Culinary Lore "The Hottest Chili Peppers in the World (2026 Rankings)"
+・熱さを感じるセンサー（TRPV1）とカプサイシン：2021年ノーベル生理学・医学賞（温度と触覚の受容体の発見）
+・鳥がカプサイシンをほとんど感じないこと：Tewksbury & Nabhan (2001) Nature "Directed deterrence by capsaicin in chillies"
+■写真（Openverse 経由）
+・"Orange Habanero Peppers" by joncutrer（CC0 1.0）https://www.flickr.com/photos/47121680@N00/29416332137
+・"Habanero Peppers" by Gudlyf（CC BY 2.0）https://www.flickr.com/photos/80093862@N00/29395749210
+・"Jalapeno Peppers" by La Grande Farmers' Market（CC BY 2.0）https://www.flickr.com/photos/37884983@N03/3770586232
+・"Green Bell Pepper" by Sharunas Jurevic（CC BY 2.0）https://www.flickr.com/photos/51671102@N04/5572058548
+・"Bhut Jolokia" by Richard Elzey（CC BY 2.0）https://www.flickr.com/photos/54602205@N00/16226718915
+・"Carolina Reapers" by Richard Elzey（CC BY 2.0）https://www.flickr.com/photos/54602205@N00/15484770417
+・"Heap of Dried Red Chili Peppers" by qubodup（CC0 1.0）https://www.flickr.com/photos/21051491@N02/7698343400
+・Dried red chili peppers by Pritam Sonone（CC0 1.0）https://wordpress.org/photos/photo/72168ebc0a/
+・"Rose Breasted Grosbeak" by Me in ME（CC BY 2.0）https://www.flickr.com/photos/12357841@N02/14164153713
+・"Glass of Milk" by Push Doctor（CC BY 2.0）https://www.flickr.com/photos/150669121@N05/38641303596
+・ペッパーXは自由に使える写真がないため、「X」の札で表しています
+・サムネイル：上の "Habanero Peppers"（Gudlyf, CC BY 2.0）と乾燥唐辛子の写真（Pritam Sonone, CC0）を加工
+■BGM
+"Investigations" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+■ナレーション
+VOICEVOX：青山龍星
+■効果音
+プログラムで合成

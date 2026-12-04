@@ -1,0 +1,82 @@
+[
+ {
+  "file": "hab1.jpg",
+  "title": "Orange Habanero Peppers",
+  "creator": "joncutrer",
+  "license": "CC0 1.0",
+  "source": "https://www.flickr.com/photos/47121680@N00/29416332137",
+  "provider": "flickr"
+ },
+ {
+  "file": "hab2.jpg",
+  "title": "Habanero Peppers",
+  "creator": "Gudlyf",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/80093862@N00/29395749210",
+  "provider": "flickr"
+ },
+ {
+  "file": "jal2.jpg",
+  "title": "Jalapeno Peppers",
+  "creator": "La Grande Farmers' Market",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/37884983@N03/3770586232",
+  "provider": "flickr"
+ },
+ {
+  "file": "bell1.jpg",
+  "title": "Green Bell Pepper",
+  "creator": "Sharunas Jurevic",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/51671102@N04/5572058548",
+  "provider": "flickr"
+ },
+ {
+  "file": "dried1.jpg",
+  "title": "Heap of Dried Red Chili Peppers",
+  "creator": "qubodup",
+  "license": "CC0 1.0",
+  "source": "https://www.flickr.com/photos/21051491@N02/7698343400",
+  "provider": "flickr"
+ },
+ {
+  "file": "dried2.jpg",
+  "title": "A close-up view of a large quantity of dried red chili peppers spread out on a surface. The peppers are in varying shades of red, with some showing brown, dried spots. In the background, blurred trees and a distant landscape are visible beneath a clear sky. The scene conveys a vibrant and colorful collection of chilies, indicative of a recent harvest or drying process.",
+  "creator": "Pritam Sonone",
+  "license": "CC0 1.0",
+  "source": "https://wordpress.org/photos/photo/72168ebc0a/",
+  "provider": "wordpress"
+ },
+ {
+  "file": "ghost4.jpg",
+  "title": "Bhut Jolokia",
+  "creator": "Richard Elzey",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/54602205@N00/16226718915",
+  "provider": "flickr"
+ },
+ {
+  "file": "reaper4.jpg",
+  "title": "Carolina Reapers",
+  "creator": "Richard Elzey",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/54602205@N00/15484770417",
+  "provider": "flickr"
+ },
+ {
+  "file": "milk1.jpg",
+  "title": "Glass of Milk",
+  "creator": "Push Doctor",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/150669121@N05/38641303596",
+  "provider": "flickr"
+ },
+ {
+  "file": "birdb2.jpg",
+  "title": "Rose Breasted Grosbeak",
+  "creator": "Me in ME",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/12357841@N02/14164153713",
+  "provider": "flickr"
+ }
+]
