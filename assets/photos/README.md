@@ -16,3 +16,4 @@
 - 2026-11-30：Commons（429）と Openverse（6時間待ち）が使えなかったときは、iNaturalist の API（api.inaturalist.org、CC BY / CC0 / CC BY-SA の写真）がシェルから使えた。`pipeline/examples/tvb/inat.py`（生き物の写真。森などの風景は、その土地の木の観察写真で代用）。クレジットは観察ページのURLと撮影者名。
 - kumamushi-genkai ＝ クマムシ vs 人間 5つの限界テスト（2026-12-01 04時枠）。クマムシ・コケは iNaturalist（meta.json）、南極・宇宙は NASA（ファイル名が nasa_id）。制作コードは pipeline/examples/tkm（/home/claude/tkm にコピーして ph/ に写真を置く前提。mixlib は /home/claude/gva）
 - nihon-kiken-seibutsu ＝ 【長尺】日本の危険生物20選（2026-12-05 20時枠）。iNaturalist（meta.json・credits.txt）。hf/hfly/hnest は same-vs-suzumebachi、hb1/hb2 は higuma-vs-tora、sh2 は Commons（Sharkcrew）。制作コードは pipeline/examples/kgs（/home/claude/kgs にコピーして ph/ に写真を置く前提）。注意：写真の blur を毎フレーム変えると prnd.photo のキャッシュがふくらんで強制終了される（固定値にする）
+- juryoku-2bai ＝ 重力が2倍の地球で、最初に限界がくるのは？（2026-12-06 00時枠）。Openverse は6時間待ちで途中から使えず、ほかの回の写真（jintai-fushigi・ari-uchu-ookisa・shimei-tehai・dino-impact-24h）と NASA を使った。制作コードは pipeline/examples/grv（/home/claude/grv にコピーして ph/ に写真を置く前提）

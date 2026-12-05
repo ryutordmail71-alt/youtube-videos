@@ -1,0 +1,64 @@
+重力がいきなり2倍になったら、地球で最初に限界をむかえるのは何？候補は「脳に血を送る心臓」「体を支える骨」「世界一高い木」の3つ。体重計・ジャンプ・雨つぶ・お湯の温度の変化から、「余裕の倍率」で勝負させます。
+
+【この動画でわかること】
+・重力2倍：体重60kgの人は120kg、同じ速さでとぶジャンプは50cm→25cm、投げたボールの距離は半分
+・空気の量がそのままなら、地面の気圧は約2倍 → お湯は約120℃でわく／大きな雨つぶは秒速約9m→約13m
+・心臓：脳まで約30cm血を押し上げる。計算では約4倍の重力まで届く → セーフ（ただし立ちくらみしやすい）
+・骨：走る・とぶときの余裕は2〜4倍（研究）→ 重力2倍では1〜2倍でぎりぎり
+・世界一高い木（約116m）：水を引き上げられる限界は122〜130m、余裕はたった1.1倍
+・答え：最初に限界がくるのは世界一高い木。水が届くのは約80mまでで、てっぺんからかれていく
+・人間にとって本当に怖いのは「転ぶ」こと：重力2倍で1mから落ちる＝今の地球で2mから落ちる
+・法則：大きいものほど重力に弱い（重さは8倍、強さは4倍）
+
+📌 重力が2倍になると、世界一高い木（116m）はてっぺんまで水が届かなくなる。
+
+💬 重力が2倍の地球で、あなたがいちばん困ることは？ コメントで教えてね！
+
+0:00 重力がいきなり2倍に
+0:14 ルール
+0:25 予想：最初に限界がくるのは？
+0:38 体重計・ジャンプ・ボール
+0:56 空気・お湯・雨つぶ
+1:17 ものさし「余裕の倍率」
+1:29 1人目：心臓
+1:58 2人目：骨
+2:24 3人目：世界一高い木
+2:45 答え
+3:04 本当に怖いのは…
+3:10 「転ぶ」の衝撃
+3:35 大きいものほど重力に弱い
+4:01 まとめ
+
+※実データをもとにした、単純化した空想のシミュレーションです。変わるのは重力だけ（地球の大きさ・空気の量はそのまま）とした仮定の計算で、数字はすべて目安です。気圧は「空気の重さ×重力」で約2倍、雨つぶの速さは約1.4倍（√2倍）、ジャンプ・ボールは空気の抵抗を考えない単純な計算です。心臓は「心臓の高さの血圧 約100mmHg、脳まで約30cm」として計算した目安です。木に水が届く高さ（約80m）は、重力の分と木の中のまさつの分を合わせて単純化した目安です。
+
+#重力 #重力2倍 #雑学 #科学 #世界一高い木 #シミュレーション
+
+――――――――
+■出典
+・木の高さの限界 122〜130m：Koch, G. W. ほか (2004) "The limits to tree height" Nature 428: 851–854（Nature News 2004年4月19日）
+・世界一高い木（カリフォルニアのセコイアの仲間＝コースト・レッドウッド）約116m：Live Science "How tall can trees grow?"
+・骨の余裕（安全率）2〜4倍：Biewener, A. A. (1990) "Biomechanics of mammalian terrestrial locomotion" Science 250: 1097–1103
+・2気圧で水がわく温度 約120℃、大きな雨つぶの落ちる速さ 約9m/秒：一般的な物理のデータ（目安）
+■写真
+・"The Blue Marble (AS17-148-22727)" by NASA / Apollo 17（Public Domain）https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg
+・"Sunset (sts052-15-007)" by NASA（Public Domain）https://images.nasa.gov/details/sts052-15-007
+・"Redwoods straight up" by Mel B.（CC BY 2.0）https://www.flickr.com/photos/93587218@N00/298815847
+・"Giant Redwoods" by Bernt Rostad（CC BY 2.0）https://www.flickr.com/photos/67975030@N00/2878920184
+・"Big Tree in Redwood National Forest" by szeke（CC BY-SA 2.0）https://www.flickr.com/photos/43355249@N00/52298979874
+・"The biggest and most complete male T-Rex ever found" by Steve Jurvetson（CC BY 2.0）https://www.flickr.com/photos/44124348109@N01/11847683823
+・"Bathroom scale" by Magnus D（CC BY 2.0）https://www.flickr.com/photos/72092002@N00/4850859370
+・"Shibuya Crossing. Tokyo." by Bernard Spragg（Public Domain 1.0）https://www.flickr.com/photos/88123769@N02/43460991501
+・"Earth Observation (iss051e039977)" by NASA（Public Domain）https://images.nasa.gov/details/iss051e039977
+・"Rain" by kevin dooley（CC BY 2.0）https://www.flickr.com/photos/12836528@N00/9981209023
+・"The Human Brain Model 01" by Edeh Sophia（CC0）https://commons.wikimedia.org/wiki/File:The_Human_Brain_Model_01.jpg
+・"Camponotus japonicus on the tile floor of toilet - 1" by Kyu3a（CC BY-SA 4.0）https://commons.wikimedia.org/wiki/File:Camponotus_japonicus_on_the_tile_floor_of_toilet_-_1.jpg
+・写真の木はセコイアの仲間の森のイメージで、世界一高い木そのものではありません。骨の写真は恐竜の頭の骨の化石（イメージ）です
+・サムネイル：上の "The Blue Marble"（NASA, Public Domain）と "Redwoods straight up"（Mel B., CC BY 2.0）を加工
+■BGM
+"Investigations" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+■ナレーション
+VOICEVOX：青山龍星
+■効果音
+プログラムで合成
