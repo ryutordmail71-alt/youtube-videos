@@ -1,0 +1,62 @@
+{
+ "near.jpg": {
+  "credit": "NASA/GSFC/Arizona State Univ. (LRO) GSFC_20171208_Archive_e001861",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "far.jpg": {
+  "credit": "NASA/GSFC/Arizona State Univ. (LRO) GSFC_20171208_Archive_e001939",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "dscovr.jpg": {
+  "credit": "NASA/NOAA DSCOVR EPIC GSFC_20171208_Archive_e000670",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "seis.jpg": {
+  "credit": "NASA S69-59547",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "spa.jpg": {
+  "credit": "NASA art002e009283",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "vavilov.jpg": {
+  "credit": "NASA art002e009282",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "border.jpg": {
+  "credit": "NASA art002e012216",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "earthset.jpg": {
+  "credit": "NASA art002e021283",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "crescent.jpg": {
+  "credit": "NASA art002e009287",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "limb.jpg": {
+  "credit": "NASA art002e012702",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "clem_near.jpg": {
+  "credit": "NASA/JPL Clementine PIA00302",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ },
+ "clem_far.jpg": {
+  "credit": "NASA/JPL Clementine PIA00304",
+  "license": "Public domain (NASA)",
+  "source": "https://images.nasa.gov/"
+ }
+}
