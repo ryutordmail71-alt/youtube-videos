@@ -150,4 +150,7 @@ Amazon アソシエイトの商品を、雑学の問いから自然に紹介す�
 - 見た目：問いの部分は本物の写真（Openverse・iNaturalist・NASA）、大事な場面は Blender の3D（`/home/claude/b3d`。`pip install uv && uv venv -p 3.11 /home/claude/b3d && uv pip install --python /home/claude/b3d/bin/python bpy`。lib3d.py と shot_*.py をお手本に。CPUだけで遅いので 540×960・12〜16サンプル・数フレームおきに描いて間をまぜる。1場面30フレーム前後まで、描画は同時に2つまで）。
 - 音・品質チェック・retention_check（short）は通常のショートと同じ。BGMは題材の雰囲気で選ぶ。
 - 投稿：ブランチ `media-12` / `media-18`、Metricool で type="short"、公開。タイトルは問いの形（商品名は入れない）。説明欄にリンク・PR表記・特徴の出典・クレジット全文。
-- 終わったら `topics/affiliate.md` を「投稿済み」にして URL を書き、`analytics/videos.csv` に型「アフィリエイト」で1行足す。ユーザーには、タイトル・URL と「プロフィールのリンクに この商品が入っているか」を確認してもらう一言を送る。
+- 終わったら `topics/affiliate.md` を「投稿済み」にして URL を書き、`analytics/videos.csv` に型「アフィリエイト」で1行足す。
+- **商品リンクのまとめページ**（ユーザー指示 2026-12-05）：https://lit.link/charumeraP0A を YouTube のプロフィールに置いている（ショートの説明欄のリンクは押せないため）。lit.link は私たちからは編集できないので、投稿のたびにユーザーへ次の形で送り、公開時刻までに足してもらう：
+  「lit.link に足してください（いちばん上に）」ボタン名：<絵文字> <問いを短く> → <商品名>／URL：<アソシエイトのリンク>
+  あわせて、タイトル・公開時刻・YouTube の URL を短く知らせる。
