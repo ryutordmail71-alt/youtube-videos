@@ -150,6 +150,8 @@ Amazon アソシエイトの商品を、雑学の問いから自然に紹介す�
 - 見た目：問いの部分は本物の写真（Openverse・iNaturalist・NASA）、大事な場面は Blender の3D（`/home/claude/b3d`。`pip install uv && uv venv -p 3.11 /home/claude/b3d && uv pip install --python /home/claude/b3d/bin/python bpy`。lib3d.py と shot_*.py をお手本に。CPUだけで遅いので 540×960・12〜16サンプル・数フレームおきに描いて間をまぜる。1場面30フレーム前後まで、描画は同時に2つまで）。
 - 音・品質チェック・retention_check（short）は通常のショートと同じ。BGMは題材の雰囲気で選ぶ。
 - **チャンネルの馬（アイコン）を主役にする型**（ユーザー指示 2026-12-06：「アイコンの馬を動かして主役に、ちょっとおちゃらけた感じで」）：`assets/branding/horse_cutout.png` を声の大きさに合わせて跳ねさせ、首をかしげ、ふきだしでツッコむ。声は VOICEVOX:ずんだもん（speaker 3）。お手本 `pipeline/examples/uma_yasai/`。馬や動物につながる商品のときに使う。
+- **無料体験の紹介（定額報酬）も作る**（ユーザー指示 2026-12-07）：Kindle Unlimited・Audible など、登録1件ごとに決まった額がもらえる Amazon のサービス。お手本 `pipeline/examples/ku_books/`（500万冊を毎日1冊→1万3700年）。説明欄と画面に「無料期間のあとは月額○円で自動更新・期間内に解約すれば料金なし」を必ず入れる。
+- VOICEVOX は「さつ」（冊）をひらがなで書くと「サッ」と読む。数字＋「冊」は漢字で書く（例：五百万冊）。
 - **投稿はユーザーが手動でする**（ユーザー指示 2026-12-06）。Metricool で予約しない。できたショート（mp4）と説明欄の全文（txt）を SendUserFile でユーザーに送り、タイトル（問いの形・商品名は入れない）と lit.link に足すボタン名・URL を1通で知らせる。説明欄にはリンク・PR表記・特徴の出典・クレジット全文を入れる。
 - 終わったら `topics/affiliate.md` を「ユーザーに渡した」にして日時を書き、`analytics/videos.csv` に型「アフィリエイト」で1行足す（URL は分析担当があとで埋める）。
 - **商品リンクのまとめページ**（ユーザー指示 2026-12-05）：https://lit.link/charumeraP0A を YouTube のプロフィールに置いている（ショートの説明欄のリンクは押せないため）。lit.link は私たちからは編集できないので、投稿のたびにユーザーへ次の形で送り、公開時刻までに足してもらう：
