@@ -110,10 +110,14 @@ def small(im, s, y=1760, fill=(225, 230, 240)):
 def disclaimer(im):
     ImageDraw.Draw(im).text((W / 2, H - 60), '※研究データをもとにした、単純化した紹介です', font=F(BOLD, 25), fill=(220, 226, 236), anchor='mm', stroke_width=3, stroke_fill=(0, 0, 0))
 
-def pr_badge(im):
-    d = ImageDraw.Draw(im)
-    d.rounded_rectangle((40, 140, 160, 210), 10, fill=(255, 255, 255, 235))
-    d.text((100, 175), 'PR', font=F(BLACK, 44), fill=(20, 24, 36), anchor='mm')
+def pr_badge(im, y0=None):
+    """PR表示（細い白枠の「PR」）2026-12-06 ユーザー選択 B"""
+    y0 = (140 if H > W else 40) if y0 is None else y0
+    x0 = 44
+    lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle((x0, y0 + 6, x0 + 80, y0 + 56), 10, outline=(255, 255, 255, 220), width=3, fill=(0, 0, 0, 60))
+    d.text((x0 + 40, y0 + 31), 'PR', font=F(BOLD, 30), fill=(255, 255, 255, 255), anchor='mm')
+    im.alpha_composite(lay)
 
 def measure(im, x0, x1, y, label, prog):
     """細い白い線で長さを示す"""
