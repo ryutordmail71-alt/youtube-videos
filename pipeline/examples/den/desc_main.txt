@@ -1,0 +1,75 @@
+あなたの体を電気で動かすと、1日の電気代はいくら？ 食べ物のエネルギーをそのまま電気に置きかえて計算しました。ハツカネズミ・ネコ・アフリカゾウ・シロナガスクジラとも、順番にくらべます。本当に驚くのは、人間が自転車で電気を「作る」ほうでした。
+
+【この動画でわかること】
+・大人が1日に食べる約2,000kcalは、電気にすると約2.3kWh。ならすと約97ワット＝100ワットの電球1個分
+・1日の電気代は約72円（1kWh＝31円）。1年でも約2万6000円
+・脳はエネルギーの約20%を使う（体重では約2%）。約20ワット、1日約14円分
+・じっとしているときの電気代：ハツカネズミ（20g）約0.13円／ネコ（4kg）約7円／人間（60kg）約54円／アフリカゾウ（6トン）約1,700円／シロナガスクジラ（100トンとした場合）約1万4000円
+・クジラの体重は人間の約1,700倍なのに、電気代は約260倍。体重1kgあたりでは、ネズミはクジラの約50倍（大きい動物ほど省エネ＝クライバーの法則）
+・自転車の発電機を1時間こいで作れる電気は約0.1kWh＝たった3円分。そのために体は約340kcal（ごはん茶わん約1杯半）を使う
+・日本の全員（約1億2300万人）の体を電気で動かすと約1,200万kW＝100万kWの発電所 約12基分、1日約89億円
+
+📌 あなたの体は100ワットの電球1個分。1日の電気代は約72円。でも1時間こいで作れる電気は、たった3円分。
+
+💬 3円のために、1時間こぐ？ こがない？ コメントで教えてね！
+
+0:00 あなたの体を電気で動かすと1日いくら？
+0:14 ルール：食べ物のエネルギーを電気に
+0:31 予想
+0:42 1日2,000kcalは何ワット？
+0:56 100ワットの電球1個分
+1:08 答え：1日約72円
+1:21 脳は約20ワット
+1:33 動物でくらべる
+1:41 クライバーの法則
+1:57 ハツカネズミ
+2:10 ネコ
+2:17 人間
+2:31 アフリカゾウ
+2:42 シロナガスクジラ
+2:54 大きい動物ほど省エネ
+3:17 こんどは電気を作る
+3:24 1時間こいで3円分
+3:39 ごはん何杯分？
+4:07 日本の全員だと？
+4:25 まとめ
+
+※実データをもとにした、単純化した空想のシミュレーションです。数字はすべて目安です。食べ物のエネルギーをすべて電気に置きかえ、電気代は1kWh＝31円（税込の目安単価）で計算しました。大人の1日の食事量は約2,000kcalとしました（人によってちがいます）。動物の「じっとしているときのエネルギー」はクライバーの法則（70×体重kgの0.75乗 kcal/日）による目安で、実際の動物の消費エネルギーとは異なります。シロナガスクジラの体重は100トンと仮定しました（大きい個体は150トン以上）。自転車で続けて出せる力は約100W、筋肉の効率は約25%とした目安です。発電所は100万kWとして数えました。写真の脳は模型です。
+
+#雑学 #電気代 #人体 #シロナガスクジラ #シミュレーション #エネルギー #動物
+
+――――――――
+■出典・計算のもと
+・電気代の目安単価 31円/kWh（税込）：公益社団法人 全国家庭電気製品公正取引協議会（日本照明工業会 ガイドA139:2024 で引用）
+・大人の1日のエネルギー 約2,000kcal：農林水産省「食事バランスガイド」の成人の目安（2,200±200kcal）をもとにした目安
+・1kcal＝4.184kJ、1kWh＝3,600kJ で換算
+・脳のエネルギー 全体の約20%、体重の約2%：BioNumbers（BNID 100723、Roth & Dicke 2005）／BrainFacts.org "How Much Energy Does the Brain Use?"
+・クライバーの法則（基礎代謝 ＝ 70×体重^0.75 kcal/日）：Kleiber M. (1947) Physiological Reviews 27: 511–541
+・シロナガスクジラの体重（大きいものは150トン以上）：NOAA Fisheries "Blue Whale"
+・アフリカゾウ（オス）の体重 約6トン、ネコ 約4kg、ハツカネズミ 約20g：一般的な目安
+・筋肉の効率 約25%：一般的な目安（運動生理学）
+・ごはん茶わん1杯（150g）約234kcal：文部科学省「日本食品標準成分表（八訂）」精白米ごはん 156kcal/100g
+・日本の人口 約1億2300万人：総務省統計局「人口推計」
+・ワット数・電気代・倍率は、上の数字をもとにこのチャンネルで計算（目安）
+■写真（色・明るさ・切り抜きを加工しています）
+・"Incandescent Light Bulb in Rural Community Center" by jaliyaj（CC BY 2.0）https://www.flickr.com/photos/84303558@N00/4679866384
+・"Light Bulb" by tolomea（CC BY 2.0）https://www.flickr.com/photos/9604653@N05/5692381773
+・"Rescued Mouse" by CJ Isherwood（CC BY-SA 2.0）https://www.flickr.com/photos/30528809@N02/5255316003
+・"Felis catus-cat on snow (cropped)" by Von.grzanka（CC BY-SA 3.0）https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow_(cropped).jpg
+・"Elephant" by gudi&cris（CC BY 2.0）https://www.flickr.com/photos/54951409@N00/401930619
+・シロナガスクジラ：Adam J. Searcy（CC BY 4.0）https://www.inaturalist.org/observations/32409309
+・シロナガスクジラの潮ふき：iNaturalist の投稿者（CC0）https://www.inaturalist.org/observations/150778745
+・"The Human Brain Model 01" by Edeh Sophia（CC0）https://commons.wikimedia.org/wiki/File:The_Human_Brain_Model_01.jpg
+・"Leader bicycle in Tokyo" by Syced（CC0）https://commons.wikimedia.org/wiki/File:Leader_bicycle_in_Tokyo.jpg
+・西新宿の夜景 by panayota（CC0）https://commons.wikimedia.org/wiki/File:Skyscrapers_in_Nishi-Shinjuku_at_night_-_Shinjuku_Mitsui_Building,_Shinjuku_Sumitomo_Building_-_view_from_Hyatt_Regency_Tokyo_Building_(2016-05-18_by_panayota_@Pixabay_2190035).jpg
+・"Clouds and Clouds - Fawley Power Station" by Hythe Eye（CC BY 2.0）https://www.flickr.com/photos/74346810@N00/3095052057
+・サムネイル・縦カバー：上の "Incandescent Light Bulb in Rural Community Center"（jaliyaj, CC BY 2.0）を切り抜き・加工
+■図（ごはん・電球・メーター・棒グラフ・発電所のマーク）：自作
+■BGM
+"Investigations" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+■ナレーション
+VOICEVOX：青山龍星
+■効果音
+プログラムで合成
