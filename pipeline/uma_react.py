@@ -15,7 +15,11 @@ reactions.json の例：
   size : 馬の高さ px（縦の既定 420、横の既定 360）
 
 - 声は VOICEVOX「ずんだもん」（speaker 3）。VOICEVOX を先に起動しておく。
-- 馬は 画面の端から ぴょこっと出て、声に合わせて跳ね、言い終わると引っこむ。ずっと出しっぱなしにはしない。
+- 2つのモード：
+  ・ふつう（既定）：馬は 画面の端から ぴょこっと出て、言い終わると引っこむ。
+  ・常駐（"mode": "resident"）：馬が画面の端に小さくずっといて、ゆっくりゆれながらナレーションに小さくうなずく。
+    ツッコむときだけ少し大きくなって跳ねる。"rpos"（right/left）"ry"（足もとの高さ）"rsize"（高さ）、
+    "hide": [[開始秒, 終了秒], ...] で隠す区間（本編の終了画面の12秒など）。
 - 元の音（ナレーション＋BGM）は、馬がしゃべる間だけ少し下げる。
 - 間にナレーションが重なっていそうなら警告を出す（その t は直す）。
 """
@@ -93,6 +97,23 @@ def bubble(im, x, y, s, size, a, scale, tail_x):
     im.alpha_composite(sh, (0, 8)); im.alpha_composite(lay)
 
 
+def bubble2(im, x, y, s, size, a, scale, right):
+    """横向きのしっぽのふきだし（常駐モード用）"""
+    if a <= 0.01: return
+    W, H = im.size; f = ImageFont.truetype(BLACK, max(8, int(size * scale)))
+    bb = ImageDraw.Draw(im).textbbox((0, 0), s, font=f)
+    w, h = bb[2] - bb[0] + 60 * scale, bb[3] - bb[1] + 44 * scale
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    fill = (255, 255, 255, int(245 * a)); ol = (20, 24, 36, int(255 * a)); lw = max(2, int(5 * scale))
+    d.rounded_rectangle((x - w / 2, y - h / 2, x + w / 2, y + h / 2), int(30 * scale), fill=fill, outline=ol, width=lw)
+    ex = x + w / 2 - 2 if right else x - w / 2 + 2; tip = ex + (36 if right else -36)
+    d.polygon([(ex, y - 16), (ex, y + 16), (tip, y + 6)], fill=fill)
+    d.line([(ex + (0 if right else 0), y - 16), (tip, y + 6), (ex, y + 16)], fill=ol, width=lw)
+    d.text((x, y), s, font=f, fill=ol, anchor='mm')
+    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sh.putalpha(lay.getchannel('A').point(lambda v: int(v * 0.35)).filter(ImageFilter.GaussianBlur(10)))
+    im.alpha_composite(sh, (0, 8)); im.alpha_composite(lay)
+
+
 def main(src, rjson, out):
     cfg = json.load(open(rjson)); items = cfg['items']
     W, H, fps, dur = probe(src); vert = H > W
@@ -135,12 +156,54 @@ def main(src, rjson, out):
                             '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-b:v', br, '-maxrate', '4000k' if vert else '2000k', '-bufsize', '4000k',
                             '-pix_fmt', 'yuv420p', '-af', 'highpass=f=40,loudnorm=I=-14:TP=-2.5:LRA=11,alimiter=limit=0.8:level=false',
                             '-ar', '48000', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+    # 常駐モード：馬が画面の端に小さくずっといて、ナレーションに小さくうなずき、ツッコむときだけ大きくなる
+    resident = cfg.get('mode') == 'resident'
+    rs = cfg.get('rsize', 230 if vert else 200); rright = cfg.get('rpos', 'right') == 'right'
+    rby = cfg.get('ry', H - 95 if vert else H - 20)
+    nar = np.array([env[min(n - 1, int(j / FPS * SR))] for j in range(int(dur * FPS) + 2)])
+    nar = np.clip(nar / (np.percentile(nar, 95) + 1e-6), 0, 1); nar = np.convolve(nar, np.ones(5) / 5, 'same')
+    def draw_resident(im, t, act, hidden):
+        f = min(int(t * FPS), len(envh) - 1)
+        g = 0.0; it = act[0] if act else None
+        if it:
+            lt = t - (it['t'] - 0.3); out_t = it['t'] + it['d'] + 0.55 - t
+            g = min(ease_back(lt / 0.3), max(0.0, min(1.0, out_t / 0.25)))
+        vis = 1.0 if not hidden else g
+        e = envh[f] * g
+        scale = 1 + 0.12 * g + 0.05 * e
+        hh = rs * scale
+        # ふだん：ゆっくり息をするように小さくゆれ、ナレーションに合わせて小さくうなずく
+        nod = 5 * nar[min(f, len(nar) - 1)] * (1 - g) * math.sin(t * 7)
+        rot = (4 if rright else -4) + 2.0 * math.sin(t * 0.9) + nod + 6 * math.sin(t * 9) * e
+        hs = horse.get(hh, rot, not rright, 1 + 0.015 * math.sin(t * 2.2) + 0.05 * e)
+        cx = (W - hs.width * 0.40) if rright else hs.width * 0.40
+        cx += (hs.width * 0.8 * (1 - vis)) * (1 if rright else -1)
+        by = rby - 18 * e + 140 * (1 - vis)
+        sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).ellipse((cx - hh * 0.3, by - 16, cx + hh * 0.3, by + 16), fill=(0, 0, 0, int(80 * vis)))
+        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+        im.alpha_composite(hs, (int(cx - hs.width / 2), int(by - hs.height)))
+        if it:
+            lt = t - (it['t'] - 0.3); out_t = it['t'] + it['d'] + 0.55 - t
+            ba = min(1.0, max(0.0, (lt - 0.15) / 0.12)) * max(0.0, min(1.0, out_t / 0.2))
+            bs = 0.85 + 0.15 * ease_back(min(1.0, max(0.0, (lt - 0.15) / 0.2)))
+            # ふきだしは馬の横（画面の下の端）に出して、真ん中の文字・答えを隠さない
+            fs = int(it.get('fs', 58 if vert else 50))
+            bw = ImageDraw.Draw(im).textlength(it['text'], font=ImageFont.truetype(BLACK, fs)) + 70
+            bx = cx - hs.width * 0.5 - bw / 2 - 10 if rright else cx + hs.width * 0.5 + bw / 2 + 10
+            bubble2(im, bx, by - hs.height * 0.55, it['text'], fs, ba, bs, rright)
     fsz = W * H * 3; i = 0
     while True:
         buf = dec.stdout.read(fsz)
         if len(buf) < fsz: break
         t = i / fps; i += 1
         act = [it for it in items if it['t'] - 0.3 <= t <= it['t'] + it['d'] + 0.55]
+        if resident:
+            hidden = any(a <= t <= b for a, b in cfg.get('hide', []))
+            if hidden and not act: enc.stdin.write(buf); continue
+            im = Image.frombuffer('RGB', (W, H), buf).convert('RGBA')
+            draw_resident(im, t, act, hidden)
+            enc.stdin.write(im.convert('RGB').tobytes()); continue
         if not act: enc.stdin.write(buf); continue
         im = Image.frombuffer('RGB', (W, H), buf).convert('RGBA')
         for it in act:
