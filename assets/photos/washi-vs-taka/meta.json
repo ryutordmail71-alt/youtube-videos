@@ -1,0 +1,226 @@
+{
+"w1.jpg": {
+"photo_id": 55110712,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55110712/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/55110712/large.jpg",
+"lic": "cc-by",
+"attr": "(c) desertnaturalist, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/34973289",
+"place": "Rausu, Menashi District, Hokkaido, Japan",
+"captive": false,
+"dims": {
+"width": 1720,
+"height": 1652
+}
+},
+"w2.jpg": {
+"photo_id": 120859631,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120859631/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/120859631/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Morten Ross, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/73984584",
+"place": "Rausu, Hokkaido, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1353
+}
+},
+"w3.jpg": {
+"photo_id": 114047202,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114047202/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/114047202/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/70186850",
+"place": "Elizovskiy rayon, RU-KQ, RU",
+"captive": false,
+"dims": {
+"width": 1920,
+"height": 1920
+}
+},
+"w4.jpg": {
+"photo_id": 102482642,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102482642/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/102482642/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Christoph Moning, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/63814326",
+"place": "Nemuro, Hokkaidō, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1281
+}
+},
+"w5.jpg": {
+"photo_id": 245751013,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245751013/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/245751013/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Damien Mullin, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/143304746",
+"place": "Bouctouche, NB E4S 3B8, Canada",
+"captive": false,
+"dims": {
+"width": 1350,
+"height": 1256
+}
+},
+"t1.jpg": {
+"photo_id": 177059688,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177059688/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/177059688/large.jpg",
+"lic": "cc-by",
+"attr": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/105517323",
+"place": "日本、〒191-0001 東京都日野市栄町",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1366
+}
+},
+"t2.jpg": {
+"photo_id": 246234826,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246234826/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/246234826/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Se Lena, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/143566941",
+"place": "Токай, Ота, Токио 143-0001, Япония",
+"captive": false,
+"dims": {
+"width": 1553,
+"height": 1081
+}
+},
+"t3.jpg": {
+"photo_id": 478065886,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478065886/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/478065886/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/266098077",
+"place": "日本、〒206-0021 東京都多摩市連光寺",
+"captive": false,
+"dims": {
+"width": 1263,
+"height": 1893
+}
+},
+"t5.jpg": {
+"photo_id": 97501445,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97501445/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/97501445/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Andrey Gulivanov, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/60957324",
+"place": "Елагин остров, Санкт-Петербург, Россия",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"k1.jpg": {
+"photo_id": 182186101,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182186101/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/182186101/large.jpg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/108230463",
+"place": "Кедровая Падь, Приморский край, RU",
+"captive": false,
+"dims": {
+"width": 1620,
+"height": 1080
+}
+},
+"k2.jpg": {
+"photo_id": 174790900,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174790900/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/174790900/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Jagdish Singh Negi, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/104328429",
+"place": "Uttarakhand, IN",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"c1.jpg": {
+"photo_id": 612408772,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612408772/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/612408772/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Кирилл, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/336945090",
+"place": "Андаманские и Никобарские острова, Индия",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"c2.jpg": {
+"photo_id": 30258294,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30258294/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/30258294/large.jpg",
+"lic": "cc-by-sa",
+"attr": "(c) 尹若宇, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/19648895",
+"place": "台灣彰化縣",
+"captive": false,
+"dims": {
+"width": 1780,
+"height": 1187
+}
+},
+"h1.jpg": {
+"photo_id": 17316283,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17316283/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/17316283/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Shirley Zundell, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/12075369",
+"place": "Red Rocks Park, South Burlington, VT 05403, USA",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1832
+}
+},
+"i1.jpg": {
+"photo_id": 120823804,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120823804/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/120823804/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Morten Ross, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/73963285",
+"place": "Tokke Municipality, Norway",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1363
+}
+},
+"i2.jpg": {
+"photo_id": 629505155,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629505155/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/629505155/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Brooke J., some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/345421527",
+"place": "Santa Ana Valley Rd, Hollister, CA, US",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1434
+}
+}
+}
