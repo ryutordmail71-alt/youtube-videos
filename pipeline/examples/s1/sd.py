@@ -71,62 +71,75 @@ def window(t, dep, L):
         inner = Image.blend(inner, Image.new('RGB', inner.size, 'white'), 0.6)
     return inner
 
-def burst(d, cx, cy, r0, r1, n=14, col=(255, 230, 80), w=8):
-    for i in range(n):
-        a = i * 2 * math.pi / n
-        d.line((cx + r0 * math.cos(a), cy + r0 * math.sin(a), cx + r1 * math.cos(a), cy + r1 * math.sin(a)), fill=col, width=w)
+def overlay(fr, draw_fn):
+    ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); draw_fn(ImageDraw.Draw(ov))
+    fr.paste(ov, (0, 0), ov)
 
 def draw_horse(fr, img, bx, by, emo, lt, t, talking, flip, is_k):
-    dx = dy = 0; rot = 0; sc = 1.0
+    dx = dy = 0; rot = 0; sx = sy = 1.0; tint = None
     if emo == 'idle':
         dy = -math.sin(t * 2 + (1 if is_k else 0)) * 4
     elif emo == 'normal':
-        dy = -abs(math.sin(t * 14)) * 26 if talking else 0; rot = math.sin(t * 9) * 5 * flip if talking else 0
+        dy = -abs(math.sin(t * 14)) * 22 if talking else 0; rot = math.sin(t * 9) * 4 * flip if talking else 0
     elif emo in ('surprise', 'react_surprise'):
-        big = 1.0 if emo == 'surprise' else 0.6
-        j = ease(lt / 0.18) if lt < 0.18 else max(0, 1 - (lt - 0.18) / 0.5)
-        dy = -85 * big * j; sc = 1 + 0.12 * big * j
-        if lt > 0.18: dx = math.sin(lt * 70) * 10 * big * max(0, 1 - (lt - 0.18) / 0.8)
-        rot = -8 * flip * j
+        big = 1.0 if emo == 'surprise' else 0.5
+        if lt < 0.08:            # 溜め（つぶれる）
+            k = lt / 0.08; sx, sy = 1 + 0.10 * big * k, 1 - 0.12 * big * k
+        elif lt < 0.30:          # 跳ねる（のびる）
+            k = (lt - 0.08) / 0.22; dy = -95 * big * math.sin(math.pi * k); sx, sy = 1 - 0.08 * big, 1 + 0.12 * big
+        elif lt < 0.42:          # 着地（つぶれる）
+            k = (lt - 0.30) / 0.12; sx, sy = 1 + 0.08 * big * (1 - k), 1 - 0.08 * big * (1 - k)
+        else:                    # 余韻のふるえ
+            dx = math.sin(lt * 55) * 7 * big * max(0, 1 - (lt - 0.42) / 0.6)
     elif emo == 'scared':
-        dx = math.sin(t * 80) * 7; sc = 0.94; dy = 10
+        dx = math.sin(t * 70) * 5; sx = sy = 0.95; dy = 8; tint = (110, 150, 255, 70)
     elif emo == 'smug':
-        rot = math.sin(t * 6) * 5 * flip; dy = -abs(math.sin(t * 7)) * 12 if talking else 0
+        rot = math.sin(t * 5) * 4 * flip; dy = -abs(math.sin(t * 6)) * 10 if talking else 0
     elif emo == 'think':
-        rot = 14 * flip * ease(lt / 0.3); dy = -abs(math.sin(t * 10)) * 10 if talking else 0
-    im = img
-    if sc != 1.0: im = im.resize((int(img.width * sc), int(img.height * sc)), Image.BICUBIC)
+        rot = 12 * flip * ease(lt / 0.35); dy = -abs(math.sin(t * 9)) * 8 if talking else 0
+    im = img.resize((max(1, int(img.width * sx)), max(1, int(img.height * sy))), Image.BICUBIC) if (sx, sy) != (1.0, 1.0) else img
+    if tint:
+        col = Image.new('RGBA', im.size, tint); col.putalpha(Image.eval(im.getchannel('A'), lambda v: v * tint[3] // 255))
+        im = Image.alpha_composite(im, col)
     im = im.rotate(rot, resample=Image.BICUBIC, expand=True)
     x = int(bx + dx - (im.width - img.width) / 2); y = int(by + dy - (im.height - img.height))
     x = max(10, min(W - 10 - im.width, x))
-    d = ImageDraw.Draw(fr)
-    hx = x + im.width // 2; hy = y + 40
-    if emo in ('surprise', 'react_surprise') and lt < 1.2:
-        burst(d, hx, y + im.height // 2, 175, 245, col=(255, 235, 90) if emo == 'surprise' else (255, 255, 255))
-    fr.paste(im, (x, y), im)
-    d = ImageDraw.Draw(fr)
-    if emo in ('surprise', 'react_surprise') and lt < 1.2:
-        if emo == 'surprise':
-            text_c(d, (hx + 130 * flip, hy + 30), '！！', 96, fill=(255, 60, 60), stroke=10, sc='white')
-        else:
-            text_c(d, (hx + 110 * flip, hy - 10), '！', 90, fill=(255, 60, 60), stroke=8, sc='white')
+    cx, cy = x + im.width // 2, y + im.height // 2
+    if emo in ('surprise', 'react_surprise') and lt < 0.7:
+        def ring(d):
+            k = lt / 0.7; r = 120 + 160 * ease(k); a = int(150 * (1 - k))
+            d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(255, 255, 255, a), width=max(2, int(10 * (1 - k))))
+            if emo == 'surprise':
+                for i in range(10):          # 細い動きの線（白・半透明）
+                    ang = i * 2 * math.pi / 10 + 0.3
+                    r0, r1 = 150 + 60 * k, 190 + 90 * k
+                    d.line((cx + r0 * math.cos(ang), cy + r0 * math.sin(ang), cx + r1 * math.cos(ang), cy + r1 * math.sin(ang)), fill=(255, 255, 255, a), width=3)
+        overlay(fr, ring)
     if emo == 'scared':
-        for i in range(4):
-            xx = x + 40 + i * 40
-            d.line((xx, y + 20, xx, y + 120), fill=(110, 140, 255), width=7)
-        dyy = (t * 120) % 60
-        d.ellipse((x + im.width - 40, y + 60 + dyy, x + im.width - 10, y + 100 + dyy), fill=(150, 210, 255))
-        text_c(d, (hx, y - 30), 'ガクブル', 50, fill=(150, 190, 255), stroke=6)
+        def cold(d):
+            for i in range(3):
+                yy = y + 20 + ((t * 90 + i * 40) % 120)
+                d.line((x + 30 + i * 22, yy, x + 30 + i * 22, yy + 40), fill=(170, 200, 255, 120), width=3)
+        overlay(fr, cold)
+    fr.paste(im, (x, y), im)
     if emo == 'smug' and is_k:
-        for (gx, gy), ph in (((54, 133), 0), ((168, 96), 1.5)):
-            k = (math.sin(t * 8 + ph) + 1) / 2
-            if k > 0.5:
-                r = 14 + 12 * k; cx = x + (im.width - gx) if flip < 0 else x + gx
-                cx = x + im.width - (img.width - gx) if flip < 0 else x + gx
-                cy = y + gy
-                d.line((cx - r, cy, cx + r, cy), fill='white', width=5); d.line((cx, cy - r, cx, cy + r), fill='white', width=5)
+        ph = (t * 0.9) % 1.6
+        if ph < 0.5:   # 眼鏡に光がすっと走る
+            k = ph / 0.5
+            def glint(d):
+                for (gx, gy) in ((54, 133), (168, 96)):
+                    px = x + im.width - (img.width - gx) if flip < 0 else x + gx
+                    py = y + gy; o = -24 + 48 * k
+                    d.line((px + o - 10, py - 18, px + o + 10, py + 18), fill=(255, 255, 255, int(200 * math.sin(math.pi * k))), width=6)
+            overlay(fr, glint)
     if emo == 'think':
-        text_c(d, (hx + 140 * flip, hy - 10 + math.sin(t * 5) * 8), '？', 110, fill='white', stroke=10, sc=(60, 140, 60))
+        n = min(3, int(lt / 0.25) + 1)
+        def dots(d):
+            bxx = cx + 150 * flip; byy = y + 20
+            d.rounded_rectangle((bxx - 70, byy - 34, bxx + 70, byy + 34), 34, fill=(255, 255, 255, 230))
+            for i in range(n):
+                d.ellipse((bxx - 42 + i * 34, byy - 8, bxx - 26 + i * 34, byy + 8), fill=(60, 70, 80, 255))
+        overlay(fr, dots)
 
 def frame(t):
     L = cur_line(lines, t) or lines[0]; dep = depth_at(t)
