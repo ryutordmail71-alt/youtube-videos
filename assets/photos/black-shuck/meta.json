@@ -1,0 +1,107 @@
+{
+ "door": {
+  "artist": "Spencer Means",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "The 15th C. north door with scorch marks, some say left by the Devil's hand, Holy Trinity Church, Blythburgh, Suffolk, England",
+  "source": "https://www.flickr.com/photos/28643687@N08/12970944634"
+ },
+ "church": {
+  "artist": "hugh llewelyn",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "Blythburgh Church (Holy Trinity)",
+  "source": "https://www.flickr.com/photos/58433307@N08/49907961493"
+ },
+ "dog1": {
+  "artist": "Scott 97006",
+  "lic": "CC BY 2.0",
+  "image": true,
+  "title": "Beautiful Black Dog",
+  "source": "https://www.flickr.com/photos/29487672@N07/14484533350"
+ },
+ "river": {
+  "artist": "Christopher Hilton",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "River Blyth looking towards Blythburgh church",
+  "source": "https://www.geograph.org.uk/photo/2865144"
+ },
+ "door2": {
+  "artist": "Spencer Means",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "The north door with the old weathercock above it, Holy Trinity Church, Blythburgh, Suffolk, England",
+  "source": "https://www.flickr.com/photos/28643687@N08/12970956954"
+ },
+ "storm": {
+  "artist": "Miguel Vera",
+  "lic": "CC BY 2.0",
+  "image": true,
+  "title": "Se acerca una tormenta / A storm approaches",
+  "source": "https://www.flickr.com/photos/8150716@N04/2708285120"
+ },
+ "heath": {
+  "artist": "Airwolfhound",
+  "lic": "CC BY-SA 2.0",
+  "image": true,
+  "title": "Minsmere from Dunwich Heath",
+  "source": "https://www.flickr.com/photos/24874528@N04/37805787676"
+ },
+ "dog2": {
+  "artist": "Ivan Radic",
+  "lic": "CC BY 2.0",
+  "image": true,
+  "title": "Close-up portrait of a black dog",
+  "source": "https://www.flickr.com/photos/26344495@N05/32865447272"
+ },
+ "cock": {
+  "artist": "Spencer Means",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "The old weathercock from the steeple, which collapsed in a storm in 1577, now mounted in the nave over the north door, Holy Trinity Church, Blythburgh, Suffolk, England",
+  "source": "https://www.flickr.com/photos/28643687@N08/12937408173"
+ },
+ "church2": {
+  "artist": "Brokentaco",
+  "lic": "CC BY 2.0",
+  "image": false,
+  "title": "Holy Trinity church Blythburgh Suffolk",
+  "source": "https://www.flickr.com/photos/92024986@N00/5512157540"
+ },
+ "lab": {
+  "artist": "alanshearman001",
+  "lic": "CC BY 2.0",
+  "image": true,
+  "title": "Black Labrador Rainham Marshes New Year Day 1 January 2022",
+  "source": "https://www.flickr.com/photos/195680760@N03/52278347078"
+ },
+ "lab2": {
+  "artist": "alanshearman001",
+  "lic": "CC BY 2.0",
+  "image": true,
+  "title": "Black Labrador Rainham Marshes New Year Day 1 January 2022",
+  "source": "https://www.flickr.com/photos/195680760@N03/52278594249"
+ },
+ "ext1": {
+  "artist": "Julian0987",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "Blythburgh Church",
+  "source": "https://www.flickr.com/photos/77736144@N07/16218235769"
+ },
+ "ext2": {
+  "artist": "wit",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "Blythburgh Church",
+  "source": "https://www.flickr.com/photos/85265584@N00/3823962594"
+ },
+ "bunair": {
+  "artist": "John D Fielding",
+  "lic": "CC BY 2.0",
+  "image": false,
+  "title": "Bungay St Mary Church aerial image",
+  "source": "https://www.flickr.com/photos/29372296@N00/8641692666"
+ }
+}
