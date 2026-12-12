@@ -1,0 +1,450 @@
+{
+"ele2.jpg": {
+"photo_id": 405618934,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405618934/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/405618934/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Fábio Olmos, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/228569750",
+"place": "Addo Elephant National Park, ZA-EC-CC, ZA-EC, ZA",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1366
+}
+},
+"ele3.jpg": {
+"photo_id": 20940095,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20940095/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/20940095/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Wynand Uys, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/14133261",
+"place": null,
+"captive": false,
+"dims": {
+"width": 1920,
+"height": 1080
+}
+},
+"rhi3.jpg": {
+"photo_id": 599886911,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599886911/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/599886911/large.jpg",
+"lic": "cc-by",
+"attr": "(c) B Pulman005, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/330772156",
+"place": "Nakuru, KE",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"rhi1.jpg": {
+"photo_id": 128463888,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128463888/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/128463888/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) anasacuta, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/78493987",
+"place": "Nakuru, KE",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"hip5.jpg": {
+"photo_id": 421360692,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421360692/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/421360692/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Luis G Restrepo, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/236814597",
+"place": "Hacienda Nápoles, Puerto Triunfo, Antioquia, Colombia",
+"captive": false,
+"dims": {
+"width": 1943,
+"height": 1295
+}
+},
+"hip2.jpg": {
+"photo_id": 163738645,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163738645/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/163738645/large.jpeg",
+"lic": "cc-by-sa",
+"attr": "(c) Noeleen du Toit, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/98356334",
+"place": "Kruger Park, South Africa",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"gir2.jpg": {
+"photo_id": 446427608,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446427608/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/446427608/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Tia Offner, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/249706797",
+"place": "Oshikoto Region, Namibia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"gir3.jpg": {
+"photo_id": 599886814,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599886814/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/599886814/large.jpg",
+"lic": "cc-by",
+"attr": "(c) B Pulman005, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/330772102",
+"place": "Nakuru, KE",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"bis1.jpg": {
+"photo_id": 297923496,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297923496/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/297923496/large.jpg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/171672860",
+"place": "Val Marie No. 17, SK S0N, Canada",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"bis4.jpg": {
+"photo_id": 13215591,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13215591/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/13215591/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Syd Cannings, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/9670426",
+"place": "Liard River, Hwy 97, BC V0C, Canada",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1362
+}
+},
+"buf4.jpg": {
+"photo_id": 105534359,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105534359/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/105534359/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Brooke Smith, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/65556131",
+"place": "Ngorongoro, TZ-AS, TZ",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"buf0.jpg": {
+"photo_id": 27610603,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27610603/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/27610603/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Wynand Uys, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/18058839",
+"place": "Ehlanzeni, South Africa",
+"captive": false,
+"dims": {
+"width": 1162,
+"height": 742
+}
+},
+"pol4.jpg": {
+"photo_id": 109439406,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109439406/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/109439406/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Алексей Логинов, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/67694709",
+"place": "Diksonskiy rayon, RU-KX, RU",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"pol0.jpg": {
+"photo_id": 312611076,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312611076/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/312611076/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/179552115",
+"place": "Greenland",
+"captive": false,
+"dims": {
+"width": 1639,
+"height": 1093
+}
+},
+"hok1.jpg": {
+"photo_id": 334287109,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334287109/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/334287109/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Nathan Ruser, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/190661236",
+"place": "Kyoeicho, Rausu, Menashi District, Hokkaido 086-1816, Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"hok2.jpg": {
+"photo_id": 229905078,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229905078/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/229905078/large.jpg",
+"lic": "cc-by",
+"attr": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/134840341",
+"place": "日本、〒099-4356 北海道斜里郡斜里町遠音別村",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1367
+}
+},
+"tig3.jpg": {
+"photo_id": 676902476,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676902476/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/676902476/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Matthew Inabinett, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/370542707",
+"place": "United States",
+"captive": true,
+"dims": {
+"width": 2048,
+"height": 1360
+}
+},
+"tig1.jpg": {
+"photo_id": 174320045,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174320045/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/174320045/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Mila C., some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/104064223",
+"place": "Indiana, US",
+"captive": true,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"lio1.jpg": {
+"photo_id": 300761357,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300761357/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/300761357/large.jpg",
+"lic": "cc-by-sa",
+"attr": "(c) David Knox, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/173202924",
+"place": "Umkhanyakude, ZA-NL, ZA",
+"captive": false,
+"dims": {
+"width": 2040,
+"height": 1360
+}
+},
+"lio5.jpg": {
+"photo_id": 175467590,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175467590/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/175467590/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Jay Pruett, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/104686412",
+"place": "Junagadh, IN-GJ, IN",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1367
+}
+},
+"gor4.jpg": {
+"photo_id": 373986558,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373986558/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/373986558/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Tony King, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/211548481",
+"place": "Pool, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"gor10.jpg": {
+"photo_id": 331614762,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331614762/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/331614762/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Tony King, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/189321066",
+"place": "Pool, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"jag4.jpg": {
+"photo_id": 431158908,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431158908/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/431158908/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Кирилл, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/241887660",
+"place": "Poconé, BR-MT, BR",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"jag2.jpg": {
+"photo_id": 526232036,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/526232036/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/526232036/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/292428315",
+"place": "Mato Grosso, BR",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"kom4.jpg": {
+"photo_id": 466545981,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466545981/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/466545981/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/259851971",
+"place": "Komodo, West Manggarai Regency, East Nusa Tenggara, Indonesia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1153
+}
+},
+"kom2.jpg": {
+"photo_id": 605210073,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605210073/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/605210073/large.jpg",
+"lic": "cc-by",
+"attr": "(c) rjtizard, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/333369842",
+"place": "Komodo Port, Indonesia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1152
+}
+},
+"hye1.jpg": {
+"photo_id": 361920894,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361920894/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/361920894/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Karen Eichholz, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/204761792",
+"place": "Ehlanzeni District Municipality, South Africa",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"hye5.jpg": {
+"photo_id": 397443464,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397443464/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/397443464/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Fábio Olmos, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/224260122",
+"place": "Ngorongoro Crater, Tanzânia",
+"captive": false,
+"dims": {
+"width": 1575,
+"height": 1050
+}
+},
+"che3.jpg": {
+"photo_id": 474922873,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474922873/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/474922873/large.jpg",
+"lic": "cc-by",
+"attr": "(c) martin ingemansson, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/264485960",
+"place": "Tanzania",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1397
+}
+},
+"che5.jpg": {
+"photo_id": 583109245,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583109245/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/583109245/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Tom Heijnen, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/322346042",
+"place": "Narok, KE",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"wol0.jpg": {
+"photo_id": 163256576,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163256576/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/163256576/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Andrew Simon, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/98095443",
+"place": "Ukraine",
+"captive": false,
+"dims": {
+"width": 1200,
+"height": 900
+}
+},
+"wol2.jpg": {
+"photo_id": 291704385,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291704385/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/291704385/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) James Telford, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/168328453",
+"place": "Columbia-Shuswap, CA-BC, CA",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+}
+}
