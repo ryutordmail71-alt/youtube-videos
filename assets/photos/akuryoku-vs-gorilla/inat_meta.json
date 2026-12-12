@@ -1,0 +1,520 @@
+{
+"g0": {
+"photo_id": 2996372,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2996372/original.JPG",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2996372/large.JPG",
+"lic": "cc-by",
+"attr": "(c) John P Friel, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/2665319",
+"place": "Odzala-Kokoua, Ouesso, CG-SA, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"g1": {
+"photo_id": 99688601,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99688601/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/99688601/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) otomops, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/62236217",
+"place": "Gabon",
+"captive": false,
+"dims": {
+"width": 1086,
+"height": 724
+}
+},
+"g2": {
+"photo_id": 327975185,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327975185/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/327975185/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Tony King, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/187534546",
+"place": "Pool, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"g3": {
+"photo_id": 28969202,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28969202/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/28969202/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Matt Muir, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/18902305",
+"place": "Ouesso, CG-SA, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"g4": {
+"photo_id": 373986558,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373986558/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/373986558/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Tony King, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/211548481",
+"place": "Pool, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"g5": {
+"photo_id": 4079167,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4079167/original.JPG",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/4079167/large.JPG",
+"lic": "cc-by",
+"attr": "(c) Matt Muir, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/3505198",
+"place": "Odzala-Kokoua, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1537
+}
+},
+"g6": {
+"photo_id": 28984792,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28984792/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/28984792/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Matt Muir, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/18911578",
+"place": "Ouesso, CG-SA, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"g7": {
+"photo_id": 251010830,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251010830/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/251010830/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Tony King, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/146052466",
+"place": "Pool, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"g8": {
+"photo_id": 350337595,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350337595/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/350337595/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Tony King, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/198735474",
+"place": "Pool, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"g9": {
+"photo_id": 29048884,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29048884/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29048884/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Matt Muir, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/18948454",
+"place": "Ouesso, CG-SA, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"c0": {
+"photo_id": 217300479,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217300479/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/217300479/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Wairambar Rainforest, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/127958395",
+"place": "Uganda",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"c1": {
+"photo_id": 895774,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/895774/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/895774/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Carrie Seltzer, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/713027",
+"place": "Kigoma, TZ",
+"captive": false,
+"dims": {
+"width": 1024,
+"height": 768
+}
+},
+"c2": {
+"photo_id": 363002091,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363002091/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/363002091/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Stan Rullman, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/205306017",
+"place": "Kigoma, TZ",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1373
+}
+},
+"c3": {
+"photo_id": 233289291,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233289291/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/233289291/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Tommy Andriollo, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/136668290",
+"place": "Uganda",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"c4": {
+"photo_id": 506240588,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506240588/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/506240588/large.jpg",
+"lic": "cc-by",
+"attr": "(c) liam0066, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/281836815",
+"place": null,
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"c5": {
+"photo_id": 406258857,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406258857/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/406258857/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Stan Rullman, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/228904498",
+"place": "Kigoma, TZ",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 2006
+}
+},
+"g10": {
+"photo_id": 331614762,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331614762/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/331614762/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Tony King, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/189321066",
+"place": "Pool, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"g11": {
+"photo_id": 258393551,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258393551/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/258393551/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Tony King, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/149909685",
+"place": "Ouesso, CG-SA, CG",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"e0": {
+"photo_id": 49545347,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49545347/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/49545347/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/31643523",
+"place": null,
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"e1": {
+"photo_id": 386082293,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386082293/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/386082293/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Harsha Jayaramaiah, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/218195690",
+"place": "Rwanda",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"e2": {
+"photo_id": 605921257,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605921257/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/605921257/large.jpg",
+"lic": "cc-by-sa",
+"attr": "(c) Romain Boisseau, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/333743122",
+"place": "Rwanda",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"e3": {
+"photo_id": 605921318,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605921318/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/605921318/large.jpg",
+"lic": "cc-by-sa",
+"attr": "(c) Romain Boisseau, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/333743123",
+"place": "Rwanda",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"e4": {
+"photo_id": 605921471,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605921471/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/605921471/large.jpg",
+"lic": "cc-by-sa",
+"attr": "(c) Romain Boisseau, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/333743125",
+"place": "Rwanda",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"a0": {
+"photo_id": 50178409,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50178409/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/50178409/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/32020632",
+"place": "Mississauga, ON, Canada",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"a1": {
+"photo_id": 438471121,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438471121/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/438471121/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/245696075",
+"place": "North Okanagan, BC, Canada",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"a2": {
+"photo_id": 315485853,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315485853/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/315485853/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Uliana Bogatyreva, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/181051242",
+"place": "Брянский район, Брянская область, RU",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"a3": {
+"photo_id": 120746380,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120746380/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/120746380/large.jpg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/73916784",
+"place": "Edinboro, PA, US",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"a4": {
+"photo_id": 452003733,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452003733/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/452003733/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Анна Митрошенкова, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/252497459",
+"place": "Сергиевский р-н, Самарская обл., Россия",
+"captive": false,
+"dims": {
+"width": 1152,
+"height": 2048
+}
+},
+"a5": {
+"photo_id": 410184420,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410184420/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/410184420/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Z, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/230979351",
+"place": "Trans Canada Highway 1, Thompson-Nicola, BC, CA",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"a6": {
+"photo_id": 9139039,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9139039/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/9139039/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Bobby McCabe, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/7107881",
+"place": "467–531 Deming St, South Windsor, CT, US",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"a7": {
+"photo_id": 149378681,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149378681/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/149378681/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) aga_l_, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/90385061",
+"place": "Nowodwory, Warszawa, Polska",
+"captive": false,
+"dims": {
+"width": 1200,
+"height": 1600
+}
+},
+"a8": {
+"photo_id": 203708980,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203708980/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/203708980/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/120443568",
+"place": "Kalamalka Lake, North Okanagan, British Columbia, Canada",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 2048
+}
+},
+"a9": {
+"photo_id": 212551104,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212551104/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/212551104/large.jpg",
+"lic": "cc-by",
+"attr": "(c) gerardbertrand, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/125342542",
+"place": "Route de Villechétive, Dixmont, Bourgogne-Franche-Comté, FR",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"a10": {
+"photo_id": 188622847,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188622847/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/188622847/large.jpeg",
+"lic": "cc-by-sa",
+"attr": "(c) Colin Meurk, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/111716731",
+"place": "Hanmer Springs, New Zealand",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+},
+"a11": {
+"photo_id": 455005743,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455005743/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/455005743/large.jpeg",
+"lic": "cc-by-sa",
+"attr": "(c) James K. Douch, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/254067423",
+"place": "Galls Gap Rd, Strathbogie, VIC, AU",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 2048
+}
+},
+"a12": {
+"photo_id": 291482915,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291482915/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/291482915/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) botany08, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/168209020",
+"place": "Ohio, US",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"a13": {
+"photo_id": 704388472,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704388472/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/704388472/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Newt Wheeler, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/384782160",
+"place": "Lansing, MI, USA",
+"captive": false,
+"dims": {
+"width": 1536,
+"height": 2048
+}
+}
+}
