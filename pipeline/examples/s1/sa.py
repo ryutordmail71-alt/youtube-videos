@@ -68,7 +68,7 @@ def frame(t):
     kr = hakase.rotate(-math.sin(t * 8) * 5 if (talking and L['spk'] == K) else 0, resample=Image.BICUBIC, expand=True)
     fr.paste(kr, (W - 60 - kr.width, int(1490 - kbn)), kr)
     d.text((215, 1855), 'ずんだもん', font=font(34), fill=GREEN, anchor='mm')
-    d.text((W - 225, 1855), 'はかせ', font=font(34), fill=(160, 190, 255), anchor='mm')
+    d.text((W - 225, 1855), '博士', font=font(38), fill=(160, 190, 255), anchor='mm')
     # subtitle
     col = GREEN if L['spk'] == Z else (170, 205, 255)
     sub = L['sub'].split('\n'); a = ease((t - L['t0']) / 0.12)
