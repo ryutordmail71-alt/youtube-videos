@@ -1,0 +1,100 @@
+{
+ "pd1": {
+  "artist": "Robert Prowse Jr. (1858–died circa 1934)",
+  "lic": "Public domain",
+  "image": false,
+  "title": "Jack6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jack6.jpg"
+ },
+ "pd2": {
+  "artist": "Robert Prowse Jr. (1858–died circa 1934)",
+  "lic": "Public domain",
+  "image": false,
+  "title": "Jack2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Jack2.jpg"
+ },
+ "ald": {
+  "artist": "作者不明",
+  "lic": "Public domain",
+  "image": false,
+  "title": "North Camp Aldershot 1866.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:North_Camp_Aldershot_1866.jpg"
+ },
+ "sfx1": {
+  "artist": "User:Hassocks5489",
+  "lic": "CC0",
+  "image": false,
+  "title": "St Francis Xavier's Church, Salisbury Street, Everton, Liverpool (NHLE Code 1361668) (April 2024) (4).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Francis_Xavier%27s_Church,_Salisbury_Street,_Everton,_Liverpool_(NHLE_Code_1361668)_(April_2024)_(4).jpg"
+ },
+ "sfx3": {
+  "artist": "User:Hassocks5489",
+  "lic": "CC0",
+  "image": false,
+  "title": "St Francis Xavier's Church, Salisbury Street, Everton, Liverpool (NHLE Code 1361668) (April 2024) (2).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Francis_Xavier%27s_Church,_Salisbury_Street,_Everton,_Liverpool_(NHLE_Code_1361668)_(April_2024)_(2).jpg"
+ },
+ "mh": {
+  "artist": "Michael Gwyther-Jones from London, UK",
+  "lic": "CC BY 2.0",
+  "image": false,
+  "title": "Mansion House, City of London (40478193673).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mansion_House,_City_of_London_(40478193673).jpg"
+ },
+ "clap": {
+  "artist": "VirtuallyLondonBecky",
+  "lic": "CC BY-SA 4.0",
+  "image": false,
+  "title": "Clapham Common at dusk.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Clapham_Common_at_dusk.jpg"
+ },
+ "clap2": {
+  "artist": "Paul Gillett",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "Clapham Common - geograph.org.uk - 3583750.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Clapham_Common_-_geograph.org.uk_-_3583750.jpg"
+ },
+ "wh": {
+  "artist": "Rodhullandemu",
+  "lic": "CC BY-SA 3.0",
+  "image": false,
+  "title": "Whitley Gardens, Everton 1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Whitley_Gardens,_Everton_1.jpg"
+ },
+ "chim": {
+  "artist": "GeorgeLouis",
+  "lic": "CC BY-SA 3.0",
+  "image": true,
+  "title": "Row of chimney pots on English rooftops.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Row_of_chimney_pots_on_English_rooftops.jpg"
+ },
+ "moon": {
+  "artist": "BLM Nevada",
+  "lic": "CC BY 2.0",
+  "image": true,
+  "title": "Full moon with clouds (19791001528).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Full_moon_with_clouds_(19791001528).jpg"
+ },
+ "moon2": {
+  "artist": "Jakec",
+  "lic": "CC BY-SA 4.0",
+  "image": true,
+  "title": "Full moon behind clouds 1.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Full_moon_behind_clouds_1.JPG"
+ },
+ "npa": {
+  "artist": "Stephen Craven",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "Newport Arch, Lincoln - geograph.org.uk - 8009134.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Newport_Arch,_Lincoln_-_geograph.org.uk_-_8009134.jpg"
+ },
+ "npa2": {
+  "artist": "Tom Howard",
+  "lic": "CC BY-SA 2.0",
+  "image": false,
+  "title": "Roman Gate the Newport Arch - Lincoln - geograph.org.uk - 2005908.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Roman_Gate_the_Newport_Arch_-_Lincoln_-_geograph.org.uk_-_2005908.jpg"
+ }
+}
