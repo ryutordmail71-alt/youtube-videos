@@ -18,7 +18,7 @@ lines = [
 ]
 total = build_voice(lines, TAG)
 sfx_pop(TAG, [L['t0'] for L in lines if 'cap' in L or L.get('flash')])
-mix(TAG, total, '/home/claude/bgm/Volatile_Reaction.mp3', f'/tmp/{TAG}_mix.m4a')
+mix(TAG, total, '/home/claude/bgm/Volatile_Reaction_loop.wav', f'/tmp/{TAG}_mix.m4a')
 
 horse = Image.open(HORSE).convert('RGBA'); horse.thumbnail((300, 300))
 hakase = Image.open('/home/claude/youtube-videos/assets/branding/horse_hakase.png').convert('RGBA'); hakase.thumbnail((300, 300))

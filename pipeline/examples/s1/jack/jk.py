@@ -130,7 +130,7 @@ def horses_and_sub(fr, lines, t, L, horse, hakase, hy, zx, kx, sub_y, sub_sz, la
             emo = ('react_' + L['react']) if L.get('react') and 0.3 < lt < 1.6 else 'idle'
         draw_horse(fr, img, bx, hy, emo, lt, t, talking and L['spk'] == who, flip, who == K)
     d = ImageDraw.Draw(fr)
-    d.text((zx + horse.width // 2, label_y), 'ずんだもん', font=font(int(sub_sz * 0.46)), fill=GREEN, anchor='mm')
+    d.text((zx + horse.width // 2, label_y), 'ちゃるめら', font=font(int(sub_sz * 0.46)), fill=GREEN, anchor='mm')
     d.text((kx + hakase.width // 2, label_y), '博士', font=font(int(sub_sz * 0.52)), fill=BLUE, anchor='mm')
     col = GREEN if L['spk'] == Z else BLUE
     sub = L['sub'].split('\n'); a = ease((t - L['t0']) / 0.12)

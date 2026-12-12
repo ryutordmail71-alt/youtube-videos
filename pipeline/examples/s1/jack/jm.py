@@ -104,7 +104,7 @@ for L in lines:
 put(ST0, ST.sound())
 aa = (np.clip(buf, -1, 1) * 32767).astype(np.int16)
 with wave.open(f'/tmp/{TAG}_sfx.wav', 'wb') as w_: w_.setnchannels(1); w_.setsampwidth(2); w_.setframerate(sr); w_.writeframes(aa.tobytes())
-mix(TAG, total, '/home/claude/bgm/Volatile_Reaction.mp3', f'/tmp/{TAG}_mix.m4a')
+mix(TAG, total, '/home/claude/bgm/Volatile_Reaction_loop.wav', f'/tmp/{TAG}_mix.m4a')
 
 horse = Image.open(HORSE).convert('RGBA'); horse.thumbnail((280, 280))
 hakase = Image.open('/home/claude/youtube-videos/assets/branding/horse_hakase.png').convert('RGBA'); hakase.thumbnail((280, 280))
