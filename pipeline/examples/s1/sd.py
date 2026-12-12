@@ -4,17 +4,17 @@ import random
 TAG = 'sd'
 Z, K = 3, 13
 lines = [
-    dict(spk=K, say='マリアナ海溝の底では、指先に約1トンの重さがかかる。', sub='マリアナ海溝の底では\n指先に約1トン', d=10900, hold=True, cap='指先に\n約1トン', speed=1.15),
-    dict(spk=Z, say='え、1トン！？指先に？', sub='え、1トン！？指先に？', d=10900, hold=True),
+    dict(emo='smug', spk=K, say='マリアナ海溝の底では、指先に約1トンの重さがかかる。', sub='マリアナ海溝の底では\n指先に約1トン', d=10900, hold=True, cap='指先に\n約1トン', speed=1.15, react='surprise'),
+    dict(emo='surprise', spk=Z, say='え、1トン！？指先に？', sub='え、1トン！？指先に？', d=10900, hold=True),
     dict(spk=K, say='あなた目線で、沈んでみよう。', sub='あなた目線で 沈んでみよう', d=0, reset=True),
     dict(spk=K, say='水深200メートル。光がほとんど届かない。', sub='水深200m\n光がほとんど届かない', d=200),
     dict(spk=K, say='1000メートル。ここから先は真っ暗。', sub='1000m\nここから先は真っ暗', d=1000, cap='真っ暗'),
-    dict(spk=Z, say='真っ暗なら、もう何もいないでしょ。', sub='真っ暗なら\nもう何もいないでしょ', d=2500),
-    dict(spk=K, say='と思うじゃん？', sub='…と思うじゃん？', d=3000, flash=True, gap=0.2),
-    dict(spk=K, say='8000メートルより深くでも、魚が見つかってる。', sub='8000mより深くでも\n魚が見つかってる', d=8000, cap='8000mより深くでも\n魚がいる', fish=True),
-    dict(spk=Z, say='えぐ…', sub='えぐ…', d=9000),
+    dict(emo='normal', spk=Z, say='真っ暗なら、もう何もいないでしょ。', sub='真っ暗なら\nもう何もいないでしょ', d=2500),
+    dict(emo='smug', spk=K, say='と思うじゃん？', sub='…と思うじゃん？', d=3000, flash=True, gap=0.2),
+    dict(emo='normal', spk=K, say='8000メートルより深くでも、魚が見つかってる。', sub='8000mより深くでも\n魚が見つかってる', d=8000, cap='8000mより深くでも\n魚がいる', fish=True, react='surprise'),
+    dict(emo='scared', spk=Z, say='えぐ…', sub='えぐ…', d=9000),
     dict(spk=K, say='そして1万900メートル。ここが底。', sub='そして10,900m\nここが底', d=10900, cap='ここが底'),
-    dict(spk=Z, say='で、指先に何トンだっけ？', sub='で、指先に何トンだっけ？', d=10900, gap=0.05),
+    dict(emo='think', spk=Z, say='で、指先に何トンだっけ？', sub='で、指先に何トンだっけ？', d=10900, gap=0.05),
 ]
 total = build_voice(lines, TAG)
 sfx_pop(TAG, [L['t0'] for L in lines if 'cap' in L or L.get('flash')])
@@ -71,6 +71,63 @@ def window(t, dep, L):
         inner = Image.blend(inner, Image.new('RGB', inner.size, 'white'), 0.6)
     return inner
 
+def burst(d, cx, cy, r0, r1, n=14, col=(255, 230, 80), w=8):
+    for i in range(n):
+        a = i * 2 * math.pi / n
+        d.line((cx + r0 * math.cos(a), cy + r0 * math.sin(a), cx + r1 * math.cos(a), cy + r1 * math.sin(a)), fill=col, width=w)
+
+def draw_horse(fr, img, bx, by, emo, lt, t, talking, flip, is_k):
+    dx = dy = 0; rot = 0; sc = 1.0
+    if emo == 'idle':
+        dy = -math.sin(t * 2 + (1 if is_k else 0)) * 4
+    elif emo == 'normal':
+        dy = -abs(math.sin(t * 14)) * 26 if talking else 0; rot = math.sin(t * 9) * 5 * flip if talking else 0
+    elif emo in ('surprise', 'react_surprise'):
+        big = 1.0 if emo == 'surprise' else 0.6
+        j = ease(lt / 0.18) if lt < 0.18 else max(0, 1 - (lt - 0.18) / 0.5)
+        dy = -85 * big * j; sc = 1 + 0.12 * big * j
+        if lt > 0.18: dx = math.sin(lt * 70) * 10 * big * max(0, 1 - (lt - 0.18) / 0.8)
+        rot = -8 * flip * j
+    elif emo == 'scared':
+        dx = math.sin(t * 80) * 7; sc = 0.94; dy = 10
+    elif emo == 'smug':
+        rot = math.sin(t * 6) * 5 * flip; dy = -abs(math.sin(t * 7)) * 12 if talking else 0
+    elif emo == 'think':
+        rot = 14 * flip * ease(lt / 0.3); dy = -abs(math.sin(t * 10)) * 10 if talking else 0
+    im = img
+    if sc != 1.0: im = im.resize((int(img.width * sc), int(img.height * sc)), Image.BICUBIC)
+    im = im.rotate(rot, resample=Image.BICUBIC, expand=True)
+    x = int(bx + dx - (im.width - img.width) / 2); y = int(by + dy - (im.height - img.height))
+    x = max(10, min(W - 10 - im.width, x))
+    d = ImageDraw.Draw(fr)
+    hx = x + im.width // 2; hy = y + 40
+    if emo in ('surprise', 'react_surprise') and lt < 1.2:
+        burst(d, hx, y + im.height // 2, 175, 245, col=(255, 235, 90) if emo == 'surprise' else (255, 255, 255))
+    fr.paste(im, (x, y), im)
+    d = ImageDraw.Draw(fr)
+    if emo in ('surprise', 'react_surprise') and lt < 1.2:
+        if emo == 'surprise':
+            text_c(d, (hx + 130 * flip, hy + 30), '！！', 96, fill=(255, 60, 60), stroke=10, sc='white')
+        else:
+            text_c(d, (hx + 110 * flip, hy - 10), '！', 90, fill=(255, 60, 60), stroke=8, sc='white')
+    if emo == 'scared':
+        for i in range(4):
+            xx = x + 40 + i * 40
+            d.line((xx, y + 20, xx, y + 120), fill=(110, 140, 255), width=7)
+        dyy = (t * 120) % 60
+        d.ellipse((x + im.width - 40, y + 60 + dyy, x + im.width - 10, y + 100 + dyy), fill=(150, 210, 255))
+        text_c(d, (hx, y - 30), 'ガクブル', 50, fill=(150, 190, 255), stroke=6)
+    if emo == 'smug' and is_k:
+        for (gx, gy), ph in (((54, 133), 0), ((168, 96), 1.5)):
+            k = (math.sin(t * 8 + ph) + 1) / 2
+            if k > 0.5:
+                r = 14 + 12 * k; cx = x + (im.width - gx) if flip < 0 else x + gx
+                cx = x + im.width - (img.width - gx) if flip < 0 else x + gx
+                cy = y + gy
+                d.line((cx - r, cy, cx + r, cy), fill='white', width=5); d.line((cx, cy - r, cx, cy + r), fill='white', width=5)
+    if emo == 'think':
+        text_c(d, (hx + 140 * flip, hy - 10 + math.sin(t * 5) * 8), '？', 110, fill='white', stroke=10, sc=(60, 140, 60))
+
 def frame(t):
     L = cur_line(lines, t) or lines[0]; dep = depth_at(t)
     fr = Image.new('RGB', (W, H), (16, 18, 24))
@@ -98,12 +155,13 @@ def frame(t):
     # bottom panel: 2 horses talking
     d.rectangle((0, 1110, W, 1118), fill=GREEN if L['spk'] == Z else (90, 140, 255))
     talking = L['t0'] <= t <= L['t1']
-    hb = abs(math.sin(t * 14)) * 26 if (talking and L['spk'] == Z) else math.sin(t * 2) * 4
-    hr = horse.rotate(math.sin(t * 9) * 6 if (talking and L['spk'] == Z) else 0, resample=Image.BICUBIC, expand=True)
-    fr.paste(hr, (60, int(1500 - hb)), hr)
-    kbn = abs(math.sin(t * 13)) * 24 if (talking and L['spk'] == K) else math.sin(t * 2 + 1) * 4
-    kr = hakase.rotate(-math.sin(t * 8) * 5 if (talking and L['spk'] == K) else 0, resample=Image.BICUBIC, expand=True)
-    fr.paste(kr, (W - 60 - kr.width, int(1500 - kbn)), kr)
+    lt = t - L['t0']
+    for who, img, bx, flip in ((Z, horse, 60, 1), (K, hakase, W - 60 - hakase.width, -1)):
+        if L['spk'] == who:
+            emo = L.get('emo', 'normal') if talking or lt < L['t1'] - L['t0'] + 0.4 else 'idle'
+        else:
+            emo = ('react_' + L['react']) if L.get('react') and 0.3 < lt < 1.6 else 'idle'
+        draw_horse(fr, img, bx, 1500, emo, lt, t, talking and L['spk'] == who, flip, who == K)
     d = ImageDraw.Draw(fr)
     d.text((200, 1850), 'ずんだもん', font=font(34), fill=GREEN, anchor='mm')
     d.text((W - 200, 1850), '博士', font=font(38), fill=BLUE, anchor='mm')
