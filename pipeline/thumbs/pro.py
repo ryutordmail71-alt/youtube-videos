@@ -120,3 +120,46 @@ def grain(canvas, amt=4):
 def save(canvas, path):
     canvas.convert('RGB').resize((1280, 720), Image.LANCZOS).save(path, quality=93)
     canvas.convert('RGB').resize((360, 203), Image.LANCZOS).save(path.replace('.jpg', '_small.png'))
+
+
+# ---- 「P3型」（ユーザー決定 2026-12-13：赤が安っぽい → 深紅・光なし・うすい立体） ----
+def MED(s): return ImageFont.truetype(FONTDIR + 'NotoSansCJK-Bold.ttc', s, index=0)
+
+def _mask(size, xy, text, s, stroke=0, font=None):
+    m = Image.new('L', size, 0)
+    ImageDraw.Draw(m).text(xy, text, font=(font or BLACK)(s), fill=255, anchor='ls', stroke_width=stroke, stroke_fill=255)
+    return m
+
+def _solid(canvas, m, col, a=255):
+    l = Image.new('RGBA', canvas.size, tuple(col) + (0,)); l.putalpha(m.point(lambda v: v * a // 255)); canvas.alpha_composite(l)
+
+def spaced(canvas, x, y, text, size, font=None, fill=(245, 247, 250), sp=6, shadow=True):
+    """上の行の文字。少し細い太字（MED）で字の間を少しあける。左下が (x, y)。"""
+    f = (font or MED)(size)
+    if shadow:
+        sh = Image.new('L', canvas.size, 0); d = ImageDraw.Draw(sh); xx = x
+        for ch in text: d.text((xx + 4, y + 6), ch, font=f, fill=200, anchor='ls'); xx += d.textlength(ch, font=f) + sp
+        _solid(canvas, sh.filter(ImageFilter.GaussianBlur(10)), (0, 0, 0), 220)
+    d = ImageDraw.Draw(canvas); xx = x
+    for ch in text: d.text((xx, y), ch, font=f, fill=fill, anchor='ls'); xx += d.textlength(ch, font=f) + sp
+    return xx
+
+def deep_red(canvas, xy, text, size, ext=10, font=None):
+    """決めの一言（数字など）を深紅で。白フチ・赤い光は使わない。後ろを少し暗くして締め、うすい立体と上の縁の細いつや。左下が xy。"""
+    x, y = xy; S = canvas.size
+    _solid(canvas, _mask(S, xy, text, size, 30, font).filter(ImageFilter.GaussianBlur(60)), (0, 0, 8), 170)
+    _solid(canvas, _mask(S, (x + 8, y + 12), text, size, 0, font).filter(ImageFilter.GaussianBlur(6)), (0, 0, 0), 200)
+    for i in range(ext, 0, -1): _solid(canvas, _mask(S, (x + i * 0.6, y + i), text, size, 0, font), (88, 6, 14))
+    m = _mask(S, xy, text, size, 0, font); bb = m.getbbox()
+    t = np.clip((np.arange(S[1]) - bb[1]) / max(1, bb[3] - bb[1]), 0, 1)[:, None]
+    g = np.zeros((S[1], S[0], 4), np.uint8)
+    for c, (a0, a1) in enumerate(zip((196, 28, 38), (128, 6, 18))): g[..., c] = (a0 * (1 - t) + a1 * t).astype(np.uint8)
+    g[..., 3] = np.asarray(m); canvas.alpha_composite(Image.fromarray(g, 'RGBA'))
+    top = ImageChops.subtract(m, ImageChops.offset(m, 0, 4))
+    _solid(canvas, top.filter(ImageFilter.GaussianBlur(1)), (255, 150, 140), 150)
+    return bb
+
+def sub_note(canvas, x, y, text, size=62):
+    """「2012年まで」などの小さな条件：前に短い深紅の線を置く。"""
+    ImageDraw.Draw(canvas).rectangle((x, y - 25, x + 70, y - 19), fill=(196, 28, 38))
+    spaced(canvas, x + 90, y, text, size, MED, (190, 205, 225), 4, shadow=False)
