@@ -10,12 +10,12 @@
       0.42s 「ちゃるめら」が1字ずつふわっと降りてくる → 深紅の線がのびる → 「『へぇ』が見つかるチャンネル」が字間をつめながら出る
       1.0s  2頭がロゴのほうを見る、1.22s 博士の眼鏡がきらり、1.32s ロゴに光がすっと走る
       1.58s その回の問いの帯（すりガラスの板＋深紅の印）、文字が左から現れる
-      2.55s 少し寄りながら、丸窓が開くように本編へ（prepend で重ねる）
+      2.5s  ふちのやわらかい丸窓が0.9秒かけて広がり、本編へ（prepend で重ねる）
       音：小さく丸い鈴の音（ド・ミ・ソ＋光の走りに高いド。倍音なし・短い響き）。--voice でちゃるめら（ずんだもん）の「はじまるよ！」を足せる（ふだんは無し：ユーザー評価 2026-12-14「雑学用は少し前のめり」→ 動きと音を落ち着かせた）
   ・--bg：その回の主役の写真。なしなら夜の青のグラデーション。
   ・--dark：ホラー・心霊・都市伝説・災害の回。光を落とし、跳ねずにすっと出る、声なし、音は低め・小さめ。
-  ・prepend：オープニングの最後0.45秒と本編の頭を「丸窓が開く」切り替えで重ねて1本に。本編の音は 2.55秒 から始まる。
-    説明欄の章は、0:00 はそのまま、2つ目からは +3秒（2.55秒ずれる）。
+  ・prepend：オープニングの最後0.9秒と本編の頭を「丸窓が開く」切り替えで重ねて1本に。本編の音は 2.5秒 から始まる。
+    説明欄の章は、0:00 はそのまま、2つ目からは +3秒（2.5秒ずれる）。
   ・ショートには入れない。オープニングを入れた本編には、途中のチャンネルの合図（sting.py）は入れない。
   ・声を使うときは VOICEVOX を先に起動しておく。ロゴの字は assets/fonts/MPLUSRounded1c-ExtraBold.ttf（SIL OFL）。
 """
@@ -27,8 +27,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BR = os.path.join(ROOT, 'assets', 'branding')
 LOGO_FONT = os.path.join(ROOT, 'assets', 'fonts', 'MPLUSRounded1c-ExtraBold.ttf')
 FD = '/usr/share/fonts/opentype/noto/'
-W, H, FPS, DUR, SR = 1920, 1080, 30, 3.0, 48000
-XF = 2.55   # 本編へ切り替え始める秒
+W, H, FPS, DUR, SR = 1920, 1080, 30, 3.4, 48000
+XF = 2.5    # 本編へ切り替え始める秒
+TD = 0.9    # 切り替えの長さ（ユーザー評価 2026-12-14「切り替えが急すぎる」→ 0.45秒の硬い丸から、0.9秒のふちのやわらかい丸に）
 RED = (196, 28, 38)
 
 def clamp(u): return max(0.0, min(1.0, u))
@@ -318,13 +319,38 @@ def make(title, outp, bg=None, dark=False, voice=True):
     for i in range(int(DUR * FPS)): enc.stdin.write(op.frame(i / FPS).tobytes())
     enc.stdin.close(); enc.wait(); print('ok', outp)
 
+def _frames(path, n, start=0.0):
+    raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-ss', f'{start:.3f}', '-i', path, '-frames:v', str(n),
+                                   '-vf', f'scale={W}:{H},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'])
+    return np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
+
 def prepend(op, main, outp, br='1100k'):
+    """オープニング（XF 秒まで）→ TD 秒かけて、ふちのやわらかい丸窓が広がって本編へ（本編は少し寄った状態から元の大きさに）。"""
+    nx, nt = int(round(XF * FPS)), int(round(TD * FPS))
+    opf = _frames(op, nx + nt); mf = _frames(main, nt)
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); dist = np.sqrt((xx - W / 2) ** 2 + (yy - H / 2) ** 2)
+    edge = 220.0; R = math.hypot(W / 2, H / 2) + edge
+    tmp = tempfile.mkdtemp(); seg = os.path.join(tmp, 'seg.mp4')
+    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '14', '-pix_fmt', 'yuv420p', seg], stdin=subprocess.PIPE)
+    for k in range(nx): enc.stdin.write(opf[k].tobytes())
+    for k in range(nt):
+        u = (k + 1) / nt; e = ease(u)
+        r = R * (1 - (1 - u) ** 2.2)
+        m = np.clip((r - dist) / edge, 0, 1)[..., None]                  # ふちを広くぼかした丸
+        z = 1.06 - 0.06 * eout(u)                                         # 本編は少し寄った状態から戻る
+        M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z)
+        mm = cv2.warpAffine(mf[k], M, (W, H), borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+        o = opf[nx + k].astype(np.float32) * (1 - 0.35 * e)              # オープニングは少し暗くなりながら下がる
+        ring = np.exp(-((dist - r + edge * 0.5) / 18) ** 2)[..., None] * 40 * (1 - e)   # 丸窓のふちのうすい光
+        f = o * (1 - m) + mm * m + ring
+        enc.stdin.write(np.clip(f, 0, 255).astype(np.uint8).tobytes())
+    enc.stdin.close(); enc.wait()
     d = int(XF * 1000)
-    subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', op, '-i', main, '-filter_complex',
-        '[0:v]scale=1920:1080,fps=30,setsar=1,format=yuv420p[v0];[1:v]scale=1920:1080,fps=30,setsar=1,format=yuv420p[v1];'
-        f'[v0][v1]xfade=transition=circleopen:duration={DUR - XF:.2f}:offset={XF:.2f}[v];'
-        f'[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay={d}|{d}[a1];'
-        '[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];[a0][a1]amix=inputs=2:normalize=0:duration=longest[a]',
+    subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', seg, '-ss', f'{TD:.3f}', '-i', main, '-i', op, '-i', main, '-filter_complex',
+        f'[0:v]setsar=1,format=yuv420p[v0];[1:v]scale={W}:{H},fps={FPS},setsar=1,format=yuv420p[v1];[v0][v1]concat=n=2:v=1:a=0[v];'
+        f'[3:a]aresample=48000,aformat=channel_layouts=stereo,adelay={d}|{d}[a1];'
+        '[2:a]aresample=48000,aformat=channel_layouts=stereo[a0];[a0][a1]amix=inputs=2:normalize=0:duration=longest[a]',
         '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-b:v', br, '-maxrate', '2000k', '-bufsize', '4000k',
         '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', outp]); print('ok', outp)
 
