@@ -2,16 +2,16 @@
 同日「もっとクオリティ上げたバージョン」→ v2：奥行き・光・ばねの動き・文字の1字ずつの登場・光の走り・丸窓で本編へ開く）
 
 使い方：
-  python3 pipeline/opening.py make "<その回の問い（16字くらいまで）>" <op.mp4> [--bg <主役の写真.jpg>] [--dark] [--novoice]
+  python3 pipeline/opening.py make "<その回の問い（16字くらいまで）>" <op.mp4> [--bg <主役の写真.jpg>] [--dark] [--voice]
   python3 pipeline/opening.py prepend <op.mp4> <本編.mp4> <出力.mp4>
   ・make：
       0.0s  その回の写真をぼかした奥の背景に、上から光の筋、手前と奥に光の粒（奥行き）。カメラはゆっくり寄る
-      0.05s ちゃるめら（左下）、0.2s 博士（右下）が ばねのように跳ねて出る（動きのぶれ・のび縮み・縁の光）
-      0.42s 「ちゃるめら」が1字ずつ落ちてきて弾む → 深紅の線がのびる → 「『へぇ』が見つかるチャンネル」が字間をつめながら出る
+      0.05s ちゃるめら（左下）、0.2s 博士（右下）が やわらかく弾んで出る（動きのぶれ・縁の光）
+      0.42s 「ちゃるめら」が1字ずつふわっと降りてくる → 深紅の線がのびる → 「『へぇ』が見つかるチャンネル」が字間をつめながら出る
       1.0s  2頭がロゴのほうを見る、1.22s 博士の眼鏡がきらり、1.32s ロゴに光がすっと走る
       1.58s その回の問いの帯（すりガラスの板＋深紅の印）、文字が左から現れる
       2.55s 少し寄りながら、丸窓が開くように本編へ（prepend で重ねる）
-      音：小さく丸い鈴の音（ド・ミ・ソ＋光の走りに高いド。倍音なし・短い響き）＋ ちゃるめら（ずんだもん）の「はじまるよ！」（--novoice で無し）
+      音：小さく丸い鈴の音（ド・ミ・ソ＋光の走りに高いド。倍音なし・短い響き）。--voice でちゃるめら（ずんだもん）の「はじまるよ！」を足せる（ふだんは無し：ユーザー評価 2026-12-14「雑学用は少し前のめり」→ 動きと音を落ち着かせた）
   ・--bg：その回の主役の写真。なしなら夜の青のグラデーション。
   ・--dark：ホラー・心霊・都市伝説・災害の回。光を落とし、跳ねずにすっと出る、声なし、音は低め・小さめ。
   ・prepend：オープニングの最後0.45秒と本編の頭を「丸窓が開く」切り替えで重ねて1本に。本編の音は 2.55秒 から始まる。
@@ -170,8 +170,8 @@ def sound(dark, voice):
     def put(s, st, k=1.0):
         a = int(st * SR); out[a:a + len(s)] += s[:n - a] * k
     if not dark:
-        for st, fq in [(0.06, 523.25), (0.26, 659.25), (0.46, 783.99)]: put(chime(fq, amp=0.16), st)
-        put(chime(1046.5, amp=0.08, decay=4.5), 1.34); put(chime(783.99, amp=0.07, decay=6), 1.6); put(chime(1046.5, amp=0.06, decay=7), 2.5)
+        for st, fq in [(0.08, 523.25), (0.36, 659.25), (0.64, 783.99)]: put(chime(fq, amp=0.12, decay=2.6), st)
+        put(chime(1046.5, amp=0.05, decay=4.5), 1.34)
     else:
         for st, fq in [(0.1, 392.0), (0.55, 466.16), (1.0, 587.33)]: put(chime(fq, amp=0.11, decay=2.2), st)
         put(chime(783.99, amp=0.05, decay=5), 2.45)
@@ -221,12 +221,12 @@ class Opening:
             if u <= 0: continue
             if dark: rise, sy, rot = ease(u / 0.6), 1.0, 0.0
             else:
-                rise = spring(u, 10.5, 5.2); vel = (spring(u + 0.01, 10.5, 5.2) - rise) / 0.01
-                sy = 1 + 0.07 * math.tanh(vel / 4)                   # のびる・つぶれる
-                rot = sgn * 10 * math.exp(-4 * u) * math.cos(9 * u)
+                rise = spring(u / 1.25, 7.5, 7.5); vel = (spring((u + 0.01) / 1.25, 7.5, 7.5) - rise) / 0.01
+                sy = 1 + 0.025 * math.tanh(vel / 4)                   # のびる・つぶれる
+                rot = sgn * 4 * math.exp(-4 * u) * math.cos(7 * u)
             look = ease((t - 0.95) / 0.3) * (1 - 0.6 * ease((t - 1.9) / 0.4))   # ロゴのほうを見る
-            rot += sgn * -7 * look
-            bob = 0 if dark else 6 * math.sin(u * 5.5) * ease((u - 0.6) / 0.4)
+            rot += sgn * -4 * look
+            bob = 0 if dark else 3 * math.sin(u * 3.5) * ease((u - 0.8) / 0.5)
             out, p = xform(spr, 1 / math.sqrt(sy), sy, rot, (0.5, 1.0))
             by = H + 6 + (1 - rise) * spr.shape[0] * 1.05 + bob
             over(cv, out, cx - p[0], by - p[1])
@@ -254,13 +254,13 @@ class Opening:
                 c2 = cv.copy(); self.horses(c2, t - dt); acc += c2
             cv = acc / 3
         else: self.horses(cv, t)
-        # ロゴ：1字ずつ落ちてきて弾む
+        # ロゴ：1字ずつふわっと降りてくる
         cy = int(H * 0.36); x = W / 2 - self.logo_w / 2; lm = np.zeros((H, W), np.float32)
         for i, (spr, shs, adv, gl, dpth) in enumerate(zip(self.letters, self.lsh, self.adv, self.lglow, self.ldepth)):
             u = t - (0.42 + 0.065 * i)
             if u > 0:
-                s = spring(u, 12, 6) if not dark else ease(u / 0.5); a = ease(u / 0.18)
-                sc = 0.55 + 0.45 * s; dy = -70 * (1 - s)
+                s = spring(u / 1.2, 9, 9) if not dark else ease(u / 0.5); a = ease(u / 0.28)
+                sc = 0.85 + 0.15 * s; dy = -34 * (1 - s)
                 ax, ay = x - 20 + spr.shape[1] / 2, cy + dy                           # 字の足もとのまん中
                 o, p = xform(spr, sc, sc, 0, (0.5, 0.78)); so, sp_ = xform(shs, sc, sc, 0, (0.5, 0.78))
                 go, gp = xform(gl, sc, sc, 0, (0.5, 0.78)); do, dp_ = xform(dpth, sc, sc, 0, (0.5, 0.78))
@@ -303,7 +303,7 @@ class Opening:
                     over(cv, q * ramp, W / 2 - q.shape[1] / 2 + 10, by0 + bh_ / 2 - q.shape[0] / 2 + 4)
         cv *= self.vig
         if t > 2.3:                                                                      # 最後に少し寄る
-            M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, 1 + 0.05 * ease((t - 2.3) / 0.7)); cv = cv2.warpAffine(cv, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+            M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, 1 + 0.02 * ease((t - 2.3) / 0.7)); cv = cv2.warpAffine(cv, M, (W, H), borderMode=cv2.BORDER_REFLECT)
         out = np.clip(cv * 255, 0, 255).astype(np.uint8)
         nz = np.random.RandomState(int(t * 1000)).randint(-3, 4, (H // 2, W // 2)).astype(np.int16)   # うすい粒子感
         nz = cv2.resize(nz, (W, H), interpolation=cv2.INTER_NEAREST)[..., None]
@@ -332,5 +332,5 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if a[0] == 'make':
         bg = a[a.index('--bg') + 1] if '--bg' in a else None
-        make(a[1], a[2], bg, '--dark' in a, '--novoice' not in a)
+        make(a[1], a[2], bg, '--dark' in a, '--voice' in a)
     elif a[0] == 'prepend': prepend(a[1], a[2], a[3])
