@@ -1,157 +1,336 @@
-"""本編のオープニング（3秒。ユーザー指示 2026-12-14：「動画が急に始まるのはあれ。オープニングほしい」→ 0秒目から3秒・本編だけ）
+"""本編のオープニング（約3秒。ユーザー指示 2026-12-14：「動画が急に始まるのはあれ。オープニングほしい」→ 0秒目から・本編だけ。
+同日「もっとクオリティ上げたバージョン」→ v2：奥行き・光・ばねの動き・文字の1字ずつの登場・光の走り・丸窓で本編へ開く）
 
 使い方：
-  python3 pipeline/opening.py make "<その回の問い（16字くらいまで）>" <op.mp4> [--bg <フックの1枚.jpg>] [--dark]
+  python3 pipeline/opening.py make "<その回の問い（16字くらいまで）>" <op.mp4> [--bg <主役の写真.jpg>] [--dark] [--novoice]
   python3 pipeline/opening.py prepend <op.mp4> <本編.mp4> <出力.mp4>
-  ・make：2頭の馬（左＝ちゃるめら、右＝博士）が下から跳ねて出て、真ん中に「ちゃるめら」と「『へぇ』が見つかるチャンネル」、
-    つづいてその回の問いが帯で出て、最後に白くはじけて本編へ。音は小さく丸い3音（ド・ミ・ソ、倍音なし）。
-  ・--bg：その回の主役の写真（フックの絵）をぼかして背景に敷く。なしなら夜空の青のグラデーション。
-  ・--dark：ホラー・心霊・都市伝説・災害の回。光を落とし、馬は跳ねずにすっと出る、音も低め・小さめ。
-  ・prepend：本編の前に足す（解像度・fps・音をそろえて1本に）。説明欄の章（0:00 …）は、0:00 をそのままに、2つ目からは +3秒 する。
-  ・ショートには入れない。本編の途中のチャンネルの合図（sting.py）は、オープニングを入れた回には入れない（2回は多い）。
+  ・make：
+      0.0s  その回の写真をぼかした奥の背景に、上から光の筋、手前と奥に光の粒（奥行き）。カメラはゆっくり寄る
+      0.05s ちゃるめら（左下）、0.2s 博士（右下）が ばねのように跳ねて出る（動きのぶれ・のび縮み・縁の光）
+      0.42s 「ちゃるめら」が1字ずつ落ちてきて弾む → 深紅の線がのびる → 「『へぇ』が見つかるチャンネル」が字間をつめながら出る
+      1.0s  2頭がロゴのほうを見る、1.22s 博士の眼鏡がきらり、1.32s ロゴに光がすっと走る
+      1.58s その回の問いの帯（すりガラスの板＋深紅の印）、文字が左から現れる
+      2.55s 少し寄りながら、丸窓が開くように本編へ（prepend で重ねる）
+      音：小さく丸い鈴の音（ド・ミ・ソ＋光の走りに高いド。倍音なし・短い響き）＋ ちゃるめら（ずんだもん）の「はじまるよ！」（--novoice で無し）
+  ・--bg：その回の主役の写真。なしなら夜の青のグラデーション。
+  ・--dark：ホラー・心霊・都市伝説・災害の回。光を落とし、跳ねずにすっと出る、声なし、音は低め・小さめ。
+  ・prepend：オープニングの最後0.45秒と本編の頭を「丸窓が開く」切り替えで重ねて1本に。本編の音は 2.55秒 から始まる。
+    説明欄の章は、0:00 はそのまま、2つ目からは +3秒（2.55秒ずれる）。
+  ・ショートには入れない。オープニングを入れた本編には、途中のチャンネルの合図（sting.py）は入れない。
+  ・声を使うときは VOICEVOX を先に起動しておく。ロゴの字は assets/fonts/MPLUSRounded1c-ExtraBold.ttf（SIL OFL）。
 """
-import math, os, subprocess, sys, tempfile
-import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance
+import math, os, subprocess, sys, tempfile, json, urllib.parse, urllib.request
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-B = os.path.join(ROOT, 'assets', 'branding')
+BR = os.path.join(ROOT, 'assets', 'branding')
+LOGO_FONT = os.path.join(ROOT, 'assets', 'fonts', 'MPLUSRounded1c-ExtraBold.ttf')
 FD = '/usr/share/fonts/opentype/noto/'
 W, H, FPS, DUR, SR = 1920, 1080, 30, 3.0, 48000
-_fc = {}
-def font(s, w='Black'):
-    k = (s, w)
-    if k not in _fc: _fc[k] = ImageFont.truetype(FD + f'NotoSansCJK-{w}.ttc', s, index=0)
-    return _fc[k]
+XF = 2.55   # 本編へ切り替え始める秒
+RED = (196, 28, 38)
+
 def clamp(u): return max(0.0, min(1.0, u))
 def ease(u): u = clamp(u); return u * u * (3 - 2 * u)
-def back(u, s=1.9): u = clamp(u) - 1; return u * u * ((s + 1) * u + s) + 1
+def eout(u): u = clamp(u); return 1 - (1 - u) ** 3
+def spring(u, k=9.0, d=5.0):  # 0→1 に弾んで落ち着く
+    if u <= 0: return 0.0
+    return 1 - math.exp(-d * u) * math.cos(k * u)
+def noto(s, w='Black'): return ImageFont.truetype(FD + f'NotoSansCJK-{w}.ttc', s, index=0)
 
-def load_horse(name):
-    im = Image.open(os.path.join(B, name)).convert('RGBA')
-    a = np.asarray(im.getchannel('A')).astype(np.float32); h = a.shape[0]
-    a *= np.clip((h * 0.97 - np.arange(h)) / (h * 0.12), 0, 1)[:, None]   # 下の切れ目をぼかす
-    im.putalpha(Image.fromarray(a.astype(np.uint8))); return im
+# ---------- 重ね方（float32・premultiplied） ----------
+def _clip(dst, spr, x, y):
+    x, y = int(round(x)), int(round(y)); h, w = spr.shape[:2]
+    x0, y0, x1, y1 = max(0, x), max(0, y), min(dst.shape[1], x + w), min(dst.shape[0], y + h)
+    if x0 >= x1 or y0 >= y1: return None
+    return (y0, y1, x0, x1), spr[y0 - y:y1 - y, x0 - x:x1 - x]
+
+def over(dst, spr, x, y, k=1.0):
+    r = _clip(dst, spr, x, y)
+    if r is None: return
+    (y0, y1, x0, x1), s = r; s = s * k
+    dst[y0:y1, x0:x1] = dst[y0:y1, x0:x1] * (1 - s[..., 3:4]) + s[..., :3]
+
+def add(dst, rgb, x, y, k=1.0):
+    r = _clip(dst, rgb, x, y)
+    if r is None: return
+    (y0, y1, x0, x1), s = r; dst[y0:y1, x0:x1] += s[..., :3] * k
+
+def xform(spr, sx, sy, rot, pivot=(0.5, 1.0)):
+    """拡大縮小と回転。返り値：(絵, 絵の中の pivot の位置)"""
+    h, w = spr.shape[:2]; px, py = pivot[0] * w, pivot[1] * h
+    a = math.radians(rot); c, s = math.cos(a), math.sin(a)
+    A = np.array([[c * sx, s * sy], [-s * sx, c * sy]], np.float32)
+    corners = np.array([[0, 0], [w, 0], [0, h], [w, h]], np.float32) - [px, py]
+    tc = corners @ A.T; mn = tc.min(0); mx = tc.max(0)
+    M = np.zeros((2, 3), np.float32); M[:, :2] = A; M[:, 2] = -np.array([px, py]) @ A.T - mn
+    out = cv2.warpAffine(spr, M, (int(mx[0] - mn[0]) + 2, int(mx[1] - mn[1]) + 2), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
+    return out, -mn
+
+# ---------- 素材 ----------
+def text_sprite(text, f, fill=(255, 255, 255), grad=None, track=0.0):
+    d0 = ImageDraw.Draw(Image.new('L', (1, 1)))
+    ws = [d0.textlength(c, font=f) for c in text]; tw = int(sum(ws) + track * (len(text) - 1)) + 40
+    asc, desc = f.getmetrics(); hh = asc + desc + 40
+    m = Image.new('L', (tw, hh), 0); d = ImageDraw.Draw(m); x = 20.0
+    for c, w in zip(text, ws): d.text((x, 20), c, font=f, fill=255); x += w + track
+    a = np.asarray(m).astype(np.float32) / 255
+    rgb = np.zeros((hh, tw, 3), np.float32)
+    if grad:
+        t = np.linspace(0, 1, hh)[:, None]
+        for c in range(3): rgb[..., c] = (grad[0][c] * (1 - t) + grad[1][c] * t) / 255
+    else: rgb[:] = np.array(fill, np.float32) / 255
+    return np.concatenate([rgb * a[..., None], a[..., None]], -1)
+
+def shadow_of(spr, blur, alpha):
+    pad = int(blur * 3); a = cv2.copyMakeBorder(spr[..., 3], pad, pad, pad, pad, cv2.BORDER_CONSTANT)
+    a = cv2.GaussianBlur(a, (0, 0), blur) * alpha
+    return np.concatenate([np.zeros(a.shape + (3,), np.float32), a[..., None]], -1)
+
+def horse_sprite(name, flip, hh, dark):
+    im = Image.open(os.path.join(BR, name)).convert('RGBA')
+    if flip: im = im.transpose(Image.FLIP_LEFT_RIGHT)
+    s = hh / im.height; im = im.resize((int(im.width * s), hh), Image.LANCZOS)
+    a = np.asarray(im).astype(np.float32) / 255; h = a.shape[0]
+    a[..., 3] *= np.clip((h * 0.98 - np.arange(h)) / (h * 0.10), 0, 1)[:, None]   # 下の切れ目をぼかす
+    al = a[..., 3]
+    er = cv2.erode(al, np.ones((7, 7), np.uint8)); edge = cv2.GaussianBlur(np.clip(al - er, 0, 1), (0, 0), 2.5)
+    edge *= np.linspace(1.0, 0.15, h)[:, None]                                       # 上から当たる縁の光
+    rimc = np.array([0.75, 0.86, 1.0], np.float32) * (0.5 if dark else 1.0)
+    rgb = a[..., :3] * (0.78 if dark else 1.0) + edge[..., None] * rimc * 0.9
+    if dark: rgb *= np.array([0.85, 0.9, 1.05], np.float32)
+    rgb = np.clip(rgb, 0, 1)
+    return np.concatenate([rgb * al[..., None], al[..., None]], -1).astype(np.float32)
+
+def disc(r, blur):
+    n = int(r * 2 + blur * 6 + 6); m = np.zeros((n, n), np.float32)
+    cv2.circle(m, (n // 2, n // 2), max(1, int(r)), 1.0, -1, cv2.LINE_AA)
+    if blur > 0: m = cv2.GaussianBlur(m, (0, 0), blur)
+    return m
+
+def flare():
+    n = 140; m = np.zeros((n, n), np.float32); c = n // 2
+    cv2.line(m, (8, c), (n - 8, c), 1.0, 2, cv2.LINE_AA); cv2.line(m, (c, 26), (c, n - 26), 0.7, 2, cv2.LINE_AA)
+    m = cv2.GaussianBlur(m, (0, 0), 1.2); d = disc(5, 4); o = (n - d.shape[0]) // 2
+    m[o:o + d.shape[0], o:o + d.shape[1]] += d * 1.2
+    return np.clip(m, 0, 1)
 
 def background(bg, dark):
+    bw, bh = int(W * 1.15), int(H * 1.15)
     if bg:
-        im = Image.open(bg).convert('RGB'); s = max(W / im.width, H / im.height)
-        im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1)).crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(22))
-        im = ImageEnhance.Brightness(im).enhance(0.45 if dark else 0.7)
-        tint = Image.new('RGB', (W, H), (4, 10, 30) if dark else (10, 30, 70)); im = Image.blend(im, tint, 0.25)
+        im = cv2.cvtColor(cv2.imread(bg), cv2.COLOR_BGR2RGB).astype(np.float32) / 255
+        s = max(bw / im.shape[1], bh / im.shape[0])
+        im = cv2.resize(im, (int(im.shape[1] * s) + 2, int(im.shape[0] * s) + 2), interpolation=cv2.INTER_AREA)
+        y0, x0 = (im.shape[0] - bh) // 2, (im.shape[1] - bw) // 2; im = im[y0:y0 + bh, x0:x0 + bw]
+        im = cv2.GaussianBlur(im, (0, 0), 18); g = im.mean(-1, keepdims=True); im = im * 0.55 + g * 0.45
+        tint = np.array([0.03, 0.08, 0.20] if not dark else [0.02, 0.03, 0.08], np.float32)
+        im = im * (0.55 if not dark else 0.32) + tint * 0.6
     else:
-        y = np.linspace(0, 1, H)[:, None, None]
-        top, bot = (np.array([6, 12, 30]), np.array([2, 4, 12])) if dark else (np.array([18, 46, 104]), np.array([6, 14, 40]))
-        im = Image.fromarray(np.broadcast_to(top * (1 - y) + bot * y, (H, W, 3)).astype(np.uint8))
-    # 真ん中にやわらかい光
-    g = Image.new('L', (W, H), 0); ImageDraw.Draw(g).ellipse((W * 0.2, H * 0.05, W * 0.8, H * 0.85), fill=90 if dark else 150)
-    g = g.filter(ImageFilter.GaussianBlur(160))
-    im = Image.composite(Image.new('RGB', (W, H), (90, 150, 255) if not dark else (60, 90, 160)), im, g)
-    return im.convert('RGBA')
+        y = np.linspace(0, 1, bh)[:, None, None]
+        top, bot = (np.array([0.07, 0.17, 0.38]), np.array([0.02, 0.05, 0.14])) if not dark else (np.array([0.03, 0.05, 0.11]), np.array([0.01, 0.015, 0.04]))
+        im = np.broadcast_to(top * (1 - y) + bot * y, (bh, bw, 3)).copy()
+    return im.astype(np.float32)
 
-def spaced(im, cx, y, text, size, w, fill, sp, a=1.0, shadow=True):
-    f = font(size, w); d = ImageDraw.Draw(im)
-    tw = sum(d.textlength(c, font=f) for c in text) + sp * (len(text) - 1); x = cx - tw / 2
-    lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay)
-    if shadow:
-        sh = Image.new('L', im.size, 0); ds = ImageDraw.Draw(sh); xx = x
-        for c in text: ds.text((xx + 4, y + 7), c, font=f, fill=int(210 * a), anchor='ls'); xx += ds.textlength(c, font=f) + sp
-        im.alpha_composite(Image.merge('RGBA', [Image.new('L', im.size, 0)] * 3 + [sh.filter(ImageFilter.GaussianBlur(10))]))
-    xx = x
-    for c in text: dl.text((xx, y), c, font=f, fill=fill + (int(255 * a),), anchor='ls'); xx += dl.textlength(c, font=f) + sp
-    im.alpha_composite(lay)
+def god_rays(dark):
+    q = 4; w, h = W // q, H // q; m = np.zeros((h, w), np.float32); rnd = np.random.RandomState(7)
+    ox, oy = w * 0.5, -h * 0.25
+    for i in range(26):
+        ang = math.radians(90 + rnd.uniform(-38, 38)); L = h * 1.6
+        cv2.line(m, (int(ox), int(oy)), (int(ox + math.cos(ang) * L), int(oy + math.sin(ang) * L)), float(rnd.uniform(0.25, 1.0)), int(rnd.uniform(3, 13)), cv2.LINE_AA)
+    m = cv2.GaussianBlur(m, (0, 0), 6) * np.linspace(1, 0, h)[:, None] ** 1.4
+    m = cv2.resize(m, (W, H), interpolation=cv2.INTER_LINEAR)
+    col = np.array([0.55, 0.75, 1.0] if not dark else [0.35, 0.45, 0.7], np.float32)
+    return (m[..., None] * col * (0.22 if not dark else 0.10)).astype(np.float32)
 
-def frame(t, base, horses, title, dark):
-    im = base.copy()
-    # 細い光の粒（ゆっくり上へ）
-    rnd = np.random.RandomState(3); d = ImageDraw.Draw(im)
-    for i in range(46):
-        x = rnd.rand() * W; y0 = rnd.rand() * H; sp = 20 + rnd.rand() * 40; r = 1.5 + rnd.rand() * 2.5
-        y = (y0 - t * sp) % H; a = int((60 + rnd.rand() * 90) * ease(t / 0.4))
-        d.ellipse((x - r, y - r, x + r, y + r), fill=(200, 225, 255, a))
-    # 2頭の馬（左＝ちゃるめら、右＝博士）。少しずらして下から出る
-    for k, (hz, cx, t0, flip) in enumerate(((horses[0], W * 0.085, 0.0, False), (horses[1], W * 0.915, 0.14, True))):
-        u = (t - t0) / 0.42
-        rise = (ease(u) if dark else back(u, 2.2))
-        if rise <= 0: continue
-        hh = int(H * 0.5); sq = 1.0
-        if not dark:   # 着地のつぶれ→戻り
-            land = t - t0 - 0.42
-            if 0 < land < 0.3: sq = 1 - 0.07 * math.sin(land / 0.3 * math.pi)
-        bob = 0 if dark else 8 * math.sin((t - t0) * 6.5) * clamp((t - t0 - 0.5) / 0.3)
-        ang = (-1 if flip else 1) * (5 * math.sin(max(0, t - t0 - 0.45) * 7) * math.exp(-max(0, t - t0 - 0.45) * 1.6))
-        h1 = hz.transpose(Image.FLIP_LEFT_RIGHT) if flip else hz
-        w1 = int(h1.width * hh / h1.height / sq); h2 = int(hh * sq)
-        hs = h1.resize((w1, h2), Image.BILINEAR).rotate(ang, expand=True, resample=Image.BICUBIC)
-        by = H * 1.0 + hh * 1.05 * (1 - rise) + bob   # 下の角から出て、あごが画面の下の端
-        sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); m = hs.getchannel('A').point(lambda v: int(v * 0.45))
-        sh.paste((0, 0, 0, 255), (int(cx - hs.width / 2 + 14), int(by - hs.height + 22)), m)
-        im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
-        im.alpha_composite(hs, (int(cx - hs.width / 2), int(by - hs.height)))
-        # 名札
-        na = ease((t - t0 - 0.35) / 0.2)
-        if na > 0:
-            nm = 'ちゃるめら' if k == 0 else '博士'; f = font(40, 'Bold'); tw = ImageDraw.Draw(im).textlength(nm, font=f)
-            lay = Image.new('RGBA', im.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(lay); yy = by - hs.height - 6
-            dl.rounded_rectangle((cx - tw / 2 - 22, yy - 34, cx + tw / 2 + 22, yy + 26), 30, fill=(255, 255, 255, int(40 * na)), outline=(255, 255, 255, int(170 * na)), width=2)
-            dl.text((cx, yy - 3), nm, font=f, fill=(255, 255, 255, int(255 * na)), anchor='mm'); im.alpha_composite(lay)
-    # ロゴ文字
-    a1 = ease((t - 0.25) / 0.3); s1 = 0.9 + 0.1 * back((t - 0.25) / 0.35)
-    if a1 > 0:
-        spaced(im, W / 2, int(H * 0.36), 'ちゃるめら', int(150 * s1), 'Black', (255, 255, 255), 10, a1)
-        a2 = ease((t - 0.55) / 0.3)
-        if a2 > 0:
-            d2 = ImageDraw.Draw(im); lw = int(260 * a2)
-            d2.rectangle((W / 2 - lw, int(H * 0.36) + 30, W / 2 + lw, int(H * 0.36) + 34), fill=(196, 28, 38, int(255 * a2)))
-            spaced(im, W / 2, int(H * 0.36) + 110, '「へぇ」が見つかるチャンネル', 56, 'Bold', (215, 228, 245), 4, a2, shadow=False)
-    # その回の問い（帯）
-    if title:
-        a3 = ease((t - 1.25) / 0.3) * (1 - ease((t - 2.75) / 0.2))
-        if a3 > 0:
-            f = font(62, 'Black'); tw = ImageDraw.Draw(im).textlength(title, font=f); y = int(H * 0.62)
-            band = Image.new('RGBA', im.size, (0, 0, 0, 0)); db = ImageDraw.Draw(band)
-            wv = (tw / 2 + 60) * ease((t - 1.25) / 0.35)
-            db.rectangle((W / 2 - wv, y - 60, W / 2 + wv, y + 50), fill=(8, 12, 26, int(200 * a3)))
-            db.rectangle((W / 2 - wv, y - 60, W / 2 - wv + 8, y + 50), fill=(196, 28, 38, int(255 * a3)))
-            im.alpha_composite(band)
-            ta = ease((t - 1.4) / 0.25) * a3
-            if ta > 0: spaced(im, W / 2, y + 24, title, 62, 'Black', (255, 255, 255), 2, ta, shadow=False)
-    # 最後：白くはじけて本編へ
-    fl = ease((t - 2.72) / 0.18) * (1 - ease((t - 2.92) / 0.08)) if t < 2.99 else 0
-    if fl > 0: im.alpha_composite(Image.new('RGBA', im.size, (255, 255, 255, int((150 if not dark else 90) * fl))))
-    return im.convert('RGB')
+def vignette():
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    r = np.sqrt(((x - W / 2) / (W * 0.62)) ** 2 + ((y - H / 2) / (H * 0.62)) ** 2)
+    return (1 - 0.55 * np.clip(r - 0.35, 0, 1) ** 1.6)[..., None].astype(np.float32)
 
-def sound(dark):
-    n = int(DUR * SR); out = np.zeros(n, np.float32); t = np.arange(int(0.9 * SR)) / SR
-    notes = [(0.05, 523.25), (0.33, 659.25), (0.62, 783.99)] if not dark else [(0.05, 392.0), (0.45, 466.16), (0.9, 587.33)]
-    for st, fq in notes:
-        env = (1 - np.exp(-t * 400)) * np.exp(-t * (4.5 if not dark else 3.0))
-        s = np.sin(2 * np.pi * fq * t) * env * (0.22 if not dark else 0.15); a = int(st * SR); out[a:a + len(s)] += s[:n - a]
-    # 終わりの小さな丸い1音（本編へ）
-    st = 2.72; fq = 1046.5 if not dark else 783.99; env = (1 - np.exp(-t * 400)) * np.exp(-t * 7)
-    s = np.sin(2 * np.pi * fq * t) * env * 0.12; a = int(st * SR); out[a:a + len(s)] += s[:n - a]
-    return out
+# ---------- 音 ----------
+def tts(text, speaker=3, speed=1.15):
+    op = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    def post(path, data=None, raw=False):
+        req = urllib.request.Request('http://127.0.0.1:50021' + path, data=json.dumps(data).encode() if data is not None else b'',
+                                     headers={'Content-Type': 'application/json'}, method='POST')
+        r = op.open(req, timeout=120).read(); return r if raw else json.loads(r)
+    q = post('/audio_query?' + urllib.parse.urlencode(dict(text=text, speaker=speaker)))
+    q['speedScale'] = speed; q['intonationScale'] = 1.35; q['prePhonemeLength'] = 0.02; q['postPhonemeLength'] = 0.05
+    tmp = tempfile.mktemp(suffix='.wav'); open(tmp, 'wb').write(post(f'/synthesis?speaker={speaker}', q, raw=True))
+    raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', tmp, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'])
+    return np.frombuffer(raw, np.float32).copy()
 
-def make(title, outp, bg=None, dark=False):
-    base = background(bg, dark); horses = [load_horse('horse_cutout.png'), load_horse('horse_hakase.png')]
-    tmp = tempfile.mkdtemp(); wav = os.path.join(tmp, 'op.f32'); sound(dark).tofile(wav)
+def chime(fq, dur=1.4, amp=0.2, decay=3.2):
+    t = np.arange(int(dur * SR)) / SR
+    return (np.sin(2 * np.pi * fq * t) * (1 - np.exp(-t * 300)) * np.exp(-t * decay) * amp).astype(np.float32)
+
+def sound(dark, voice):
+    n = int(DUR * SR) + SR; out = np.zeros(n, np.float32)
+    def put(s, st, k=1.0):
+        a = int(st * SR); out[a:a + len(s)] += s[:n - a] * k
+    if not dark:
+        for st, fq in [(0.06, 523.25), (0.26, 659.25), (0.46, 783.99)]: put(chime(fq, amp=0.16), st)
+        put(chime(1046.5, amp=0.08, decay=4.5), 1.34); put(chime(783.99, amp=0.07, decay=6), 1.6); put(chime(1046.5, amp=0.06, decay=7), 2.5)
+    else:
+        for st, fq in [(0.1, 392.0), (0.55, 466.16), (1.0, 587.33)]: put(chime(fq, amp=0.11, decay=2.2), st)
+        put(chime(783.99, amp=0.05, decay=5), 2.45)
+    dry = out.copy()   # 短い響き（遅らせて重ねるだけ。ノイズは使わない）
+    for ms, g in [(41, 0.28), (67, 0.22), (97, 0.17), (131, 0.12), (173, 0.08)]:
+        d = int(ms / 1000 * SR); out[d:] += dry[:-d] * g
+    if voice and not dark:
+        try: put(tts('はじまるよ！'), 0.62, 0.9)
+        except Exception as e: print('声なしで作ります：', e)
+    return out[:int(DUR * SR)]
+
+# ---------- 1こま ----------
+class Opening:
+    def __init__(self, title, bg, dark):
+        self.title, self.dark = title, dark
+        self.bg = background(bg, dark); self.rays = god_rays(dark); self.vig = vignette()
+        hh = int(H * 0.47); self.hs = hh / 895.0
+        self.h1 = horse_sprite('horse_cutout.png', False, hh, dark); self.h2 = horse_sprite('horse_hakase.png', True, hh, dark)
+        lf = ImageFont.truetype(LOGO_FONT, 196); self.track = 14
+        self.letters = [text_sprite(c, lf, grad=((255, 255, 255), (212, 224, 243))) for c in 'ちゃるめら']
+        self.lsh = [shadow_of(s, 10, 0.6) for s in self.letters]
+        # 文字のまわりの青いうすい光（ロゴを背景から浮かせる）
+        self.lglow = []
+        for sp in self.letters:
+            g = shadow_of(sp, 16, 0.55); g[..., :3] = g[..., 3:4] * np.array([0.35, 0.6, 1.0], np.float32); self.lglow.append(g)
+        # 文字の下にうすい厚み（暗い青の層を少し下にずらす）
+        self.ldepth = []
+        for sp in self.letters:
+            d = sp.copy(); d[..., :3] = d[..., 3:4] * np.array([0.32, 0.4, 0.58], np.float32); self.ldepth.append(d)
+        d0 = ImageDraw.Draw(Image.new('L', (1, 1))); self.adv = [d0.textlength(c, font=lf) for c in 'ちゃるめら']
+        self.logo_w = sum(self.adv) + self.track * 4
+        self.qspr = text_sprite(title, noto(54, 'Black'), track=2) if title else None
+        self.tag_f = noto(52, 'Bold')
+        rnd = np.random.RandomState(11); self.bokeh = []
+        for i in range(34):
+            dp = int(rnd.choice([0, 1, 2], p=[0.5, 0.35, 0.15])); s = disc([3, 7, 16][dp] * rnd.uniform(0.7, 1.3), [1.0, 3.0, 9.0][dp])
+            self.bokeh.append(dict(x=rnd.rand() * W, y=rnd.rand() * H, sp=[18, 34, 60][dp] * rnd.uniform(0.7, 1.3), dp=dp,
+                                   spr=np.dstack([s, s, s]) * np.array([0.75, 0.88, 1.0], np.float32), a=[0.55, 0.35, 0.22][dp] * rnd.uniform(0.6, 1.0), ph=rnd.rand() * 6.28))
+        f = flare(); self.flare = np.dstack([f, f, f]) * np.array([1, 0.97, 0.9], np.float32)
+        # ロゴの文字の形（光の走り用）
+        self.logo_mask = None
+
+    def horses(self, cv, t):
+        dark = self.dark
+        for k, (spr, cx, t0, sgn) in enumerate(((self.h1, W * 0.1, 0.05, 1), (self.h2, W * 0.9, 0.2, -1))):
+            u = t - t0
+            if u <= 0: continue
+            if dark: rise, sy, rot = ease(u / 0.6), 1.0, 0.0
+            else:
+                rise = spring(u, 10.5, 5.2); vel = (spring(u + 0.01, 10.5, 5.2) - rise) / 0.01
+                sy = 1 + 0.07 * math.tanh(vel / 4)                   # のびる・つぶれる
+                rot = sgn * 10 * math.exp(-4 * u) * math.cos(9 * u)
+            look = ease((t - 0.95) / 0.3) * (1 - 0.6 * ease((t - 1.9) / 0.4))   # ロゴのほうを見る
+            rot += sgn * -7 * look
+            bob = 0 if dark else 6 * math.sin(u * 5.5) * ease((u - 0.6) / 0.4)
+            out, p = xform(spr, 1 / math.sqrt(sy), sy, rot, (0.5, 1.0))
+            by = H + 6 + (1 - rise) * spr.shape[0] * 1.05 + bob
+            over(cv, out, cx - p[0], by - p[1])
+            if k == 1 and not dark:   # 眼鏡のきらり
+                g = ease((t - 1.22) / 0.12) * (1 - ease((t - 1.42) / 0.2))
+                if g > 0:
+                    lx, ly = (651 - 500 - 40) * self.hs, (285 - 45) * self.hs
+                    px, py = lx - spr.shape[1] / 2, ly - spr.shape[0]
+                    a = math.radians(rot); gx = cx + px * math.cos(a) + py * math.sin(a); gy = by - px * math.sin(a) + py * math.cos(a)
+                    add(cv, self.flare, gx - self.flare.shape[1] / 2, gy - self.flare.shape[0] / 2, 0.9 * g)
+
+    def frame(self, t):
+        dark = self.dark
+        z = 1.0 - 0.06 * eout(t / DUR); bh, bw = self.bg.shape[:2]                     # 奥：ゆっくり寄る
+        sw, sh = int(bw * 0.87 * z), int(bh * 0.87 * z); x0, y0 = (bw - sw) // 2, (bh - sh) // 2
+        cv = cv2.resize(self.bg[y0:y0 + sh, x0:x0 + sw], (W, H), interpolation=cv2.INTER_LINEAR)
+        cv += self.rays * (ease(t / 0.8) * (0.85 + 0.15 * math.sin(t * 2.2)))
+        for b in self.bokeh:                                                             # 光の粒（奥行き）
+            y = (b['y'] - t * b['sp']) % (H + 80) - 40; x = b['x'] + math.sin(t * 0.8 + b['ph']) * 8 * (b['dp'] + 1)
+            x = W / 2 + (x - W / 2) * (1 + 0.04 * (b['dp'] + 1) * eout(t / DUR)); s = b['spr']
+            add(cv, s, x - s.shape[1] / 2, y - s.shape[0] / 2, b['a'] * ease(t / 0.5) * (0.6 if dark else 1.0))
+        if not dark and t < 0.95:                                                        # 動きのぶれ
+            acc = np.zeros_like(cv)
+            for dt in (0.0, 1 / 90, 2 / 90):
+                c2 = cv.copy(); self.horses(c2, t - dt); acc += c2
+            cv = acc / 3
+        else: self.horses(cv, t)
+        # ロゴ：1字ずつ落ちてきて弾む
+        cy = int(H * 0.36); x = W / 2 - self.logo_w / 2; lm = np.zeros((H, W), np.float32)
+        for i, (spr, shs, adv, gl, dpth) in enumerate(zip(self.letters, self.lsh, self.adv, self.lglow, self.ldepth)):
+            u = t - (0.42 + 0.065 * i)
+            if u > 0:
+                s = spring(u, 12, 6) if not dark else ease(u / 0.5); a = ease(u / 0.18)
+                sc = 0.55 + 0.45 * s; dy = -70 * (1 - s)
+                ax, ay = x - 20 + spr.shape[1] / 2, cy + dy                           # 字の足もとのまん中
+                o, p = xform(spr, sc, sc, 0, (0.5, 0.78)); so, sp_ = xform(shs, sc, sc, 0, (0.5, 0.78))
+                go, gp = xform(gl, sc, sc, 0, (0.5, 0.78)); do, dp_ = xform(dpth, sc, sc, 0, (0.5, 0.78))
+                over(cv, so, ax - sp_[0] + 4, ay - sp_[1] + 14, a)
+                add(cv, go, ax - gp[0], ay - gp[1], 0.5 * a * (0.5 if dark else 1.0))
+                for k in (5, 3): over(cv, do, ax - dp_[0], ay - dp_[1] + k, a)
+                over(cv, o, ax - p[0], ay - p[1], a)
+                if t > 1.3:
+                    r = _clip(lm[..., None], o[..., 3:4], ax - p[0], ay - p[1])
+                    if r is not None: (yy0, yy1, xx0, xx1), aa = r; lm[yy0:yy1, xx0:xx1] = np.maximum(lm[yy0:yy1, xx0:xx1], aa[..., 0])
+            x += adv + self.track
+        sw_t = (t - 1.32) / 0.5                                                          # ロゴに光が走る
+        if 0 < sw_t < 1 and not dark:
+            band = np.zeros((H, W), np.float32); bx = W / 2 - self.logo_w / 2 - 200 + (self.logo_w + 400) * eout(sw_t)
+            pts = np.array([[bx + 60, cy - 220], [bx + 140, cy - 220], [bx - 20, cy + 80], [bx - 100, cy + 80]], np.int32)
+            cv2.fillConvexPoly(band, pts, 1.0, cv2.LINE_AA); band = cv2.GaussianBlur(band, (0, 0), 9)
+            cv += (band * lm)[..., None] * 0.6
+        ul = eout((t - 0.98) / 0.35)                                                     # 深紅の線
+        if ul > 0:
+            half = 300 * ul; yl = cy + 46
+            cv2.rectangle(cv, (int(W / 2 - half), yl), (int(W / 2 + half), yl + 6), tuple(float(c) / 255 for c in RED), -1, cv2.LINE_AA)
+        ta = ease((t - 1.05) / 0.35)                                                     # キャッチ：字間をつめながら
+        if ta > 0:
+            tr = 6 + 26 * (1 - eout((t - 1.05) / 0.6))
+            spr = text_sprite('「へぇ」が見つかるチャンネル', self.tag_f, fill=(222, 232, 248), track=tr)
+            over(cv, spr, W / 2 - spr.shape[1] / 2, cy + 70, ta)
+        if self.qspr is not None:                                                        # その回の問い
+            qa = ease((t - 1.58) / 0.25); q = self.qspr
+            if qa > 0:
+                bw_ = q.shape[1] + 80; bh_ = 96; bx0 = int(W / 2 - bw_ / 2); by0 = int(H * 0.63 - bh_ / 2)
+                x1 = int(bx0 + bw_ * eout((t - 1.58) / 0.35)); roi = cv[by0:by0 + bh_, bx0:x1]
+                if roi.size:
+                    glass = cv2.GaussianBlur(roi, (0, 0), 14) * 0.45 + np.array([0.02, 0.03, 0.07], np.float32) * 0.55
+                    cv[by0:by0 + bh_, bx0:x1] = roi * (1 - 0.92 * qa) + glass * 0.92 * qa
+                    cv[by0:by0 + 2, bx0:x1] += 0.22 * qa
+                    cv2.rectangle(cv, (bx0, by0), (bx0 + 9, by0 + bh_), tuple(float(c) / 255 * qa for c in RED), -1)
+                rev = eout((t - 1.7) / 0.4)
+                if rev > 0:
+                    ramp = np.clip((q.shape[1] * rev - np.arange(q.shape[1])) / 60, 0, 1)[None, :, None].astype(np.float32)
+                    over(cv, q * ramp, W / 2 - q.shape[1] / 2 + 10, by0 + bh_ / 2 - q.shape[0] / 2 + 4)
+        cv *= self.vig
+        if t > 2.3:                                                                      # 最後に少し寄る
+            M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, 1 + 0.05 * ease((t - 2.3) / 0.7)); cv = cv2.warpAffine(cv, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+        out = np.clip(cv * 255, 0, 255).astype(np.uint8)
+        nz = np.random.RandomState(int(t * 1000)).randint(-3, 4, (H // 2, W // 2)).astype(np.int16)   # うすい粒子感
+        nz = cv2.resize(nz, (W, H), interpolation=cv2.INTER_NEAREST)[..., None]
+        return np.clip(out.astype(np.int16) + nz, 0, 255).astype(np.uint8)
+
+def make(title, outp, bg=None, dark=False, voice=True):
+    op = Opening(title, bg, dark)
+    tmp = tempfile.mkdtemp(); wav = os.path.join(tmp, 'op.f32'); sound(dark, voice).tofile(wav)
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                            '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-b:v', '2500k',
-                            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '2', '-shortest', outp], stdin=subprocess.PIPE)
-    for i in range(int(DUR * FPS)): enc.stdin.write(frame(i / FPS, base, horses, title, dark).tobytes())
+                            '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', wav, '-c:v', 'libx264', '-preset', 'slow', '-crf', '16',
+                            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-shortest', outp], stdin=subprocess.PIPE)
+    for i in range(int(DUR * FPS)): enc.stdin.write(op.frame(i / FPS).tobytes())
     enc.stdin.close(); enc.wait(); print('ok', outp)
 
-def prepend(op, main, outp):
+def prepend(op, main, outp, br='1100k'):
+    d = int(XF * 1000)
     subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', op, '-i', main, '-filter_complex',
-        '[0:v]scale=1920:1080,fps=30,setsar=1[v0];[1:v]scale=1920:1080,fps=30,setsar=1[v1];'
-        '[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];[1:a]aresample=48000,aformat=channel_layouts=stereo[a1];'
-        '[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]', '-map', '[v]', '-map', '[a]',
-        '-c:v', 'libx264', '-preset', 'medium', '-b:v', '1100k', '-maxrate', '2000k', '-bufsize', '4000k', '-pix_fmt', 'yuv420p',
-        '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', outp]); print('ok', outp)
+        '[0:v]scale=1920:1080,fps=30,setsar=1,format=yuv420p[v0];[1:v]scale=1920:1080,fps=30,setsar=1,format=yuv420p[v1];'
+        f'[v0][v1]xfade=transition=circleopen:duration={DUR - XF:.2f}:offset={XF:.2f}[v];'
+        f'[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay={d}|{d}[a1];'
+        '[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];[a0][a1]amix=inputs=2:normalize=0:duration=longest[a]',
+        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-b:v', br, '-maxrate', '2000k', '-bufsize', '4000k',
+        '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', outp]); print('ok', outp)
 
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a[0] == 'make':
         bg = a[a.index('--bg') + 1] if '--bg' in a else None
-        make(a[1], a[2], bg, '--dark' in a)
+        make(a[1], a[2], bg, '--dark' in a, '--novoice' not in a)
     elif a[0] == 'prepend': prepend(a[1], a[2], a[3])
