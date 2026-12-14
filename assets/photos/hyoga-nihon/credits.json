@@ -1,0 +1,74 @@
+[
+ {
+  "file": "seto2.jpg",
+  "title": "Seto Inland Sea",
+  "creator": "skyseeker",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/40422902@N00/27897325095",
+  "provider": "flickr"
+ },
+ {
+  "file": "seto.jpg",
+  "title": "Seto Inland Sea, Japan",
+  "creator": "eutrophication&hypoxia",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/48722974@N07/4474270896",
+  "provider": "flickr"
+ },
+ {
+  "file": "tokyobay2.jpg",
+  "title": "View of Tokyo Bay from Tokyo Tower",
+  "creator": "*_*",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/22539273@N00/9155629539",
+  "provider": "flickr"
+ },
+ {
+  "file": "tokyobay.jpg",
+  "title": "Rainbow bridge from the airplane",
+  "creator": "雷太",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/128275472@N07/52133194481",
+  "provider": "flickr"
+ },
+ {
+  "file": "snow.jpg",
+  "title": "Imori-ike Pond in winter",
+  "creator": "雷太",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/128275472@N07/49819862882",
+  "provider": "flickr"
+ },
+ {
+  "file": "snow2.jpg",
+  "title": "Real life snow globe, Hida Folk Village, Takayama, Japan #Winter #Japan",
+  "creator": "Chi Tranter",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/59138552@N07/16220600178",
+  "provider": "flickr"
+ },
+ {
+  "file": "naumann.jpg",
+  "title": "Palaeoloxodon naumanni",
+  "creator": "Gary Lee Todd, Ph.D.",
+  "license": "CC0 1.0",
+  "source": "https://www.flickr.com/photos/101561334@N08/19144779223",
+  "provider": "flickr"
+ },
+ {
+  "file": "higuma.jpg",
+  "title": "ヒグマ（北海道・羅臼）",
+  "creator": "Nathan Ruser",
+  "license": "CC BY",
+  "source": "https://www.inaturalist.org/observations/190661236",
+  "provider": "inaturalist"
+ },
+ {
+  "file": "tsuki.jpg",
+  "title": "ツキノワグマ（宮城県）",
+  "creator": "Timur Kalininsky",
+  "license": "CC BY",
+  "source": "https://www.inaturalist.org/observations/312871556",
+  "provider": "inaturalist"
+ }
+]
