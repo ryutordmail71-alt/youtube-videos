@@ -1,28 +1,34 @@
 """「続けて見てしまう」演出を、できた動画（主にショート）に後から重ねる道具
-（ユーザー指示 2026-12-15：パチンコの演出と同じ原理＝期待を高めてから当てる・あと少しを見せる・集めたくなる、を使って続けて見てもらう）
+（ユーザー指示 2026-12-15：パチンコの演出と同じ原理＝期待を高めてから当てる・あと少しを見せる・集めたくなる、を使う。
+ 同日「大袈裟に。発展しそうで発展しない→モヤモヤ、発展しそう→きた〜、が結局いい」→ v2：ハズレのリーチと、発展するリーチを追加）
 
 使い方：
   python3 pipeline/hooks_fx.py <できた動画.mp4> <hooks.json> <出力.mp4>
 
-hooks.json の例（マリアナ海溝のショート）：
-  {"window": [540, 680, 372],                 # 丸窓の中心x・中心y・半径（縦 1080×1920 の座標）
-   "meter": {"x": 78, "y": 430},              # へぇメーター（たて）の位置。丸窓の横のあいている所に。文字・数字にかぶせない
-   "payoffs": [0.8, 11.3, 16.8, 21.8],        # 「へぇ」が出る瞬間（答えの数字・裏切りが見えた瞬間）
-   "reach":   [[14.4, 16.8], [20.6, 21.8]]}   # 期待を高める区間（終わり＝当たりの瞬間）
+hooks.json の例（マリアナ海溝のショート。pipeline/examples/hooks/shinkai_hooks.json）：
+  {"window": [540, 680, 372],                    # 丸窓の中心x・中心y・半径（縦 1080×1920 の座標）
+   "meter": {"x": 76, "y": 470},                 # へぇメーター（たて）の位置
+   "payoffs": [0.8, 11.3, 16.8, 21.8],           # 「へぇ」が出る瞬間（答えの数字・裏切りが見えた瞬間）。最後がいちばん大きい当たり
+   "reach": [{"a": 14.4, "b": 16.8},                      # ふつうのリーチ → 当たり
+             {"a": 18.4, "b": 20.2, "miss": true},        # 発展しそうで発展しない（ハズレ）→ モヤモヤ
+             {"a": 20.3, "b": 21.8, "level": 2}]}         # 発展リーチ（赤く・強く）→ きた〜（いちばん大きい当たり）
+  （古い形 [[a, b], ...] もそのまま使える＝ふつうのリーチ）
 
-入る演出（それぞれ、なぜ続けて見てしまうか）：
-  1. へぇメーター（集める・あと少し）：画面の端に、たてに「へぇ ○○○○ あと3」。1つずつ埋まると、全部埋まるまで見たくなる
-     （ゴールに近いほど人は急ぐ＝目標勾配。図鑑・スタンプを集めたくなるのと同じ）。最後の1つの手前で、残りの丸がうすく光って「次が来る」と予告する。
-  2. リーチ（期待を高めてから当てる）：答えの直前の1〜2秒、丸窓のまわりを少しずつ暗くし、丸窓のふちを光の線が回って閉じていき、
-     小さな刻みの音がだんだん速くなる。画面もほんの少し寄る。→ 答えの瞬間に「当たり」。
-  3. 当たり（いつも同じ合図＝覚えてもらう）：丸窓のふちから白い輪が広がり、丸窓の中が一瞬明るくなり、決まった2音（ド→ソ、倍音なし）。
-     毎回同じ合図にして「この音＝すごい答え」と覚えてもらう。
-  ・当たりの大きさをわざと変える：最後の当たり（payoffs のいちばん後ろ）だけ、輪を2重にして音も3音にする（毎回同じ強さだと慣れる）。
+演出：
+  1. へぇメーター（集める・あと少し）：画面の端にたてに「へぇ ○○○○ あと3」。答えが出るたびに1つ埋まる。リーチ中は次の丸が色づいて予告（発展すると赤く速く脈打つ）。
+  2. リーチ（ふつう＝青）：丸窓の外が暗くなり、カメラが寄り、ふちを光の線が回って閉じ、刻みの音がだんだん速くなる。
+  3. ハズレのリーチ（miss）：同じように盛り上がって、線が閉じる直前で止まり、光がちらついて消え、暗さとズームが戻り、色が一瞬あせ、
+     音は下がる2音（ソ→ミ）。メーターは埋まらない＝「え、来ないの？」のモヤモヤ。台本では「…と思うじゃん？」の直前に置く。
+  4. 発展リーチ（level 2＝赤）：途中で「ドン」と止まって一段寄り（小さなゆれ）、ふちの線が赤い2本（逆回り）になり、画面の端に深紅の光、
+     刻みの音が一段高く速くなる。→ いちばん大きい当たり。
+  5. 当たり：白い輪が広がり、丸窓の中が明るくなり、光の粒が飛び散り、ほんの少し画面がゆれ、決まった2音（ド→ソ）。
+     最後の当たり（payoffs のいちばん後ろ）は輪が3重・粒が多く・3音（ド→ソ→高いド）。
 決まり（品質・信頼のため）：
-  ・リーチのあとには必ず本当の答えを出す。中身のない「ため」だけ・あおりだけは作らない（がっかりは低評価とスワイプのもと）。
-  ・お金・メダル・スロットの絵や「大当たり」の文字など、ギャンブルを思わせる見た目は使わない（子どもも見るチャンネル）。
-  ・強い点滅・大きな音で驚かせるのはしない（光は1回・やわらかく、音は声より小さく）。
-  ・リーチはショートで2回まで、本編は1〜2分に1回。当たりの間隔はそろえない（8〜15秒でばらす）。
+  ・ハズレのあとには、必ず発展リーチ→本当の大きい答えを続ける（ハズレだけで終わらせない）。リーチのあとには必ず本当の答え。中身のない「ため」は作らない。
+  ・お金・メダル・スロット・「大当たり」「激アツ」の文字など、ギャンブルを思わせる見た目・言葉は使わない（子どもも見るチャンネル）。
+  ・画面全体の強い点滅はしない（光は丸窓の中と輪だけ・1回ずつ）。音は声より小さく。
+  ・ショートはリーチ3回まで（ふつう1＋ハズレ1＋発展1が目安）。本編は1〜2分に1回。当たりの間隔はそろえない。
+  ・心霊・災害の回は "calm": true（ゆれ・粒・端の赤をなくし、音を小さく）。
 """
 import json, math, subprocess, sys, os, tempfile
 import numpy as np, cv2
@@ -46,106 +52,149 @@ def tone(fq, dur, amp, decay):
 def ease(u): u = max(0.0, min(1.0, u)); return u * u * (3 - 2 * u)
 def eout(u): u = max(0.0, min(1.0, u)); return 1 - (1 - u) ** 3
 
-def build_audio(orig, cfg, dur):
-    n = len(orig); fx = np.zeros(n, np.float32); duck = np.ones(n, np.float32)
+def reaches(cfg):
+    out = []
+    for r in cfg.get('reach', []):
+        r = {'a': r[0], 'b': r[1]} if isinstance(r, (list, tuple)) else dict(r)
+        r.setdefault('level', 1); r.setdefault('miss', False)
+        r['up'] = r['a'] + (r['b'] - r['a']) * r.get('up_at', 0.35) if r['level'] >= 2 else None   # 発展する瞬間
+        out.append(r)
+    return out
+
+def build_audio(orig, cfg):
+    n = len(orig); fx = np.zeros(n, np.float32); duck = np.ones(n, np.float32); k = 0.6 if cfg.get('calm') else 1.0
     def put(s, t):
         a = int(t * SR); e = min(n, a + len(s))
-        if a < n: fx[a:e] += s[:e - a].astype(np.float32)
-    for a, b in cfg.get('reach', []):
-        # 刻みの音：間隔 0.36秒 → 0.11秒 にだんだん速く、少しずつ大きく（高めの澄んだ音・倍音なし）
-        t = a
+        if 0 <= a < n: fx[a:e] += s[:e - a].astype(np.float32) * k
+    for r in reaches(cfg):
+        a, b = r['a'], r['b']; t = a
         while t < b - 0.08:
-            u = (t - a) / max(0.01, b - a)
-            put(tone(1046.5, 0.06, 0.035 + 0.035 * u, 60), t)
-            t += 0.36 - 0.25 * u
-        i0, i1 = int(a * SR), int(b * SR); duck[i0:i1] = np.minimum(duck[i0:i1], np.linspace(1.0, 0.8, max(1, i1 - i0)))   # 元の音を少しだけ下げる
+            u = (t - a) / max(0.01, b - a); up = r['up'] is not None and t >= r['up']
+            if r['miss'] and u > 0.86: break                   # ハズレ：最後で刻みが止まる
+            put(tone(1396.9 if up else 1046.5, 0.06, 0.04 + 0.05 * u, 60), t)
+            t += (0.34 - 0.24 * u) * (0.6 if up else 1.0)
+        if r['up'] is not None:                                  # 発展の「ドン」：澄んだ2音を重ねる
+            put(tone(523.25, 0.5, 0.09, 7), r['up']); put(tone(784.0, 0.5, 0.07, 7), r['up'])
+        if r['miss']:                                            # ハズレ：下がる2音（ソ→ミ）
+            put(tone(783.99, 0.35, 0.06, 9), b - 0.05); put(tone(659.25, 0.5, 0.06, 7), b + 0.13)
+        i0, i1 = int(a * SR), min(n, int(b * SR)); duck[i0:i1] = np.minimum(duck[i0:i1], np.linspace(1.0, 0.72, max(1, i1 - i0))[:i1 - i0])
     pays = cfg.get('payoffs', [])
-    for k, t in enumerate(pays):
-        last = k == len(pays) - 1
-        put(tone(1046.5, 0.7, 0.07, 6), t); put(tone(1567.98, 0.8, 0.06, 5), t + 0.09)
-        if last: put(tone(2093.0, 0.9, 0.045, 4.5), t + 0.18)
+    for j, t in enumerate(pays):
+        put(tone(1046.5, 0.8, 0.08, 5.5), t); put(tone(1567.98, 0.9, 0.07, 4.5), t + 0.09)
+        if j == len(pays) - 1: put(tone(2093.0, 1.1, 0.055, 3.5), t + 0.18); put(tone(1318.5, 1.1, 0.04, 3.5), t + 0.18)
     kk = int(0.05 * SR); duck = np.convolve(duck, np.ones(kk) / kk, 'same').astype(np.float32)
     out = orig * duck[:, None] + fx[:, None]
     return out / max(1.0, np.abs(out).max() / 0.97)
 
 class FX:
     def __init__(self, W, H, cfg):
-        self.W, self.H, self.cfg = W, H, cfg
+        self.W, self.H = W, H; self.calm = cfg.get('calm', False)
         self.cx, self.cy, self.r = cfg.get('window', [W // 2, int(H * 0.35), int(W * 0.34)])
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         self.dist = np.sqrt((xx - self.cx) ** 2 + (yy - self.cy) ** 2)
-        self.outside = (np.clip((self.dist - self.r) / 60, 0, 1) * np.clip((self.cy + self.r + 40 - yy) / 40, 0, 1))[..., None]  # 丸窓の外（字幕の帯より上だけ暗くする）
-        self.inside = np.clip((self.r - 8 - self.dist) / 12, 0, 1)[..., None]   # 丸窓の中（当たりで明るくする）
-        self.pays = cfg.get('payoffs', []); self.reach = cfg.get('reach', [])
-        m = cfg.get('meter', {}); self.mx = m.get('x', 78); self.my = m.get('y', self.cy - 200); self.vert = m.get('vertical', True)
+        band = np.clip((self.cy + self.r + 40 - yy) / 40, 0, 1)            # 字幕の帯より上だけ
+        self.outside = (np.clip((self.dist - self.r) / 60, 0, 1) * band)[..., None]
+        self.inside = np.clip((self.r - 8 - self.dist) / 12, 0, 1)[..., None]
+        edge = np.clip(np.maximum(np.abs(xx - W / 2) / (W / 2), np.abs(yy - H / 2) / (H / 2)) - 0.55, 0, 1) / 0.45
+        self.edge = (edge ** 1.5 * band)[..., None]                       # 画面の端（発展リーチの深紅の光）
+        self.pays = cfg.get('payoffs', []); self.reach = reaches(cfg)
+        m = cfg.get('meter', {}); self.mx = m.get('x', 78); self.my = m.get('y', self.cy - 200)
         from PIL import ImageFont
         self.f = ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc', 40, index=0)
         self.fs = ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc', 30, index=0)
+        rnd = np.random.RandomState(5); self.spark = [(rnd.uniform(0, 6.283), rnd.uniform(0.6, 1.4), rnd.uniform(3, 7)) for _ in range(60)]
+
+    def arc(self, ang0, ang, col, th, rr):
+        ov = np.zeros((self.H, self.W), np.float32)
+        cv2.ellipse(ov, (int(self.cx), int(self.cy)), (int(rr), int(rr)), ang0, 0, ang, 1.0, th, cv2.LINE_AA)
+        ov = cv2.GaussianBlur(ov, (0, 0), 2) + cv2.GaussianBlur(ov, (0, 0), 12)
+        return ov[..., None] * np.array(col, np.float32)
 
     def frame(self, img, t):
-        f = img.astype(np.float32)
-        z = 1.0
-        for a, b in self.reach:                                  # リーチ
+        f = img.astype(np.float32); z = 1.0; sx = sy = 0.0; desat = 0.0
+        for r in self.reach:
+            a, b = r['a'], r['b']
+            if r['miss']:
+                if a <= t <= b + 0.6:
+                    u = ease((t - a) / max(0.01, b - a))
+                    fade = 1 - ease((t - b) / 0.35) if t > b else 1.0
+                    f = f * (1 - self.outside * 0.55 * u * fade); z = 1 + 0.05 * u * fade
+                    ang = 340 * eout((t - a) / max(0.01, b - a))                  # 閉じる直前で止まる
+                    flick = 1.0 if t < b else max(0.0, 1 - (t - b) / 0.3) * (0.5 + 0.5 * math.sin(t * 90))
+                    f += self.arc(-90, ang, (150, 215, 255), 7, self.r + 14) * 0.9 * flick
+                    if t > b: desat = 0.55 * (1 - ease((t - b - 0.15) / 0.45))
+                continue
             if a <= t <= b + 0.15:
-                u = ease((t - a) / max(0.01, b - a))
-                f = f * (1 - self.outside * 0.4 * u)
-                z = 1 + 0.025 * u
-                # 丸窓のふちを光の線が回って閉じていく
-                ang = 360 * eout((t - a) / max(0.01, b - a))
-                ov = np.zeros((self.H, self.W), np.float32)
-                cv2.ellipse(ov, (int(self.cx), int(self.cy)), (int(self.r + 14), int(self.r + 14)), -90, 0, ang, 1.0, 6, cv2.LINE_AA)
-                ov = cv2.GaussianBlur(ov, (0, 0), 2) + cv2.GaussianBlur(ov, (0, 0), 10) * 0.8
-                f += ov[..., None] * np.array([150, 215, 255], np.float32) * 0.9
-        for k, tp in enumerate(self.pays):                       # 当たり
+                u = ease((t - a) / max(0.01, b - a)); up = r['up'] is not None and t >= r['up']
+                if not up:
+                    f = f * (1 - self.outside * 0.55 * u); z = 1 + 0.05 * u
+                    end = r['up'] or b
+                    f += self.arc(-90, 360 * eout((t - a) / max(0.01, end - a)), (150, 215, 255), 7, self.r + 14) * 0.9
+                else:                                                               # 発展：赤い2本（逆回り）・端に深紅・一段寄る
+                    v = ease((t - r['up']) / max(0.01, b - r['up'])); jolt = math.exp(-(t - r['up']) * 14)
+                    f = f * (1 - self.outside * (0.65 + 0.1 * v))
+                    if not self.calm: f += self.edge * np.array([200, 20, 40], np.float32) * (0.55 + 0.35 * v)
+                    z = 1.08 + 0.04 * v + 0.03 * jolt
+                    rot = (t - r['up']) * 420
+                    f += self.arc(rot, 300 * eout(v) + 60, (255, 70, 80), 8, self.r + 14)
+                    f += self.arc(-rot + 180, 300 * eout(v) + 60, (255, 160, 150), 5, self.r + 30) * 0.8
+                    if not self.calm and jolt > 0.05: sx, sy = 6 * jolt * math.sin(t * 95), 4 * jolt * math.cos(t * 83)
+        for k, tp in enumerate(self.pays):                                          # 当たり
             dt = t - tp
-            if 0 <= dt <= 0.7:
+            if 0 <= dt <= 0.9:
                 last = k == len(self.pays) - 1
-                f += self.inside * 55 * (1 - ease(dt / 0.35))
-                for j, lag in enumerate([0.0, 0.12] if last else [0.0]):
-                    u = (dt - lag) / 0.6
+                f += self.inside * (80 if last else 60) * (1 - ease(dt / 0.4))
+                for lag in ([0.0, 0.1, 0.2] if last else [0.0, 0.12]):
+                    u = (dt - lag) / 0.65
                     if 0 <= u <= 1:
-                        rr = self.r + 20 + 170 * eout(u)
-                        ring = np.exp(-((self.dist - rr) / (5 + 10 * u)) ** 2) * (1 - u)
-                        f += ring[..., None] * 230
-        if z != 1.0:
-            M = cv2.getRotationMatrix2D((self.cx, self.cy), 0, z); f = cv2.warpAffine(f, M, (self.W, self.H), borderMode=cv2.BORDER_REFLECT)
+                        rr = self.r + 20 + (260 if last else 190) * eout(u)
+                        f += (np.exp(-((self.dist - rr) / (5 + 12 * u)) ** 2) * (1 - u))[..., None] * 240
+                if not self.calm:
+                    for (th, sp, sz) in self.spark[:60 if last else 28]:          # 光の粒が飛び散る
+                        dd = self.r * (0.95 + sp * 0.9 * eout(dt / 0.8)); a_ = max(0.0, 1 - dt / 0.85)
+                        cv2.circle(f, (int(self.cx + math.cos(th) * dd), int(self.cy + math.sin(th) * dd)), int(sz), (255 * a_, 250 * a_, 240 * a_), -1, cv2.LINE_AA)
+                    if dt < 0.25:
+                        s_ = (1 - dt / 0.25) * (7 if last else 4); sx, sy = s_ * math.sin(dt * 120), s_ * math.cos(dt * 97)
+        if desat > 0:
+            g = f.mean(-1, keepdims=True); f = f * (1 - desat) + g * desat * 0.85
+        if z != 1.0 or sx or sy:
+            M = cv2.getRotationMatrix2D((self.cx, self.cy), 0, z); M[0, 2] += sx; M[1, 2] += sy
+            f = cv2.warpAffine(f, M, (self.W, self.H), borderMode=cv2.BORDER_REFLECT)
         out = np.clip(f, 0, 255).astype(np.uint8)
-        if self.pays: out = self.meter(out, t)
-        return out
+        return self.meter(out, t) if self.pays else out
 
     def meter(self, out, t):
-        """へぇメーター（たて）：上に「へぇ」、下へ丸が並び、いちばん下に「あと○つ」。埋まった丸は白く光る。"""
+        """へぇメーター（たて）：上に「へぇ」、下へ丸が並び、いちばん下に「あと○」。"""
         from PIL import Image, ImageDraw
         n = len(self.pays); got = sum(1 for tp in self.pays if t >= tp)
         im = Image.fromarray(out); d = ImageDraw.Draw(im, 'RGBA')
         dotr, gap = 19, 62; x = self.mx; y0 = self.my
-        h = 70 + n * gap + 70
-        d.rounded_rectangle((x - 50, y0 - 40, x + 50, y0 - 40 + h), 46, fill=(8, 12, 24, 165), outline=(255, 255, 255, 55), width=2)
+        d.rounded_rectangle((x - 50, y0 - 40, x + 50, y0 + 100 + n * gap), 46, fill=(8, 12, 24, 165), outline=(255, 255, 255, 55), width=2)
         d.text((x, y0), 'へぇ', font=self.f, fill=(255, 255, 255, 235), anchor='mm')
-        near = 0.0
-        for a, b in self.reach:
-            if a <= t < b: near = ease((t - a) / max(0.01, b - a))
+        near, hot = 0.0, False
+        for r in self.reach:
+            if r['a'] <= t < r['b']:
+                near = ease((t - r['a']) / max(0.01, r['b'] - r['a'])); hot = r['up'] is not None and t >= r['up']
         for i, tp in enumerate(self.pays):
             cy = y0 + 62 + i * gap; dt = t - tp
             if dt >= 0:
-                s = 1 + 0.4 * math.sin(math.pi * min(1, dt / 0.3)) if dt < 0.3 else 1
-                rr = dotr * s
-                d.ellipse((x - rr - 7, cy - rr - 7, x + rr + 7, cy + rr + 7), fill=(120, 200, 255, 70))
+                rr = dotr * (1 + 0.5 * math.sin(math.pi * min(1, dt / 0.3)) if dt < 0.3 else 1)
+                d.ellipse((x - rr - 8, cy - rr - 8, x + rr + 8, cy + rr + 8), fill=(120, 200, 255, 80))
                 d.ellipse((x - rr, cy - rr, x + rr, cy + rr), fill=(238, 250, 255, 255))
             else:
-                col = (255, 255, 255, 90)
-                if i == got and near > 0:   # 次が来る予告：うすく色づき、少し大きくなる
-                    col = (int(255 - 70 * near), int(255 - 25 * near), 255, int(90 + 140 * near))
-                rr = dotr * (1 + 0.15 * near if i == got else 1)
-                d.ellipse((x - rr, cy - rr, x + rr, cy + rr), outline=col, width=4)
-        rest = f'あと{n - got}' if got < n else '全部'
-        d.text((x, y0 + 62 + n * gap - 6), rest, font=self.fs, fill=(200, 220, 240, 230), anchor='mm')
+                col, rr = (255, 255, 255, 90), dotr
+                if i == got and near > 0:
+                    pulse = 0.5 + 0.5 * math.sin(t * (22 if hot else 12))
+                    col = (255, 80, 90, int(150 + 100 * pulse)) if hot else (int(255 - 70 * near), int(255 - 25 * near), 255, int(90 + 140 * near))
+                    rr = dotr * (1 + (0.3 if hot else 0.15) * near + 0.08 * pulse)
+                d.ellipse((x - rr, cy - rr, x + rr, cy + rr), outline=col, width=5 if (i == got and hot) else 4)
+        d.text((x, y0 + 62 + n * gap - 6), f'あと{n - got}' if got < n else '全部', font=self.fs, fill=(200, 220, 240, 230), anchor='mm')
         return np.asarray(im)
 
 def main(src, cj, out):
     cfg = json.load(open(cj)); W, H, fps, dur = probe(src)
     tmp = tempfile.mkdtemp(); aud = os.path.join(tmp, 'a.f32')
-    build_audio(rd_audio(src), cfg, dur).astype(np.float32).tofile(aud)
+    build_audio(rd_audio(src), cfg).astype(np.float32).tofile(aud)
     fx = FX(W, H, cfg)
     dec = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', src, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
     vert = H > W
