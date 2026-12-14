@@ -67,23 +67,20 @@ def make(Wd, Ht, vertical=False):
     else:
         g = np.zeros((Ht, Wd, 4), np.uint8); al = np.clip(1 - np.arange(Ht) / 900, 0, 1) ** 1.2 * 220; g[..., 3] = al[:, None].astype(np.uint8)
         cv.alpha_composite(Image.fromarray(g, 'RGBA'))
-    BL = [(0, (140, 215, 255)), (0.5, (90, 115, 255)), (1, (175, 70, 235))]
-    RD = [(0, (255, 140, 70)), (0.42, (235, 35, 30)), (1, (130, 0, 20))]
+    import fx2
+    F = '/home/claude/fonts2/KaiseiTokumin-ExtraBold.ttf'
     if not vertical:
-        t1 = fx.fancy('夜道で', 150, BL, (60, 110, 255), seed=2)
-        t2 = fx.fancy('ハンドルをつかむ', 150, BL, (60, 110, 255), seed=3)
-        t3 = fx.fancy('見えない手', 300, RD, (255, 60, 20), seed=5)
-        cv.alpha_composite(t1, (30, 10)); cv.alpha_composite(t2, (30, 190))
-        cv.alpha_composite(t3, (0, Ht - t3.height + 10 - 110))
-        p = fx.plate('イギリス・100年のうわさ', 58); cv.alpha_composite(p, (70, Ht - p.height - 40))
+        t1 = fx2.marble('ゾッとする', 215, (90, 120, 255), (150, 60, 220), (20, 20, 70), (40, 80, 255), F, seed=2, light=(120, 230, 255))
+        t2 = fx2.marble('見えない', 285, (235, 40, 40), (150, 20, 60), (25, 20, 70), (255, 40, 20), F, seed=5, light=(255, 90, 60))
+        t3 = fx2.marble('手の正体', 295, (255, 230, 60), (240, 120, 20), (90, 20, 10), (255, 110, 0), F, seed=7, light=(255, 250, 170))
+        cv.alpha_composite(t1, (-30, -60)); cv.alpha_composite(t2, (-40, 205)); cv.alpha_composite(t3, (-40, 540))
+        p = fx2.plate('100年のうわさ', 52, F); cv.alpha_composite(p, (min(Wd - p.width - 20, t3.width - 120), Ht - p.height - 60))
     else:
-        t1 = fx.fancy('夜道で', 140, BL, (60, 110, 255), seed=2)
-        t2 = fx.fancy('ハンドルを', 150, BL, (60, 110, 255), seed=3)
-        t2b = fx.fancy('つかむ', 150, BL, (60, 110, 255), seed=4)
-        t3 = fx.fancy('見えない手', 210, RD, (255, 60, 20), seed=5)
-        cv.alpha_composite(t1, (40, 60)); cv.alpha_composite(t2, (40, 230)); cv.alpha_composite(t2b, (40, 410))
-        cv.alpha_composite(t3, ((Wd - t3.width) // 2, Ht - t3.height - 200))
-        p = fx.plate('イギリス・100年のうわさ', 54); cv.alpha_composite(p, ((Wd - p.width) // 2, Ht - p.height - 90))
+        t1 = fx2.marble('ゾッとする', 170, (90, 120, 255), (150, 60, 220), (20, 20, 70), (40, 80, 255), F, seed=2, light=(120, 230, 255))
+        t2 = fx2.marble('見えない', 230, (235, 40, 40), (150, 20, 60), (25, 20, 70), (255, 40, 20), F, seed=5, light=(255, 90, 60))
+        t3 = fx2.marble('手の正体', 240, (255, 230, 60), (240, 120, 20), (90, 20, 10), (255, 110, 0), F, seed=7, light=(255, 250, 170))
+        cv.alpha_composite(t1, (-10, 20)); cv.alpha_composite(t2, (-20, 230)); cv.alpha_composite(t3, ((Wd - t3.width) // 2, Ht - t3.height - 150))
+        p = fx2.plate('100年のうわさ', 50, F); cv.alpha_composite(p, ((Wd - p.width) // 2, Ht - p.height - 70))
     cv = pro.vignette(cv, 0.45); cv = pro.grain(cv, 3)
     return cv
 
