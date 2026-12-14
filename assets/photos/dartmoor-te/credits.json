@@ -78,5 +78,13 @@
   "license": "CC BY 2.0",
   "source": "https://www.flickr.com/photos/14119690@N04/5347694809",
   "provider": "flickr"
+ },
+ {
+  "file": "gorilla_hand.jpg",
+  "title": "Gorilla hand closeup",
+  "creator": "Kevin Burkett",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/24514780@N02/3825111156",
+  "provider": "flickr"
  }
 ]
