@@ -70,15 +70,15 @@ def make(Wd, Ht, vertical=False):
     import fx2
     F = '/home/claude/fonts2/KaiseiTokumin-ExtraBold.ttf'
     if not vertical:
-        t1 = fx2.marble('ゾッとする', 215, (90, 120, 255), (150, 60, 220), (20, 20, 70), (40, 80, 255), F, seed=2, light=(120, 230, 255))
-        t2 = fx2.marble('見えない', 285, (235, 40, 40), (150, 20, 60), (25, 20, 70), (255, 40, 20), F, seed=5, light=(255, 90, 60))
-        t3 = fx2.marble('手の正体', 295, (255, 230, 60), (240, 120, 20), (90, 20, 10), (255, 110, 0), F, seed=7, light=(255, 250, 170))
+        t1 = fx2.marble('ゾッとする', 215, (170, 235, 240), (40, 140, 170), (10, 30, 45), (20, 170, 200), F, seed=2, light=(235, 255, 255))
+        t2 = fx2.marble('見えない', 285, (225, 30, 55), (105, 0, 30), (30, 0, 10), (230, 20, 50), F, seed=5, light=(255, 110, 120))
+        t3 = fx2.marble('手の正体', 295, (250, 252, 255), (150, 195, 215), (20, 30, 50), (215, 25, 45), F, seed=7, light=(255, 255, 255))
         cv.alpha_composite(t1, (-30, -60)); cv.alpha_composite(t2, (-40, 205)); cv.alpha_composite(t3, (-40, 540))
         p = fx2.plate('100年のうわさ', 52, F); cv.alpha_composite(p, (min(Wd - p.width - 20, t3.width - 120), Ht - p.height - 60))
     else:
-        t1 = fx2.marble('ゾッとする', 170, (90, 120, 255), (150, 60, 220), (20, 20, 70), (40, 80, 255), F, seed=2, light=(120, 230, 255))
-        t2 = fx2.marble('見えない', 230, (235, 40, 40), (150, 20, 60), (25, 20, 70), (255, 40, 20), F, seed=5, light=(255, 90, 60))
-        t3 = fx2.marble('手の正体', 240, (255, 230, 60), (240, 120, 20), (90, 20, 10), (255, 110, 0), F, seed=7, light=(255, 250, 170))
+        t1 = fx2.marble('ゾッとする', 170, (170, 235, 240), (40, 140, 170), (10, 30, 45), (20, 170, 200), F, seed=2, light=(235, 255, 255))
+        t2 = fx2.marble('見えない', 230, (225, 30, 55), (105, 0, 30), (30, 0, 10), (230, 20, 50), F, seed=5, light=(255, 110, 120))
+        t3 = fx2.marble('手の正体', 240, (250, 252, 255), (150, 195, 215), (20, 30, 50), (215, 25, 45), F, seed=7, light=(255, 255, 255))
         cv.alpha_composite(t1, (-10, 20)); cv.alpha_composite(t2, (-20, 230)); cv.alpha_composite(t3, ((Wd - t3.width) // 2, Ht - t3.height - 150))
         p = fx2.plate('100年のうわさ', 50, F); cv.alpha_composite(p, ((Wd - p.width) // 2, Ht - p.height - 70))
     cv = pro.vignette(cv, 0.45); cv = pro.grain(cv, 3)
