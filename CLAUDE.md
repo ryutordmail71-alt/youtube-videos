@@ -179,6 +179,7 @@ YouTube の公式説明では、おすすめは①**選ばれたか**（クリ�
    git push -f origin $B
    ```
    URL：`https://raw.githubusercontent.com/ryutordmail71-alt/youtube-videos/<ブランチ>/<slug>/<file>.mp4`（`curl -sI` で 200 と content-length を確認してから Metricool に渡す）
+   - **手動投稿の控え（ユーザー指示 2026-12-15：利用制限で途中で止まったら手動であげる）**：media ブランチに push したら、Metricool に渡す**前に**、main の `manual/<公開日>_<枠>.md`（例 `manual/2026-12-15_1500.md`）を作って push する。中身：状態「未予約（止まっていたら手動であげてください）」・公開予定時刻・本編とショートのタイトル・本編/ショート/サムネの raw URL・説明欄の全文・タグ・固定コメント。説明欄の全文は media ブランチにも `description.txt` として一緒に置く。Metricool の予約と static.metricool.com の確認まで済んだら、状態を「予約済み（手動不要）」に書きかえて push。`manual/README.md` の一覧のいちばん上に1行（日付・枠・タイトル・状態）を足す。ユーザーはスマホで GitHub の manual フォルダを開けば、止まった回を自分であげられる。
 2. Metricool `createScheduledPost`（blogId **8312411**、YouTube のみ）：
    - 本編：`youtubeData.type="video"`、ショート：`type="short"`
    - `privacy="public"`（ユーザー指定：ネタ承認済みなら公開でよい）、`madeForKids=false`、`category="SCIENCE_TECHNOLOGY"`、`isAiGeneratedContent=false`（リアルな偽映像ではないため）、tags を付ける
