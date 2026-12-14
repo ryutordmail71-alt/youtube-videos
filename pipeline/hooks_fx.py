@@ -29,6 +29,9 @@ hooks.json の例（マリアナ海溝のショート。pipeline/examples/hooks/
   ・画面全体の強い点滅はしない（光は丸窓の中と輪だけ・1回ずつ）。音は声より小さく。
   ・ショートはリーチ3回まで（ふつう1＋ハズレ1＋発展1が目安）。本編は1〜2分に1回。当たりの間隔はそろえない。
   ・心霊・災害の回は "calm": true（ゆれ・粒・端の赤をなくし、音を小さく）。
+  ・"hype": true（ユーザー指示 2026-12-15「もっと中毒性ある感じ。ドパガキを攻略」）：話し始めごとにズームの「パンチ」（5%寄ってすぐ戻る・少し傾く）、
+    カメラがいつもゆっくり動く、上の端に「あとどれくらい」の進み具合の線。"speed": 1.12 で全体を少し速く（声の高さは変えない）。
+    心霊・災害の回は hype を使わない（calm のまま）。
 """
 import json, math, subprocess, sys, os, tempfile
 import numpy as np, cv2
@@ -86,6 +89,16 @@ def build_audio(orig, cfg):
     out = orig * duck[:, None] + fx[:, None]
     return out / max(1.0, np.abs(out).max() / 0.97)
 
+def onsets(orig, min_gap=1.5):
+    """話し始め（声の立ち上がり）を見つける：直前0.25秒のいちばん小さい音から、急に大きくなった所。ズームの「パンチ」に使う。"""
+    mono = orig.mean(1); k = int(0.02 * SR); n = len(mono) // k
+    env = np.sqrt((mono[:n * k].reshape(n, k) ** 2).mean(1)) + 1e-6
+    hi = np.percentile(env, 60); out = []
+    for i in range(13, n):
+        t = i * 0.02; prev = env[i - 13:i - 1].min()
+        if env[i] > hi and env[i] / prev > 2.2 and (not out or t - out[-1] >= min_gap): out.append(t)
+    return out
+
 class FX:
     def __init__(self, W, H, cfg):
         self.W, self.H = W, H; self.calm = cfg.get('calm', False)
@@ -102,6 +115,7 @@ class FX:
         from PIL import ImageFont
         self.f = ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc', 40, index=0)
         self.fs = ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc', 30, index=0)
+        self.hype = cfg.get('hype', False); self.punch = cfg.get('_onsets', []); self.dur = cfg.get('_dur', 30)
         rnd = np.random.RandomState(5); self.spark = [(rnd.uniform(0, 6.283), rnd.uniform(0.6, 1.4), rnd.uniform(3, 7)) for _ in range(60)]
 
     def arc(self, ang0, ang, col, th, rr):
@@ -155,13 +169,26 @@ class FX:
                         cv2.circle(f, (int(self.cx + math.cos(th) * dd), int(self.cy + math.sin(th) * dd)), int(sz), (255 * a_, 250 * a_, 240 * a_), -1, cv2.LINE_AA)
                     if dt < 0.25:
                         s_ = (1 - dt / 0.25) * (7 if last else 4); sx, sy = s_ * math.sin(dt * 120), s_ * math.cos(dt * 97)
+        rot = 0.0
+        if self.hype:                                                               # 話し始めごとにズームの「パンチ」＋ほんの少し傾く
+            for j, tp in enumerate(self.punch):
+                dt = t - tp
+                if 0 <= dt < 0.4:
+                    p = (dt / 0.07) if dt < 0.07 else math.exp(-(dt - 0.07) * 9)
+                    z *= 1 + 0.055 * p; rot = (0.7 if j % 2 else -0.7) * p
+            z *= 1 + 0.012 * math.sin(t * 1.7)                                      # いつもゆっくり動いているカメラ
         if desat > 0:
             g = f.mean(-1, keepdims=True); f = f * (1 - desat) + g * desat * 0.85
-        if z != 1.0 or sx or sy:
-            M = cv2.getRotationMatrix2D((self.cx, self.cy), 0, z); M[0, 2] += sx; M[1, 2] += sy
+        if z != 1.0 or sx or sy or rot:
+            M = cv2.getRotationMatrix2D((self.cx, self.cy), rot, z); M[0, 2] += sx; M[1, 2] += sy
             f = cv2.warpAffine(f, M, (self.W, self.H), borderMode=cv2.BORDER_REFLECT)
         out = np.clip(f, 0, 255).astype(np.uint8)
-        return self.meter(out, t) if self.pays else out
+        if self.pays: out = self.meter(out, t)
+        if self.hype:                                                               # 上の端に「あとどれくらい」の進み具合の線
+            w = int(self.W * min(1.0, t / max(0.1, self.dur)))
+            out = out.copy(); out[0:8, :w] = (out[0:8, :w] * 0.2 + np.array([235, 245, 255]) * 0.8).astype(np.uint8)
+            if w > 4: cv2.circle(out, (w, 4), 8, (255, 255, 255), -1, cv2.LINE_AA)
+        return out
 
     def meter(self, out, t):
         """へぇメーター（たて）：上に「へぇ」、下へ丸が並び、いちばん下に「あと○」。"""
@@ -193,8 +220,11 @@ class FX:
 
 def main(src, cj, out):
     cfg = json.load(open(cj)); W, H, fps, dur = probe(src)
-    tmp = tempfile.mkdtemp(); aud = os.path.join(tmp, 'a.f32')
-    build_audio(rd_audio(src), cfg).astype(np.float32).tofile(aud)
+    tmp = tempfile.mkdtemp(); aud = os.path.join(tmp, 'a.f32'); orig = rd_audio(src)
+    cfg['_onsets'] = onsets(orig); cfg['_dur'] = dur
+    build_audio(orig, cfg).astype(np.float32).tofile(aud)
+    speed = float(cfg.get('speed', 1.0)); final = out
+    if speed != 1.0: out = os.path.join(tmp, 'pre.mp4')
     fx = FX(W, H, cfg)
     dec = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', src, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
     vert = H > W
@@ -208,7 +238,12 @@ def main(src, cj, out):
         b = dec.stdout.read(sz)
         if len(b) < sz: break
         enc.stdin.write(fx.frame(np.frombuffer(b, np.uint8).reshape(H, W, 3), i / fps).tobytes()); i += 1
-    enc.stdin.close(); enc.wait(); dec.wait(); print('ok', out)
+    enc.stdin.close(); enc.wait(); dec.wait()
+    if speed != 1.0:   # 少し速くする（声の高さは変えない）
+        subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', out, '-filter_complex', f'[0:v]setpts=PTS/{speed}[v];[0:a]atempo={speed}[a]',
+                               '-map', '[v]', '-map', '[a]', '-r', f'{fps}', '-c:v', 'libx264', '-preset', 'medium', '-b:v', '2500k' if vert else '1100k',
+                               '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', final])
+    print('ok', final, 'パンチ', len(cfg['_onsets']), '回')
 
 if __name__ == '__main__':
     main(*sys.argv[1:4])
