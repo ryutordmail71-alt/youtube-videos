@@ -1,0 +1,450 @@
+{
+"blw2.jpg": {
+"photo_id": 260055242,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260055242/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/260055242/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/150778745",
+"place": null,
+"captive": false,
+"dims": {
+"width": 1200,
+"height": 800
+}
+},
+"blw3.jpg": {
+"photo_id": 299903687,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299903687/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/299903687/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/172738494",
+"place": "Greenland",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"cam0.jpg": {
+"photo_id": 105974064,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105974064/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/105974064/large.jpg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/65803331",
+"place": "Marsa Alam, Red Sea Governorate, Egypti",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"cam2.jpg": {
+"photo_id": 339179191,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339179191/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/339179191/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Edmundas Greimas, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/193113664",
+"place": "Qesm Sharm Ash Sheikh, South Sinai Governorate, Egypt",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"cow0.jpg": {
+"photo_id": 29102489,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29102489/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/29102489/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Paulius Rupšas, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/18981595",
+"place": "Latvia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"cow2.jpg": {
+"photo_id": 342414953,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342414953/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/342414953/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/194750457",
+"place": "Comanche County, OK, USA",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"fla0.jpg": {
+"photo_id": 565765124,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565765124/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/565765124/large.jpg",
+"lic": "cc-by",
+"attr": "(c) SteveM4560, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/313297928",
+"place": "Burgas Municipality, Bulgaria",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"fla1.jpg": {
+"photo_id": 350839165,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350839165/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/350839165/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/198991178",
+"place": "Gmina Burgas, Bułgaria",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1963
+}
+},
+"kan1.jpg": {
+"photo_id": 26434743,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26434743/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/26434743/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Rolf Lawrenz, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/17399455",
+"place": "Tibooburra NSW 2880, Australia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1360
+}
+},
+"kan2.jpg": {
+"photo_id": 447476601,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447476601/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/447476601/large.jpg",
+"lic": "cc-by",
+"attr": "(c) avocat, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/250230032",
+"place": "Big Desert VIC 3490, Australia",
+"captive": false,
+"dims": {
+"width": 1000,
+"height": 804
+}
+},
+"koa0.jpg": {
+"photo_id": 334142508,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334142508/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/334142508/large.jpg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/190585782",
+"place": "Brisbane Queensland, Australien",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1969
+}
+},
+"koa1.jpg": {
+"photo_id": 363964034,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363964034/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/363964034/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Ged Tranter, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/205816189",
+"place": "Tinchi Tamba Wetlands Reserve, Brisbane QLD, Australia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1366
+}
+},
+"oct3.jpg": {
+"photo_id": 632548293,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632548293/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/632548293/large.jpg",
+"lic": "cc-by-sa",
+"attr": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/346964515",
+"place": "horseshoe batsata maze false bay",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1370
+}
+},
+"oct0.jpg": {
+"photo_id": 560872281,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560872281/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/560872281/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Radu Teodoreanu, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/310744284",
+"place": "Παραλία Τρανή Αμμούδα, Ormos Panagias 630 78, Greece",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1368
+}
+},
+"ost2.jpg": {
+"photo_id": 97591380,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97591380/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/97591380/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/61012743",
+"place": "Addo Elephant National Park, Western District, South Africa",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1704
+}
+},
+"ost3.jpg": {
+"photo_id": 190287901,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190287901/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/190287901/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/112650969",
+"place": "Lolgorian, Kenya",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1367
+}
+},
+"ott1.jpg": {
+"photo_id": 58965959,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58965959/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/58965959/large.jpg",
+"lic": "cc-by",
+"attr": "(c) benjchristensen, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/37218356",
+"place": "California, US",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1280
+}
+},
+"ott2.jpg": {
+"photo_id": 557544676,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557544676/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/557544676/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Mickey Wu, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/308999730",
+"place": "Japan",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"pan0.jpg": {
+"photo_id": 351209004,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351209004/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/351209004/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/199176824",
+"place": "Shaanxi, CN",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"pan1.jpg": {
+"photo_id": 351209026,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351209026/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/351209026/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/199176825",
+"place": "Shaanxi, CN",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1366
+}
+},
+"pen1.jpg": {
+"photo_id": 2912286,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2912286/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/2912286/large.jpg",
+"lic": "cc-by",
+"attr": "(c) John Barkla, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/2606935",
+"place": null,
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"pen3.jpg": {
+"photo_id": 351615847,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351615847/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/351615847/large.jpeg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/199385241",
+"place": null,
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"sea1.jpg": {
+"photo_id": 364753654,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364753654/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/364753654/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Daniel Eisenhauer, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/206238641",
+"place": "South side of Cook Island; location approximate",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"sea0.jpg": {
+"photo_id": 354030420,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354030420/original.jpeg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/354030420/large.jpeg",
+"lic": "cc-by",
+"attr": "(c) Emily Roberts, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/200640664",
+"place": "Taranaki, New Zealand",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1536
+}
+},
+"slo1.jpg": {
+"photo_id": 300614404,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300614404/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/300614404/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/173122648",
+"place": "Lot. Bela Vista, Cabedelo - PB, Brasil",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"slo2.jpg": {
+"photo_id": 670139199,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670139199/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/670139199/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Joao Quental, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/366975067",
+"place": "Jardim Botânico, Rio de Janeiro, RJ, BR",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1366
+}
+},
+"spw0.jpg": {
+"photo_id": 219667126,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219667126/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/219667126/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Vsevolod Rudyi, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/129273061",
+"place": null,
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"spw1.jpg": {
+"photo_id": 7690110,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7690110/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/7690110/large.jpg",
+"lic": "cc-by-sa",
+"attr": "(c) harum.koh, some rights reserved (CC BY-SA)",
+"obs": "https://www.inaturalist.org/observations/6138044",
+"place": null,
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"wom0.jpg": {
+"photo_id": 586427647,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586427647/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/586427647/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Dean Hester, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/324041192",
+"place": "Wilsons Promontory VIC 3960, Australia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1339
+}
+},
+"wom1.jpg": {
+"photo_id": 602132755,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602132755/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/602132755/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/331869666",
+"place": "Kelgoola NSW 2849, Australia",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1365
+}
+},
+"zeb1.jpg": {
+"photo_id": 473246789,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473246789/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/473246789/large.jpg",
+"lic": "cc-by",
+"attr": "(c) Francis, some rights reserved (CC BY)",
+"obs": "https://www.inaturalist.org/observations/263431074",
+"place": "Gibeon, NA-HA, NA",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1367
+}
+},
+"zeb3.jpg": {
+"photo_id": 94184711,
+"url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94184711/original.jpg",
+"large": "https://inaturalist-open-data.s3.amazonaws.com/photos/94184711/large.jpg",
+"lic": "cc0",
+"attr": "no rights reserved",
+"obs": "https://www.inaturalist.org/observations/58970711",
+"place": "Tsavo East, Voi, KE-TT, KE",
+"captive": false,
+"dims": {
+"width": 2048,
+"height": 1515
+}
+}
+}
