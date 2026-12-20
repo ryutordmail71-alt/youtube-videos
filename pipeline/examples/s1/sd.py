@@ -92,7 +92,7 @@ def draw_horse(fr, img, bx, by, emo, lt, t, talking, flip, is_k):
         else:                    # 余韻のふるえ
             dx = math.sin(lt * 55) * 7 * big * max(0, 1 - (lt - 0.42) / 0.6)
     elif emo == 'scared':
-        dx = math.sin(t * 70) * 5; sx = sy = 0.95; dy = 8; tint = (110, 150, 255, 70)
+        dx = math.sin(t * 70) * 5; sx = sy = 0.95; dy = 8; tint = None  # 2026-12-21: 馬の色は変えない（CLAUDE.md の固定ルール）
     elif emo == 'smug':
         rot = math.sin(t * 5) * 4 * flip; dy = -abs(math.sin(t * 6)) * 10 if talking else 0
     elif emo == 'think':
