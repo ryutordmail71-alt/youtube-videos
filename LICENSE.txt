@@ -1,0 +1,4 @@
+Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0
+http://creativecommons.org/licenses/by/4.0/
+Inspired / Investigations / Volatile Reaction
+incompetech に接続できないときの予備（setup.sh が自動で使う）。クレジットは今までどおり説明欄に書く。
