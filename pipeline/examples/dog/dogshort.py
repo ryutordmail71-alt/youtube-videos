@@ -36,8 +36,8 @@ S=[dict(w=K,say='犬は、あなたの顔の半分だけで、気持ちがわか
    dict(w=K,say='笑顔か、怒った顔か。顔を半分かくして、選ばせた。',sub='笑顔か、怒った顔か\n顔を半分隠して選ばせた',clip='puppy',fx='half'),
    dict(w=Z,say='当たったのは、半分くらいでしょ？',sub='当たったのは\n半分くらいでしょ？',clip='puppy',fx='half',miss=True),
    dict(w=K,say='と思うじゃん？',sub='…と思うじゃん？',clip='puppy',fx='half',gap=0.1),
-   dict(w=K,say='7割から8割、正解。',sub='7〜8割、正解',clip='dog',cap='7〜8割\n正解',pay=True),
-   dict(w=K,say='しかも脳は、0.2秒もしないうちに、表情で反応が変わる。',sub='しかも脳は0.2秒もしないうちに\n表情で反応が変わる',clip='puppy',cap='0.2秒以内',pay=True),
+   dict(w=K,say='初めて見る顔でも、当てた。',sub='初めて見る顔でも、当てた',clip='dog',cap='初めての顔でも\n当てた',pay=True),
+   dict(w=K,say='しかも脳は、れいてんに秒もしないうちに、表情で反応が変わる。',sub='しかも脳は0.2秒もしないうちに\n表情で反応が変わる',clip='puppy',cap='0.2秒以内',pay=True),
    dict(w=Z,say='じゃあ、今のボクの顔も…',sub='じゃあ、今のボクの顔も…',clip='sofa'),
    dict(w=K,say='もう、バレてる。',sub='もう、バレてる',clip='sofa'),
    dict(w=Z,say='…で、犬は顔の半分で、気持ちがわかる？',sub='…で、犬は顔の半分で\n気持ちがわかる？',clip='puppy',gap=0.05)]
@@ -113,7 +113,7 @@ def frame(t):
     for i in range(3):
         y=60+i*52; d.ellipse((W-80,y,W-44,y+36),fill=(255,255,255) if i<paid else (0,0,0,120),outline=(255,255,255),width=4)
     d.text((W-62,40),'へぇ',font=F(26),fill='white',anchor='mb',stroke_width=4,stroke_fill='black')
-    d.text((24,24),'研究：Müller ほか 2015（犬11頭）／Kujala ほか 2020（脳波）\n映像：Adobe Stock',font=F(22),fill=(225,225,232),anchor='la',stroke_width=3,stroke_fill='black')
+    d.text((24,24),'研究：Müller ほか 2015（合格した犬11頭・知らない人の顔）\nKujala ほか 2020（脳波・犬8頭）\n映像：Adobe Stock',font=F(22),fill=(225,225,232),anchor='la',stroke_width=3,stroke_fill='black')
     return fr.convert('RGB')
 if __name__=='__main__':
     tot=build()
@@ -130,6 +130,6 @@ if __name__=='__main__':
         for tt in sys.argv[1:]: frame(float(tt)).save(f'/tmp/claude-0/ds_{tt}.jpg')
         print('tot',tot,[round(L['t0'],1) for L in S])
     else:
-        p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','/tmp/claude-0/dsh_mix.m4a','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest',V+'dog_short_sample.mp4'],stdin=subprocess.PIPE)
+        p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','/tmp/claude-0/dsh_mix.m4a','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest',V+'dog_short_v2.mp4'],stdin=subprocess.PIPE)
         for i in range(int(tot*FPS)): p.stdin.write(frame(i/FPS).tobytes())
         p.stdin.close(); p.wait(); print('ok',tot)
