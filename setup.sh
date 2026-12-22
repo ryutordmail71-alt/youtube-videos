@@ -15,23 +15,23 @@ cp "$REPO/assets/fonts/BebasNeue-Regular.ttf" /home/claude/fonts/
 
 # BGM（Kevin MacLeod, CC BY 4.0）
 cd /home/claude/bgm
-[ -s Inspired.mp3 ] || curl -sSL -o Inspired.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inspired.mp3"
-[ -s Investigations.mp3 ] || curl -sSL -o Investigations.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3"
-[ -s Volatile_Reaction.mp3 ] || curl -sSL -o Volatile_Reaction.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3"
+[ -s Inspired.mp3 ] || curl -sSL --retry 5 --retry-all-errors -o Inspired.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inspired.mp3"
+[ -s Investigations.mp3 ] || curl -sSL --retry 5 --retry-all-errors -o Investigations.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3"
+[ -s Volatile_Reaction.mp3 ] || curl -sSL --retry 5 --retry-all-errors -o Volatile_Reaction.mp3 "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3"
 # incompetech に接続できないときは、リポジトリの assets-bgm ブランチの予備を使う（2026-12-21 分析：BGMなし・自作ピアノの回が出たため）
 for f in Inspired Investigations Volatile_Reaction; do
   if ! file "$f.mp3" 2>/dev/null | grep -q "Audio"; then
-    curl -sSL -o "$f.mp3" "https://raw.githubusercontent.com/ryutordmail71-alt/youtube-videos/assets-bgm/$f.mp3" || echo "WARN: BGM $f の入手に失敗"
+    curl -sSL --retry 5 --retry-all-errors -o "$f.mp3" "https://raw.githubusercontent.com/ryutordmail71-alt/youtube-videos/assets-bgm/$f.mp3" || echo "WARN: BGM $f の入手に失敗"
   fi
 done
 
 # 切り抜きモデル（ISNet）
-[ -s /home/claude/models/isnet.onnx ] || curl -sSL -o /home/claude/models/isnet.onnx "https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx"
+[ -s /home/claude/models/isnet.onnx ] || curl -sSL --retry 5 --retry-all-errors -o /home/claude/models/isnet.onnx "https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx"
 
 # VOICEVOX エンジン 0.26.2（CPU）
 if [ ! -x /home/claude/voicevox/linux-cpu-x64/run ]; then
   cd /home/claude/voicevox
-  curl -sSL -o vv.7z.001 "https://github.com/VOICEVOX/voicevox_engine/releases/download/0.26.2/voicevox_engine-linux-cpu-x64-0.26.2.7z.001"
+  curl -sSL --retry 5 --retry-all-errors -o vv.7z.001 "https://github.com/VOICEVOX/voicevox_engine/releases/download/0.26.2/voicevox_engine-linux-cpu-x64-0.26.2.7z.001"
   python3 -c "import py7zr; py7zr.SevenZipFile('vv.7z.001').extractall('.')"
   rm -f vv.7z.001; chmod +x linux-cpu-x64/run
 fi
