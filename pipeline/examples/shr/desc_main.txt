@@ -1,0 +1,35 @@
+シュレッダーで切った書類、AIなら何分で元に戻せる？ ある研究では、縦に細長く切った20ページ分・505枚の紙くずを、AIが3分44秒で並べ直しました。2011年にコンピューターと人で挑んだ大会は33日。でも「シュレッダーはもう意味ない」…と思うじゃん？ ちゃるめらと博士が、紙くずから文字がよみがえる仕組みと、大事な書類の守り方を追いかけます。
+
+📌 いちばんの「へぇ」：縦に細長く切った505枚の紙くずを、研究のAIは3分44秒で並べ直した（前の方法は1時間20分、正しく並んだのは約97%）。でも、細かく十字に切るほど、手がかりが減って難しくなる。
+
+💬 きみの家のシュレッダー、細長い？細かい？
+
+▼ 目次
+0:00 AIなら何分？
+0:32 人間がやると？
+1:04 AIの仕組み
+2:03 シュレッダー、意味ない？
+2:22 最近の話題
+2:41 守り方
+3:13 まとめ
+
+※実データをもとにした、単純化した空想のシミュレーションです。研究の内容を単純化して紹介しています。紙がばらばらになって戻る図はイメージです。
+※3分44秒・約97%は、縦に細長く切った（strip-cut）書類の研究での数字です。十字に細かく切る（cross-cut）シュレッダーの紙で同じことができるという意味ではありません。
+※2011年の大会（手書きの書類・1万枚以上・33日）と研究（縦に細長く切った書類・505枚・3分44秒）は条件がちがうので、そのまま比べることはできません。
+※「AIが20分で4枚を戻した」という2026年12月の投稿は、投稿した本人も「並べるのは人で、20分より長くかかる」と書いています。どこまでできるのかは、まだ確かめられていません。
+※書類を元に戻す手順は紹介していません。大事な書類は、細かく切るシュレッダーや、溶解処理などのサービスを使いましょう。
+
+▼ 出典・資料
+・Paixão ほか「Fast(er) Reconstruction of Shredded Text Documents via Self-Supervised Deep Asymmetric Metric Learning」CVPR 2020（505枚・3.73分／前の方法 約80分・約97%） https://openaccess.thecvf.com/content_CVPR_2020/html/Paixao_Faster_Reconstruction_of_Shredded_Text_Documents_via_Self-Supervised_Deep_Asymmetric_CVPR_2020_paper.html
+・Paixão ほか「Self-supervised Deep Reconstruction of Mixed Strip-shredded Text Documents」（2020、書類100枚・2292枚・正しさ90%超） https://arxiv.org/abs/2007.00779
+・DARPA「DARPA's Shredder Challenge Solved」（2011年12月2日：約9000チーム・1万枚以上・33日・約600時間・賞金5万ドル） https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/DARPA/15-F-0059_SHREDDER_NEWS_RELEASE.pdf
+・シュレッダーの細かさの区分 ISO/IEC 21964（DIN 66399）：HSM の解説 https://eu.hsm.eu/en/shredding/other/information-about-data-protection/legal/security-levels
+・2026年12月の投稿についての報道：Mind Matters https://mindmatters.ai/brief/secure-destruction-chatgpt-6-3-astra-restores-a-shredded-document/ ／DigitalToday https://www.digitaltoday.co.kr/en/view/140751/chatgpt-reconstructs-four-shredded-documents-in-20-minutes-raises-questions-over-paper-shredder-security
+
+▼ クレジット
+映像：Adobe Stock
+音声：VOICEVOX:ずんだもん（ちゃるめら）、VOICEVOX:青山龍星（博士）
+BGM：Investigations by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+サムネイルの文字：Dela Gothic One（SIL Open Font License）
+
+#シュレッダー #AI #雑学 #個人情報 #ちゃるめら

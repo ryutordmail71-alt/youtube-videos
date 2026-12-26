@@ -1,0 +1,17 @@
+シュレッダーで切った紙、AIなら何分で元に戻せる？ ある研究では、縦に細長く切った505枚の紙くずを3分44秒で並べ直しました（正しく並んだのは約97%）。でも、十字に細かく切るほど手がかりが減って、ぐっと難しくなります。
+
+💬 あなたの家のシュレッダー、細長い？細かい？
+
+※実データをもとにした、単純化した空想のシミュレーションです。紙の図はイメージです。
+※数字は縦に細長く切った書類の研究のものです。
+
+▼ 出典
+・Paixão ほか、CVPR 2020 https://openaccess.thecvf.com/content_CVPR_2020/html/Paixao_Faster_Reconstruction_of_Shredded_Text_Documents_via_Self-Supervised_Deep_Asymmetric_CVPR_2020_paper.html
+
+▼ クレジット
+映像：Adobe Stock
+音声：VOICEVOX:ずんだもん（ちゃるめら）、VOICEVOX:青山龍星（博士）
+BGM：Investigations by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+文字：M PLUS Rounded 1c（SIL Open Font License）
+
+#シュレッダー #AI #雑学 #ちゃるめら #shorts
