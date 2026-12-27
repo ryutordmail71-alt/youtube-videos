@@ -36,7 +36,7 @@ def scene(L,lt,t):
 COLD=[(120,500,125),(940,460,120),(540,1360,90),(890,1330,90),(1020,1080,70)]
 def over(d,L,lt,t,fr):
     if L.get('count'):
-        u=t-L['t1']; txt(d,(W/2,480),str(3-min(2,int(u/.45))) if 0<=u<1.4 else '？',190,'white',16,f=FD)
+        u=t-L['t1']; txt(d,(W/2,540),str(3-min(2,int(u/.45))) if 0<=u<1.4 else '？',190,'white',16,f=FD)
     if L.get('temp'):
         if lt<1.15: txt(d,(W/2,1180),'と思うじゃん？',96*back(lt/.2),'white',13); return
         k=ease((lt-1.1)/.5); P=Image.new('RGBA',(W,H),(0,0,0,0)); q=ImageDraw.Draw(P)
@@ -44,22 +44,21 @@ def over(d,L,lt,t,fr):
         for x,y,r in COLD: q.ellipse((x-r,y-r,x+r,y+r),fill=(60,150,255,int(120*k)),outline=(200,230,255,int(230*k)),width=5)
         P=P.filter(ImageFilter.GaussianBlur(10)); fr.alpha_composite(P); d=ImageDraw.Draw(fr)
         txt(d,(W/2,1160),'冷たい＝黒',int(140*back((lt-1.1)/.25)),(150,210,255),15,f=FD)
-        txt(d,(W/2,330),'正解：体の冷たいところ',62,'white',10); txt(d,(640,870),'温かい',46,(255,200,185),8)
+        txt(d,(W/2,400),'正解：体の冷たいところ',62,'white',10); txt(d,(640,870),'温かい',46,(255,200,185),8)
         txt(d,(36,1250),'※温度の色はイメージ',30,'white',5,'la')
     if L.get('two') and lt>.3:
-        txt(d,(W/2,420),'体の真ん中：温かい → 白っぽい',58,(255,200,180),10)
-        lt>1.6 and txt(d,(W/2,520),'耳・足・しっぽ：冷たい → 黒',58,(160,215,255),10)
+        txt(d,(W/2,440),'体の真ん中：温かい → 白っぽい',58,(255,200,180),10)
+        lt>1.6 and txt(d,(W/2,540),'耳・足・しっぽ：冷たい → 黒',58,(160,215,255),10)
     if L['say'].startswith('おなか'):
-        big(d,(W/2,430),'ほぼ真っ白',int(150*back((lt-1.8)/.2))) if lt>1.8 else None
+        big(d,(W/2,480),'ほぼ真っ白',int(150*back((lt-1.8)/.2))) if lt>1.8 else None
         txt(d,(W/2,1150),'色は生後2週間ごろから出はじめる',44,'white',8)
     if L['c'][0]=='two':
-        txt(d,(W/4,400),'暖かい所',70,(255,200,180),11); txt(d,(3*W/4,400),'寒い所',70,(160,215,255),11); txt(d,(W/2,1150),'※2匹は別の猫・イメージ',34,'white',6)
+        txt(d,(W/4,430),'暖かい所',70,(255,200,180),11); txt(d,(3*W/4,430),'寒い所',70,(160,215,255),11); txt(d,(W/2,1150),'※2匹は別の猫・イメージ',34,'white',6)
     if L.get('patch') and lt>1.0:
         u=ease((lt-1.0)/.4); P=Image.new('RGBA',(W,H),(0,0,0,0)); q=ImageDraw.Draw(P)
         q.ellipse((420,480,700,720),outline=(255,255,255,int(240*u)),width=8); fr.alpha_composite(P); d=ImageDraw.Draw(fr)
-        txt(d,(W/2,420),'刈る → 冷える → 黒く生える',int(66*back((lt-1.0)/.25)),'white',11)
-    if L['say'].startswith('そこだけ'): big(d,(W/2,430),'白く生えた',int(140*back((lt-.4)/.2))) if lt>.4 else None
-def cover(d,t):
-    txt(d,(W/2,250),'シャム猫は',140,st=16); big(d,(W/2,1380),'冬に黒くなる？',int(128*(1+.07*max(0,math.sin((t-.1)*4.2))*(.1<t<1.))))
+        txt(d,(W/2,440),'刈る → 冷える → 黒く生える',int(66*back((lt-1.0)/.25)),'white',11)
+    if L['say'].startswith('そこだけ'): big(d,(W/2,480),'白く生えた',int(140*back((lt-.4)/.2))) if lt>.4 else None
+def cover(d,t): pass
 from PIL import ImageFilter
-if __name__=='__main__': run(S,scene,over,'shamu',O,'/home/claude/bgm/Investigations_loop.wav','シャム猫は、冬に黒くなる？',['参考：Wikipedia「Acromelanism」・National Geographic・UC Davis VGL（説明欄）','※個体差があります／映像・写真：Adobe Stock'],cover)
+if __name__=='__main__': run(S,scene,over,'shamu',O,'/home/claude/bgm/Investigations_loop.wav','シャム猫は、冬に黒くなる？',['参考：Wikipedia「Acromelanism」・National Geographic・UC Davis VGL（説明欄）','※個体差があります／映像・写真：Adobe Stock'],cover,title=('シャム猫は','冬に黒くなる？'))

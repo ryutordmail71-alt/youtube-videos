@@ -38,13 +38,21 @@ def ring(d,x,y,u,n=2):
 HI={Z:Image.open(R+'assets/branding/horse_cutout.png').convert('RGBA'),K:Image.open(R+'assets/branding/horse_hakase.png').convert('RGBA')}
 HS={k:v.resize((int(v.width*250/v.height),250),Image.LANCZOS) for k,v in HI.items()}; HB=HI[Z].resize((int(HI[Z].width*760/HI[Z].height),760),Image.LANCZOS)
 g=np.zeros((H,W,4),np.uint8); yy=np.arange(H); g[...,3]=np.maximum(np.clip((yy-1080)/560,0,1)*150,np.clip((360-yy)/360,0,1)*120)[:,None].astype(np.uint8); SH=Image.fromarray(g,'RGBA')
+tb=np.zeros((H,W,4),np.uint8); tb[...,3]=(np.clip((400-yy)/400,0,1)**.7*150)[:,None].astype(np.uint8); TB=Image.fromarray(tb,'RGBA')
 def txt(d,xy,s,sz,fill='white',st=12,a='mm',f=FR,sf=(18,14,20)): d.text(xy,s,font=F(sz,f),fill=fill,stroke_width=int(st),stroke_fill=sf,anchor=a)
 def big(d,xy,s,sz,fill=RED):
     for k in range(10,0,-2): d.text((xy[0]+k,xy[1]+k),s,font=F(sz,FD),fill=(30,0,4),stroke_width=20,stroke_fill=(30,0,4),anchor='mm')
     txt(d,xy,s,sz,fill,20,'mm',FD,(12,4,6)); txt(d,xy,s,sz,fill,5,'mm',FD,'white'); d.text(xy,s,font=F(sz,FD),fill=fill,anchor='mm')
 def kana(s,spk):
     op=urllib.request.build_opener(urllib.request.ProxyHandler({})); return json.loads(op.open(urllib.request.Request(f'{eng.VV}/audio_query?text={urllib.parse.quote(s)}&speaker={spk}',method='POST')).read())['kana']
-def run(S,scene,over,name,O,bgm,head,src,cover,sk=1.27,sz_=1.3):
+def title_band(fr,t,title):
+    # 上に常に出す題名（2026-12-28 調べ：伸びたショート12本中8本が、問いの題名を最初から最後まで上に出していた。途中から見た人にも何の話かすぐわかる）
+    l1,l2=title; d=ImageDraw.Draw(fr)
+    txt(d,(W/2,168),l1,86,'white',13,f=FD)
+    k=1+.06*max(0,math.sin((t-.1)*4.2))*(.1<t<1.)
+    sz=min(112,int(980/max(1,sum(1 if ord(c)>255 else .6 for c in l2))))
+    big(d,(W/2,282),l2,int(sz*k))
+def run(S,scene,over,name,O,bgm,head,src,cover,sk=1.27,sz_=1.3,title=None):
     def build():
         sr=24000; t=.05; ch=[]
         for i,L in enumerate(S):
@@ -63,7 +71,8 @@ def run(S,scene,over,name,O,bgm,head,src,cover,sk=1.27,sz_=1.3):
         P=Image.new('RGBA',(W,H),(0,0,0,0)); q=ImageDraw.Draw(P)
         if 'pay' in L: ring(q,L.get('px',W/2),L.get('py',820),(lt-L['pay'])/.6,3 if L.get('hit') else 2)
         fr.alpha_composite(P); d=ImageDraw.Draw(fr)
-        if L is S[0]: cover(d,t)
+        if title: fr.alpha_composite(TB); title_band(fr,t,title); d=ImageDraw.Draw(fr); L is S[0] and cover(d,t)
+        elif L is S[0]: cover(d,t)
         else: txt(d,(W/2,215),head,56,st=9)
         over(d,L,lt,t,fr); d=ImageDraw.Draw(fr)
         ls=L['sub'].split('\n') if L['sub'] else []; col=GREEN if L['w']==Z else 'white'; sz=min(90,int(960/max([sum(1 if ord(c)>255 else .6 for c in x) for x in ls] or [1]))); k=.86+.14*back(lt/.18)
