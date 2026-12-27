@@ -1,0 +1,37 @@
+AIが11週間で、230万件の「発見の手がかり」を出しました。そのうち、実験で本物と確かめられたのは何件？ 答えは4件。AI企業 Anthropic の AI「Claude」が、約53万の生き物のゲノム（約6000億文字のDNA）を読み続けた研究を、ちゃるめらと博士が「230万→4」のふるいで追いかけます。サメの鼻で見つかった不思議な遺伝子、23番目のアミノ酸かもしれない部品の話も。
+
+📌 いちばんの「へぇ」：230万件の手がかり → 約33万件が「有望」→ 約6万件を研究者へ → 約2000件に反応 → 270件の「予想」→ 実験で確かめられたのは4件。
+
+📌 固定コメント：230万件の手がかり → 270件の予想 → 実験で確かめられたのは4件。サメの鼻では、においの新しいセンサーかもしれない遺伝子の仲間が、ほかのにおいの遺伝子より24〜42倍も多く働いていたそう🦈 きみなら、AIに何を調べてほしい？
+
+💬 きみなら、AIに何を調べてほしい？
+
+▼ 目次
+0:00 AIの発見230万件、本物は何件？
+0:34 AIは何を見た？
+1:09 230万→4のふるい
+1:43 サメの鼻の謎
+2:29 23番目の部品？
+2:55 研究者はいらない？
+3:22 まとめ
+
+※実データをもとにした、単純化した空想のシミュレーションです。研究の内容を単純化して紹介しています。
+※数字は Anthropic の論文（2026年12月）によります。他の研究者による確認（査読）はまだで、「実験で確かめた4件」も会社の発表です。
+※「11週間」は、論文にある「7週間＋4週間」を足したものです。
+※サメの遺伝子・23番目のアミノ酸の話は、まだ確かめ中の「予想」です。専門家からは「前から議論されていた」という声もあります。
+※映像はイメージです（実際の研究の様子ではありません）。
+
+▼ 出典・資料
+・Anthropic「Scaling agentic discovery reveals anomalous biological phenomena」（2026年12月・約230万件→約33万件→約6万件→約2000件→270件、実験で確かめた4件、約53万のゲノムと約6000億塩基、7週間＋4週間、サメの GPR139 に似た遺伝子が24〜42倍） https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf
+・R&D World「Claude Conjectures: Anthropic offers $100M biology grants」（2026年12月17日・最大1億ドル・半年以内に結果を公開） https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/
+・Crypto Briefing（2026年12月21日） https://cryptobriefing.com/anthropic-claude-conjectures-biology-hypotheses/
+・AI新聞（2026年12月21日・シカゴ大学がサメの予想を検証中） https://exawizards.com/column/ai-trend/news-12-21-2026/
+・澎湃新聞（2026年12月19日・専門家の声） https://www.thepaper.cn/newsDetail_forward_34738124
+
+▼ クレジット
+映像：Adobe Stock
+音声：VOICEVOX:ずんだもん（ちゃるめら）、VOICEVOX:青山龍星（博士）
+BGM：Investigations by Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+サムネイルの文字：Dela Gothic One（SIL Open Font License）
+
+#AI #Claude #生物学 #サメ #雑学 #ちゃるめら
