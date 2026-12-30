@@ -77,7 +77,7 @@ def run(S,scene,over,name,O,bgm,head,src,cover,sk=1.27,sz_=1.3,title=None):
         over(d,L,lt,t,fr); d=ImageDraw.Draw(fr)
         ls=L['sub'].split('\n') if L['sub'] else []; col=GREEN if L['w']==Z else 'white'; sz=min(90,int(960/max([sum(1 if ord(c)>255 else .6 for c in x) for x in ls] or [1]))); k=.86+.14*back(lt/.18)
         if L.get('horse'):
-            u=back(lt/.4); im=HB.rotate(math.sin(lt*7)*5,resample=Image.BICUBIC); fr.alpha_composite(im,(W//2-im.width//2,int(1780-im.height*min(u,1.05)))); d=ImageDraw.Draw(fr)
+            u=1 if L.get('hold') else back(lt/.4); im=HB.rotate(math.sin(lt*7)*5,resample=Image.BICUBIC); fr.alpha_composite(im,(W//2-im.width//2,int(1780-im.height*min(u,1.05)))); d=ImageDraw.Draw(fr)
             for j,x in enumerate(ls): txt(d,(W/2,520+j*125),x,104*k,fill=col)
         else:
             for j,x in enumerate(ls): txt(d,(W/2,1265+(50 if len(ls)<2 else 0)+j*int(sz*1.22)),x,sz*k,fill=col)
